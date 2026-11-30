@@ -27,7 +27,7 @@ export const PLAYERS = [
     stats: { completions: 166, attempts: 276, passYds: 1982, passTDs: 9, ints: 3, qbRating: 88.5 },
     form: 0,
     status: "active",
-    injuryNote: "Played through the rib injury from the Oct 11 Baltimore game: started vs. Chicago (Oct 18) with no designation and went 19-of-33 for 225 yards, three TDs and no interceptions, but was sacked five times (three by Kyler Gordon) and lost a fumble on the game-ending strip. No new injury reported. Now 2-2 as a starter since returning from November 2025 ACL surgery. Wednesday (Oct 28): named NFC Offensive Player of the Week for the 29-20 win over San Francisco (Field Level Media). Sunday (Nov 1): 8-of-24 for 125 yards and a career-high four interceptions (passer rating 12.0) in the 16-0 loss in the rain at Tampa Bay, his first start at Raymond James, with 30-plus family and friends in the stands (AP, NFL.com, Heavy). No injury reported. Sunday (Nov 15): 23-of-43 for 286 yards, no touchdowns and an interception (Nohl Williams, in the end zone with 2:39 left) in the 35-13 home loss to Kansas City; Atlanta opened with four straight three-and-outs (AP via WYFF, ESPN). Stefanski: 'Confident in Mike. He'll be better, just like all of us will be better' (ESPN via Heavy). No injury reported.",
+    injuryNote: "Played through the rib injury from the Oct 11 Baltimore game: started vs. Chicago (Oct 18) with no designation and went 19-of-33 for 225 yards, three TDs and no interceptions, but was sacked five times (three by Kyler Gordon) and lost a fumble on the game-ending strip. No new injury reported. Now 2-2 as a starter since returning from November 2025 ACL surgery. Wednesday (Oct 28): named NFC Offensive Player of the Week for the 29-20 win over San Francisco (Field Level Media). Sunday (Nov 1): 8-of-24 for 125 yards and a career-high four interceptions (passer rating 12.0) in the 16-0 loss in the rain at Tampa Bay, his first start at Raymond James, with 30-plus family and friends in the stands (AP, NFL.com, Heavy). No injury reported. Sunday (Nov 15): 23-of-43 for 286 yards, no touchdowns and an interception (Nohl Williams, in the end zone with 2:39 left) in the 35-13 home loss to Kansas City; Atlanta opened with four straight three-and-outs (AP via WYFF, ESPN). Stefanski: 'Confident in Mike. He'll be better, just like all of us will be better' (ESPN via Heavy). No injury reported. Sunday (Nov 29): 14-of-21 for 175 yards, no touchdowns, three interceptions and a lost fumble (a backward pass recovered by Tyrion Ingram-Dawkins) in the 28-14 loss at Minnesota; two of the four turnovers came in the fourth quarter of a 14-14 game, including Byron Murphy's pick on third-and-9 (AP, atlantafalcons.com). Stefanski said he never considered a switch to Andy Dalton (Heavy, ClutchPoints). Penix: 'That will never be the case with me. Obviously, I've got to protect the ball' (AP via WJCL). No injury reported.",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/4360423.png",
     contract: { years: 4, total: 22080000, guaranteed: 22080000, apy: 5520000, throughYear: 2027, cap2026: 5900000 },
     career: [
@@ -96,7 +96,7 @@ export const PLAYERS = [
     stats: { rushYds: 1478, rushTDs: 14, rushAttempts: 299, receptions: 64, recYds: 820, recTDs: 2, targets: 82 },
     form: 9.2,
     status: "active",
-    injuryNote: "Signed a three-year extension worth up to $75M (Aug 4) that ended a five-day hold-in and made him the highest-paid running back in NFL history: $51M guaranteed and $37M at signing, the most ever guaranteed to a back, running through 2030. Stefanski said there would be a ramp-up period rather than a full-speed return; Robinson logged his first full-team 11-on-11 reps of camp on Aug 7 and produced a wheel-route touchdown from Tua. Sunday (Nov 15): 16 carries for 71 yards and a 3-yard fourth-quarter touchdown, Atlanta's only TD, in the 35-13 loss to Kansas City (AP via WYFF). On the home crowd booing: 'So yeah, when they boo us, we deserve it' (ESPN).",
+    injuryNote: "Signed a three-year extension worth up to $75M (Aug 4) that ended a five-day hold-in and made him the highest-paid running back in NFL history: $51M guaranteed and $37M at signing, the most ever guaranteed to a back, running through 2030. Stefanski said there would be a ramp-up period rather than a full-speed return; Robinson logged his first full-team 11-on-11 reps of camp on Aug 7 and produced a wheel-route touchdown from Tua. Sunday (Nov 15): 16 carries for 71 yards and a 3-yard fourth-quarter touchdown, Atlanta's only TD, in the 35-13 loss to Kansas City (AP via WYFF). On the home crowd booing: 'So yeah, when they boo us, we deserve it' (ESPN). Sunday (Nov 29): 27 carries for 151 yards and a 3-yard TD, plus 2 catches for 32 yards, in the 28-14 loss at Minnesota; passed 1,000 rushing yards for the third straight season in the first half (AP, atlantafalcons.com). On Penix: 'Everybody on this team is going to back him' (AP via WJCL).",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/4430807.png",
     contract: { years: 3, total: 75000000, guaranteed: 51000000, apy: 25000000, throughYear: 2030, cap2026: 9000000 },
     career: [
@@ -753,8 +753,8 @@ export const PLAYERS = [
     acquired: "ps-2026",
     stats: {},
     form: 0,
-    status: "active",
-    injuryNote: "Saturday (Nov 28): signed from the practice squad to the 53-man roster, taking the spot opened by Tua Tagovailoa's release, with S DeMarcco Hellams and DB Billy Bowman Jr. ruled out for Minnesota (atlantafalcons.com, Atlanta Falcons On SI). Has 31 career games with two starts and 43 tackles in Denver, mostly as a special-teams contributor (atlantafalcons.com). Earlier: signed to the practice squad Tuesday (Nov 10), the day after the Jessie Bates III trade, adding safety depth (Falcons Wire via Yahoo Sports; ESPN roster). Atlanta had worked him out on Oct 14 (atlantafalcons.com). A 2022 fifth-round Broncos pick (No. 152) out of Oklahoma, he spent 2022-25 in Denver and tore an ACL late in 2023 (Wikipedia). Jersey number per the ESPN roster.",
+    status: "questionable",
+    injuryNote: "Sunday (Nov 29): dislocated his wrist covering Myles Price's 99-yard kickoff-return TD in the first quarter at Minnesota and was ruled out; Stefanski said after the game he will need surgery, and injured reserve is on the table (RotoWire, citing ESPN's Marc Raimondi; atlantafalcons.com). Status set to questionable because the tracker schema has no single-game 'out' value; no IR move announced yet. Saturday (Nov 28): signed from the practice squad to the 53-man roster, taking the spot opened by Tua Tagovailoa's release, with S DeMarcco Hellams and DB Billy Bowman Jr. ruled out for Minnesota (atlantafalcons.com, Atlanta Falcons On SI). Has 31 career games with two starts and 43 tackles in Denver, mostly as a special-teams contributor (atlantafalcons.com). Earlier: signed to the practice squad Tuesday (Nov 10), the day after the Jessie Bates III trade, adding safety depth (Falcons Wire via Yahoo Sports; ESPN roster). Atlanta had worked him out on Oct 14 (atlantafalcons.com). A 2022 fifth-round Broncos pick (No. 152) out of Oklahoma, he spent 2022-25 in Denver and tore an ACL late in 2023 (Wikipedia). Jersey number per the ESPN roster.",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/4360287.png",
     career: [
       { years: "2026–", team: "Atlanta Falcons", type: "NFL · practice squad (Nov 10), 53-man roster (Nov 28)" },
@@ -1009,7 +1009,7 @@ export const PLAYERS = [
     stats: {},
     form: 0,
     status: "active",
-    injuryNote: "ST captain candidate",
+    injuryNote: "ST captain candidate. Sunday (Nov 29): hurt his ribs and ankle on Minnesota's 99-yard opening-quarter kickoff-return TD, left on the same cart as Delarrin Turner-Yell and did not return in the 28-14 loss (AP, atlantafalcons.com). No update on his status yet; the first Week 13 injury report comes Wednesday.",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/3050916.png",
     contract: { years: 1, total: 1300000, guaranteed: 200000, apy: 1300000, throughYear: 2026, cap2026: 1300000 },
     career: [{ years: "2026–", team: "Atlanta Falcons", type: "NFL" }],
@@ -1503,7 +1503,7 @@ export const PLAYERS = [
     stats: {},
     form: 0,
     status: "active",
-    injuryNote: "Signed from the practice squad to the 53-man roster on Monday (Nov 23) as LB Christian Harris was waived (NBC Sports / PFT via Yahoo, Nov 23). He had used all three practice-squad elevations, the last for Week 10 vs. Kansas City. Four games and six tackles this season. Earlier: signed to the 53 on Oct 10, released Oct 15 and re-signed to the practice squad. A 2023 Carolina fifth-round pick.",
+    injuryNote: "Signed from the practice squad to the 53-man roster on Monday (Nov 23) as LB Christian Harris was waived (NBC Sports / PFT via Yahoo, Nov 23). He had used all three practice-squad elevations, the last for Week 10 vs. Kansas City. Four games and six tackles this season. Earlier: signed to the 53 on Oct 10, released Oct 15 and re-signed to the practice squad. A 2023 Carolina fifth-round pick. Sunday (Nov 29): intercepted Kirk Cousins in the third quarter at Minnesota, the fifth interception by a Falcons defender this season (atlantafalcons.com).",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/4430411.png",
     career: [
       { years: "2026–", team: "Atlanta Falcons", type: "NFL" },
@@ -2057,15 +2057,15 @@ export const RSS_FEEDS = [
 // NEXT GAME (null during offseason)
 // =========================================
 export const NEXT_GAME = {
-  week: 12,
-  opp: "Minnesota Vikings",
-  oppAbbr: "MIN",
-  home: false,
-  venue: "U.S. Bank Stadium · Minneapolis",
-  date: "2026-11-29",
+  week: 13,
+  opp: "Detroit Lions",
+  oppAbbr: "DET",
+  home: true,
+  venue: "Mercedes-Benz Stadium · Atlanta",
+  date: "2026-12-06",
   kickoff: "1:00 PM ET",
-  tv: "FOX",
-  note: "Game day, Sunday (Nov 29). Saturday's moves (atlantafalcons.com, Nov 28): Atlanta waived QB Tua Tagovailoa by mutual agreement (Pro Football Rumors, NBC Sports / PFT), signed S Delarrin Turner-Yell from the practice squad to the 53 in his spot, and elevated G Kam Dewberry and RB Jam Miller for the game. That leaves Michael Penix Jr., Andy Dalton and Jack Strand at quarterback. Minnesota elevated G Henry Byrd and OLB Kenny Dyson Jr. and added LB Blake Cashman as questionable with a back injury that came up Saturday (Heavy, Nov 28). TeamRankings shows MIN -7 with a 41.5 total (implied score MIN 24.2, ATL 17.2). Inactives come at 11:30 AM ET; kickoff is 1 PM ET on FOX. Earlier, Saturday (Nov 28). Friday's final reports are in. Atlanta ruled out five (atlantafalcons.com, Nov 27): G Matthew Bergeron (back), DB Billy Bowman Jr. (hamstring), WR Zachariah Branch (hamstring), WR Jahan Dotson (hamstring) and S DeMarcco Hellams (foot), all after three straight DNPs. Nobody else carries a designation: DE James Pearce Jr. (back), DE Za'Darius Smith (rest/knee), DE Cameron Thomas (groin), LB Kendal Daniels (Achilles) and RT Jawaan Taylor (rest) were full, and LT Jake Matthews (rest) was limited. Kyle Hinton is expected to start at left guard; Stefanski: 'Obviously, Kyle has played in there. We feel comfortable with him, if it is him' (Falcons Wire, Nov 27). Sydney Brown is expected to start at safety with Jammie Robinson in the mix, rookie Avieon Terrell likely takes Bowman's nickel snaps, and Olamide Zaccheaus, Beaux Collins and Chris Blair cover the receiver absences, with a practice-squad elevation (possibly WR Vinny Anthony) expected before Sunday (Falcons Wire, AJC). Minnesota ruled out LT Christian Darrisaw (shoulder), CB Isaiah Rodgers (thigh) and WR Jordan Addison (thumb) and listed S Harrison Smith (thigh) questionable; QB Kyler Murray (hamstring) was full Friday with no designation and is expected to back up Kirk Cousins (Vikings.com, Daily Norseman via Yahoo, Nov 27). Dimers (Nov 27) has MIN -6.5, total 41, and gives Atlanta a 28% win chance. Inactives come at 11:30 AM ET Sunday. Earlier, Friday (Nov 27). Tommy Rees will call plays from the sideline again: 'He'll be down on-field,' Stefanski said, adding 'He's comfortable doing both' (Atlanta Falcons On SI via Yahoo, Nov 26). Thursday's report (atlantafalcons.com, Nov 26): a second straight DNP for G Matthew Bergeron (back), DB Billy Bowman Jr. (hamstring), WR Zachariah Branch (hamstring), WR Jahan Dotson (hamstring) and S DeMarcco Hellams (foot), plus RT Jawaan Taylor (rest); DE Za'Darius Smith (knee), DE Cameron Thomas (groin) and LB Kendal Daniels (Achilles) limited; DE James Pearce Jr. (back) upgraded to full. Per the team site, DC Jeff Ulbrich said Sydney Brown and Jammie Robinson would work at safety if Hellams sits, and Kyle Hinton backs up Bergeron. Minnesota's Thursday report (Vikings.com): LT Christian Darrisaw, CB Isaiah Rodgers and WR Jordan Addison DNP again; QB Kyler Murray limited again (RotoWire says he may need a full Friday practice to avoid a designation and would back up Kirk Cousins once healthy); DT Jalen Redmond and S Harrison Smith up to limited; WR Tai Felton full. Game designations come Friday. The team site's expert panel picks Minnesota 13-1 (Seth Wickersham of ESPN takes Atlanta). Atlanta wears white on white with red gloves (Falcons Wire). Earlier, Thursday (Nov 26, Thanksgiving; the team practices first, per Atlanta Falcons On SI). Wednesday's first official report (atlantafalcons.com, Nov 25): DNP for G Matthew Bergeron (back), DB Billy Bowman Jr. (hamstring), WR Zachariah Branch (hamstring), WR Jahan Dotson (hamstring), S DeMarcco Hellams (foot) and DE Za'Darius Smith (rest); DE James Pearce Jr. (back) limited. LB Divine Deablo was left off the report and is on track to play (CBS Sports / RotoWire). Minnesota held a walkthrough, so its report was estimated (Vikings.com): DNP for WR Jordan Addison (thumb), LT Christian Darrisaw (shoulder), DT Jalen Redmond (ankle), CB Isaiah Rodgers (thigh) and S Harrison Smith (thigh); QB Kyler Murray (hamstring), WR Tai Felton (hip) and WR Myles Price (knee/groin) limited. Game designations come Friday. Brian Flores on the 49ers loss: 'I certainly could've coached better, called the game better' (BringMeTheSports via Yahoo, Nov 25). Earlier, Wednesday (Nov 25). Stefanski has not decided whether Tommy Rees calls plays from the box or the sideline: 'Going to work through it, yeah. Still something I want to think through' and 'No, not yet' (Atlanta Falcons On SI via Yahoo, Nov 24). WR Zachariah Branch (hamstring) and LB Divine Deablo (forearm) are TBD before the first official injury report; Branch went through warmups at Monday's unofficial practice (DraftKings Network, Nov 24). The Week 12 depth chart keeps Penix at QB1 ahead of Tua (Falcons Wire, Nov 24). For Minnesota, DK says QB Kyler Murray (Grade 2 hamstring) is targeting Sunday with Kirk Cousins starting meanwhile, and Addison (thumb) is not expected. SI Betting (Nov 24): DraftKings has MIN -6.5, total 41.5, Vikings -330 / Falcons +266. Earlier, Tuesday (Nov 24). Monday's moves: LB Christian Harris waived, S Jammie Robinson signed from the practice squad to the 53, CB Terell Smith signed to the practice squad (NBC Sports / PFT via Yahoo, Nov 23). Stefanski on the plan against Brian Flores' pressure: 'Staying on schedule, I think, is the number one thing that you're thinking about'; he would not say whether Tommy Rees calls plays from the box or the sideline (Falcons Wire, Nov 23). Vikings health: LT Christian Darrisaw hurt his right shoulder (the other shoulder from his earlier issue) and his status is unclear; O'Connell does not expect WR Jordan Addison (thumb) back this week (Athlon, Heavy, RotoWire, Nov 23). TeamRankings (Nov 24) has Minnesota -6.5 with a 42.5 total. The first official injury reports come Wednesday. Earlier: Minnesota comes in off a 35-10 Sunday-night loss to San Francisco in Mexico City (Nov 22) that dropped the Vikings to 7-3: Kirk Cousins went 26-of-38 for 235 yards with a pick-six, Brock Purdy threw three TDs, and LT Christian Darrisaw (shoulder) left in the first half and again for good in the fourth quarter; CB Isaiah Rodgers (quad) was inactive (AP via FOX Sports and CBS San Francisco, Nov 22-23). Kevin O'Connell: 'We just got beat tonight.' The line as of Nov 22 is Minnesota -7.5 with a 42.5 total, moneyline MIN -340 / ATL +270 (bet365 via FOX Sports). Around the division, Carolina beat Baltimore 35-33 to reach 5-5 while Tampa Bay (lost 31-21 at Detroit) and New Orleans (lost 21-13 at Chicago) fell to 3-7, so Atlanta (3-7, idle) sits two games back; Pro Football Network's simulation gives the Falcons a 4.4% chance to win the NFC South (Nov 22). Earlier context: Atlanta (3-7, last in the NFC South) visits Minnesota at 1:00 PM ET on Sunday, Nov 29 (FOX), a return to Minneapolis for Kevin Stefanski, a Vikings assistant from 2006 to 2019. The Falcons have lost three straight and five of six after Sunday's 35-13 home loss to Kansas City, scoring 30 points combined in those three games (ESPN). Health to watch through the bye: WR Drake London was cleared after a late concussion check against the Chiefs, Stefanski said Monday (ESPN, Nov 16); LB Divine Deablo (fractured right forearm) and WR Zachariah Branch (hamstring) missed the KC game, and AP says the bye comes at a good time for Deablo. Tommy Rees keeps offensive play-calling (ESPN, Nov 16), and Stefanski says the staff will 'pull everything apart' over the bye (The Athletic via NFL.com, Nov 17). Opponent: Minnesota rose to No. 4 in The Big Lead's NFC rankings (Nov 17) after a 30-10 win at Green Bay with eight sacks of Jordan Love; Kirk Cousins threw two TDs. WR Jordan Addison had thumb surgery but stays off short-term IR for now, per Kevin O'Connell (Vikings.com, Nov 18); ESPN (Nov 16) had said he could miss about a month. Addison and QB Kyler Murray (hamstring) were ruled out of the 49ers game (Vikings.com, Nov 20). The NFL did not flex the game to Sunday night (Raiders-Browns got the slot), so it stays at 1:00 PM ET on FOX (Yahoo Sports, Nov 17); TeamRankings' matchup page (Nov 22) had Minnesota -7 with a 42.5 total before the line moved to -7.5. The first Week 12 injury report is due once practice resumes this week. Detroit (home, Dec 6) and Cleveland (away, Dec 13) follow.",
+  tv: "CBS",
+  note: "Detroit week, Monday (Nov 30). Atlanta (3-8) comes home off a 28-14 loss at Minnesota, its fourth straight defeat and sixth in seven games (AP, ClutchPoints). The Falcons tied it 14-14 in the third quarter before Michael Penix Jr. turned it over twice in the fourth (Byron Murphy's interception, then a backward pass recovered by Tyrion Ingram-Dawkins); he finished 14-of-21 for 175 yards with three interceptions and a lost fumble. Stefanski said he never considered going to Andy Dalton and Penix starts against Detroit: 'We'll continue to work and grind and get better' (AJC via Heavy; Pro Football Network via Yahoo). Bijan Robinson ran 27 times for 151 yards and a TD. Health: S Delarrin Turner-Yell dislocated his wrist and needs surgery, with IR on the table (RotoWire, citing ESPN); CB Mike Ford Jr. (ribs, ankle) also left in the first quarter and did not return; G Matthew Bergeron (back), WRs Jahan Dotson and Zachariah Branch (hamstrings), DB Billy Bowman Jr. and S DeMarcco Hellams missed Minnesota. The first Week 13 injury report comes Wednesday. Opponent: Detroit is 8-3 after a 39-35 Thanksgiving loss to Chicago (Standings Today, FanSided via Yahoo), so the Lions come in on extra rest. Dimers (Nov 29) has DET -3.5 with a 51.5 total and gives Atlanta a 34% win chance. Around the division: New Orleans lost 19-9 at Cincinnati to fall to 3-8 alongside Atlanta; Carolina (5-5) visits Tampa Bay (3-7) on Monday night. Cleveland (away, Dec 13) is next.",
 };
 
 // =========================================
@@ -2271,7 +2271,7 @@ export const SCHEDULE_2026 = [
   },
   {
     week: 12,
-    status: "confirmed",
+    status: "final",
     opponent: "MIN",
     opponentName: "Minnesota Vikings",
     side: "away",
@@ -2279,7 +2279,10 @@ export const SCHEDULE_2026 = [
     kickoffET: "1:00 PM ET",
     tv: "FOX",
     venue: "U.S. Bank Stadium, Minneapolis",
-    note: "Out of the bye · Stefanski returns to MN as a visitor.",
+    result: "L",
+    atlScore: 14,
+    oppScore: 28,
+    note: "Vikings 28-14. Minnesota led 14-0 after one quarter (Myles Price 99-yard kickoff-return TD, Kirk Cousins 19-yard TD to T.J. Hockenson). Atlanta tied it on a Bijan Robinson 3-yard run and a Michael Penix Jr. goal-line score, and Jammie Robinson intercepted Cousins in the third quarter. Then Byron Murphy picked off Penix with 13:11 left (Aaron Jones TD) and a backward pass was recovered by Tyrion Ingram-Dawkins (Jordan Mason TD). Penix: 14-of-21, 175 yards, three INTs and a lost fumble. Bijan Robinson: 27-151 and a TD, passing 1,000 rushing yards for a third straight season. Mike Ford Jr. (ribs, ankle) and Delarrin Turner-Yell (wrist, needs surgery) left in the first quarter. Fourth straight loss. (AP via ABC News, ESPN, atlantafalcons.com, RotoWire)",
   },
   {
     week: 13,
@@ -2430,36 +2433,37 @@ export const RESULTS_2026 = [
   { date: "2026-11-01", opp: "TB", home: false, atlScore: 0, oppScore: 16, result: "L" },
   { date: "2026-11-08", opp: "CIN", home: true, atlScore: 17, oppScore: 34, result: "L" },
   { date: "2026-11-15", opp: "KC", home: true, atlScore: 13, oppScore: 35, result: "L" },
+  { date: "2026-11-29", opp: "MIN", home: false, atlScore: 14, oppScore: 28, result: "L" },
 ];
 
 // =========================================
-// NFC SOUTH 2026 STANDINGS — live (through Week 11 Sunday, Nov 22)
-// Carolina (5-5) beat Baltimore 35-33; Tampa Bay (3-7) lost 31-21 at Detroit; New Orleans (3-7) lost 21-13 at Chicago;
-// Atlanta (3-7) was on its bye. Scores and records per Pro Football Network via Yahoo (Nov 22). The three 3-7 teams keep
-// their prior order (tiebreak order not published in the source).
+// NFC SOUTH 2026 STANDINGS — live (through Week 12 Sunday, Nov 29)
+// Atlanta (3-8) lost 28-14 at Minnesota; New Orleans (3-8) lost 19-9 at Cincinnati. Carolina (5-5) visits Tampa Bay (3-7)
+// on Monday night, Nov 30 (8:15 PM ET, ESPN), not yet played at this update. Records per FanSided via Yahoo (Nov 30).
+// The two 3-8 teams keep their prior order (tiebreak order not published in the source).
 // =========================================
 export const NFC_SOUTH_STANDINGS_2026 = [
   { team: "Carolina Panthers", code: "CAR", wins: 5, losses: 5, pct: 0.5, divisionFinish: 1 },
   { team: "Tampa Bay Buccaneers", code: "TB", wins: 3, losses: 7, pct: 0.3, divisionFinish: 2 },
-  { team: "New Orleans Saints", code: "NO", wins: 3, losses: 7, pct: 0.3, divisionFinish: 3 },
-  { team: "Atlanta Falcons", code: "ATL", wins: 3, losses: 7, pct: 0.3, divisionFinish: 4, isFalcons: true },
+  { team: "New Orleans Saints", code: "NO", wins: 3, losses: 8, pct: 0.273, divisionFinish: 3 },
+  { team: "Atlanta Falcons", code: "ATL", wins: 3, losses: 8, pct: 0.273, divisionFinish: 4, isFalcons: true },
 ];
 
 // =========================================
 // NEWS DIGEST — refreshed daily by scheduled task
 // =========================================
 export const NEWS_DIGEST = {
-  generatedAt: "2026-11-29T09:45:00Z",
+  generatedAt: "2026-11-30T10:30:00Z",
   cover: {
-    kicker: "Game day at Minnesota: the Falcons waive Tua Tagovailoa, sign S Delarrin Turner-Yell to the 53 and elevate Kam Dewberry and Jam Miller; the Vikings add Blake Cashman as questionable; TeamRankings has MIN -7",
-    headLine1: "Tua's gone.",
-    headEm: "Penix's room now.",
-    headLine3: "A Saturday release reshapes the quarterback room hours before kickoff in Minneapolis.",
-    deck: "Sunday (Nov 29): Atlanta waived Tua Tagovailoa on Saturday after the two sides agreed to part (The Athletic's Jonathan Jones via Pro Football Rumors). He signed a one-year deal in March, lost the job to Michael Penix Jr. and played three snaps as a Falcon. GM Ian Cunningham: 'Tua came to Atlanta to compete, and he conducted himself with character and graciousness throughout his time here.' Penix, Andy Dalton and Jack Strand are the quarterbacks now. S Delarrin Turner-Yell took the open roster spot, and G Kam Dewberry and RB Jam Miller were elevated with five players ruled out (atlantafalcons.com). Minnesota elevated G Henry Byrd and OLB Kenny Dyson Jr. and listed LB Blake Cashman questionable with a back injury (Heavy). TeamRankings has MIN -7, total 41.5. Kickoff is 1 PM ET on FOX.",
+    kicker: "Vikings 28, Falcons 14: tied in the third quarter, Atlanta gives it away on four Penix turnovers; Bijan runs for 151; Turner-Yell needs wrist surgery; Stefanski sticks with Penix for Detroit",
+    headLine1: "Tied at 14.",
+    headEm: "Then four turnovers.",
+    headLine3: "Penix's fourth-quarter giveaways sink a comeback in Minneapolis, and the losing streak reaches four.",
+    deck: "Monday (Nov 30): Atlanta fought back from 14-0 to tie Minnesota on a Bijan Robinson 3-yard run and a Michael Penix Jr. goal-line score, and Jammie Robinson intercepted Kirk Cousins in the third quarter. Then the fourth quarter: Byron Murphy picked off Penix at the Atlanta 32 with 13:11 left, Aaron Jones scored, and a backward pass recovered by Tyrion Ingram-Dawkins set up Jordan Mason's TD (AP). Penix finished 14-of-21 for 175 yards with three interceptions and a lost fumble. 'That will never be the case with me. Obviously, I've got to protect the ball,' he said (AP via WJCL). Stefanski never considered Andy Dalton: 'He's a very, very conscientious player, and he's going to keep trying to get better.' Bijan ran for 151 and passed 1,000 yards for a third straight season. S Delarrin Turner-Yell (wrist) needs surgery (RotoWire). Atlanta is 3-8; Detroit (8-3) visits Sunday, DET -3.5 per Dimers.",
     byline: "The Tracker Desk",
     filedFrom: "Flowery Branch",
     photoId: "penix-jr",
-    stampLabel: "Sun Nov 29 · Game Day · Week 12 · Tua waived · Turner-Yell to the 53 · Elevated: Dewberry, J. Miller · OUT: Bergeron, Bowman, Branch, Dotson, Hellams · MIN OUT: Darrisaw, Rodgers, Addison; Cashman, H. Smith questionable · Line: MIN -7 (TeamRankings), total 41.5 · ATL 3-7 · at MIN, 1 PM ET, FOX",
+    stampLabel: "Mon Nov 30 · Week 12 Final · MIN 28, ATL 14 · Penix 14/21, 175, 3 INT, lost fumble · Bijan 27-151, TD · J. Robinson INT · Turner-Yell wrist surgery; Ford ribs/ankle · ATL 3-8, four straight losses · Next: DET (8-3), Sun Dec 6, 1 PM ET, CBS · Dimers DET -3.5, total 51.5",
     // Custom cover photo. If the file at coverImageUrl 404s, the MagazineView
     // CoverImage component gracefully falls back to the photoId headshot.
     // STATUS (2026-07-20 scheduled run): cover request QUEUED, ending the two-cycle skip streak.
@@ -3186,9 +3190,14 @@ export const NEWS_DIGEST = {
     // out, Hinton at LG, Brown at S, Vikings rule out Darrisaw/Rodgers/Addison); fallback photoId kept at penix-jr. Pointer unchanged.
     // STATUS (2026-11-29 cloud run): image request SKIPPED (cloud run). Kicker and deck rotated onto game day (Tua waived, Turner-Yell
     // to the 53, Dewberry and J. Miller elevated, Cashman questionable, MIN -7); fallback photoId kept at penix-jr. Pointer unchanged.
+    // STATUS (2026-11-30 cloud run): image request SKIPPED (cloud run). Kicker and deck rotated onto the 28-14 loss at Minnesota
+    // (four Penix turnovers, Bijan 151, Turner-Yell wrist surgery, Stefanski sticks with Penix, Detroit next); fallback photoId kept at penix-jr. Pointer unchanged.
     coverImageUrl: "/falcons-tracker/assets/cover/2026-09-25-penix-lambeau-return.jpg",
   },
   sources: [
+    "AP (ABC News, Nov 29)", "ESPN recap (Nov 29)", "atlantafalcons.com game breakdown (Nov 29)", "AP (WJCL, Nov 29-30)", "Heavy (Nov 30)",
+    "ClutchPoints (Yahoo, Nov 30)", "Pro Football Network (Yahoo, Nov 30)", "RotoWire (Nov 29)", "CBS Sports / RotoWire (Nov 29)", "FOX 9 (Nov 29)",
+    "FanSided (Yahoo, Nov 30)", "Standings Today (Nov 29)", "Dimers (Nov 29)", "buccaneers.com (Nov 30)", "ESPN roster API (Nov 30)",
     "atlantafalcons.com (Nov 28)", "Pro Football Rumors (Nov 28)", "NBC Sports / PFT (Nov 28)", "Falcons Wire (Yahoo, Nov 28)", "Atlanta Falcons On SI (Nov 28)",
     "NFL Trade Rumors (Nov 28)", "Heavy (Nov 28)", "TeamRankings (Nov 29)", "ESPN roster API (Nov 29)",
     "atlantafalcons.com (Nov 27)", "Falcons Wire (Yahoo, Nov 27)", "AJC (Nov 27)", "Atlanta Falcons On SI (Nov 27)", "SB Nation / The Falcoholic (Yahoo, Nov 27)",
@@ -3282,110 +3291,115 @@ export const NEWS_DIGEST = {
   ],
   topics: [
     {
+      title: "Vikings 28, Falcons 14",
+      detail: "AP (Sunday, Nov 29): Minnesota led 14-0 after a Myles Price 99-yard kickoff-return TD and Kirk Cousins' 19-yard TD to T.J. Hockenson. Atlanta tied it on a Bijan Robinson 3-yard run and a Michael Penix Jr. goal-line score, then committed three fourth-quarter turnovers; Aaron Jones and Jordan Mason scored off them. Atlanta falls to 3-8 with a fourth straight loss, Minnesota rises to 8-3.",
+      category: "games",
+      sourceUrl: "https://abcnews.com/Sports/wireStory/vikings-rattle-penix-3-late-turnovers-28-14-138519055",
+      sourceLabel: "AP (ABC News)",
+    },
+    {
+      title: "Four turnovers for Penix",
+      detail: "AP and atlantafalcons.com (Nov 29): Penix went 14-of-21 for 175 yards with no TD passes, three interceptions and a lost fumble. Byron Murphy's pick on third-and-9 with 13:11 left broke the 14-14 tie, and a backward pass on a dump-off was recovered by Tyrion Ingram-Dawkins at the Atlanta 22. The last interception came on fourth-and-19 deep for Drake London (WJCL).",
+      category: "games",
+      sourceUrl: "https://www.atlantafalcons.com/news/game-breakdown-what-happened-in-falcons-vs-vikings",
+      sourceLabel: "atlantafalcons.com",
+    },
+    {
+      title: "Penix: 'I've got to protect the ball'",
+      detail: "AP via WJCL (Sunday night, Nov 29): 'All humans, we don't want to fail or look like a failure to anybody. So as a human, obviously, it's hard,' Penix said. 'That will never be the case with me. Obviously, I've got to protect the ball.' Bijan Robinson: 'Everybody on this team is going to back him.'",
+      category: "general",
+      sourceUrl: "https://www.wjcl.com/article/falcons-stand-michael-penix-jr-after-turnover-plagued-loss/74559289",
+      sourceLabel: "AP (WJCL)",
+    },
+    {
+      title: "Stefanski sticks with Penix for Detroit",
+      detail: "Heavy, ClutchPoints and Pro Football Network (Monday, Nov 30): Stefanski said he never considered putting in Andy Dalton and Penix remains the starter for Week 13. 'We'll continue to work and grind and get better' (AJC via Heavy). He added: 'He's a very, very conscientious player, and he's going to keep trying to get better' (AP). Heavy notes six games remain before the team's fifth-year option decision on Penix.",
+      category: "coaching",
+      sourceUrl: "https://heavy.com/sports/nfl/atlanta-falcons/falcons-michael-penix-jr-turnover-frustration-vikings-loss/",
+      sourceLabel: "Heavy",
+    },
+    {
+      title: "Turner-Yell needs wrist surgery",
+      detail: "RotoWire, citing ESPN's Marc Raimondi (Sunday night, Nov 29): S Delarrin Turner-Yell dislocated his wrist on Minnesota's opening-quarter kickoff-return TD, a day after his promotion to the 53, and Stefanski said he will need surgery. Injured reserve is on the table. CB Mike Ford Jr. (ribs, ankle) left on the same cart and did not return (AP).",
+      category: "injuries",
+      sourceUrl: "https://www.rotowire.com/football/headlines/delarrin-turner-yell-injury-dislocates-wrist-during-week-12-loss-650505",
+      sourceLabel: "RotoWire",
+    },
+    {
+      title: "Bijan: 151 yards and a third 1,000-yard season",
+      detail: "AP and atlantafalcons.com (Nov 29): Bijan Robinson ran 27 times for 151 yards and a 3-yard TD and caught two passes for 32 yards. He passed 1,000 rushing yards in the first half, his third straight 1,000-yard season. OC Tommy Rees on getting him going: 'Give him the ball.'",
+      category: "games",
+      sourceUrl: "https://www.atlantafalcons.com/news/game-breakdown-what-happened-in-falcons-vs-vikings",
+      sourceLabel: "atlantafalcons.com",
+    },
+    {
+      title: "Jammie Robinson picks off Cousins",
+      detail: "atlantafalcons.com (Nov 29): newly promoted S Jammie Robinson intercepted Kirk Cousins in the third quarter, the fifth interception by a Falcons defender this season. Minnesota ran seven plays from the 7-yard line or closer without scoring (AP). Cousins finished 19-of-29 for 186 yards, a TD and an interception.",
+      category: "games",
+      sourceUrl: "https://www.atlantafalcons.com/news/game-breakdown-what-happened-in-falcons-vs-vikings",
+      sourceLabel: "atlantafalcons.com",
+    },
+    {
+      title: "Detroit next: Lions by 3.5",
+      detail: "Dimers (updated Nov 29) lists Detroit -3.5 with a 51.5 total for Sunday's 1 PM ET game at Mercedes-Benz Stadium and gives Atlanta a 34% win chance. The Lions are 8-3 after a 39-35 Thanksgiving loss to Chicago (Standings Today, FanSided via Yahoo).",
+      category: "games",
+      sourceUrl: "https://www.dimers.com/nfl/predictions/2026_13_atl_det",
+      sourceLabel: "Dimers",
+    },
+    {
+      title: "Saints lose too; Panthers at Bucs tonight",
+      detail: "FanSided via Yahoo (Nov 30): New Orleans lost 19-9 at Cincinnati and sits at 3-8 with Atlanta. Carolina (5-5) visits Tampa Bay (3-7) on Monday night at 8:15 PM ET on ESPN (buccaneers.com), so Atlanta enters that result 2.5 games behind the Panthers.",
+      category: "games",
+      sourceUrl: "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-updated-standings-023728813.html",
+      sourceLabel: "FanSided (Yahoo)",
+    },
+    {
       title: "Falcons waive Tua Tagovailoa",
-      detail: "Pro Football Rumors and NBC Sports / PFT (Saturday, Nov 28): Atlanta waived QB Tua Tagovailoa a day before the Minnesota game after the sides mutually agreed on his release (The Athletic's Jonathan Jones). He signed a one-year deal in March, lost the starting job to Michael Penix Jr. and played three snaps as a Falcon. GM Ian Cunningham: 'After thoughtful conversations with Tua's representatives, we felt this was the best path forward.' A claiming team would owe him only a minimum salary.",
+      detail: "Pro Football Rumors and NBC Sports / PFT (Saturday, Nov 28): Atlanta waived QB Tua Tagovailoa a day before the Minnesota game after the sides mutually agreed on his release (The Athletic's Jonathan Jones). He signed a one-year deal in March, lost the starting job to Michael Penix Jr. and played three snaps as a Falcon. Penix, Andy Dalton and Jack Strand are the quarterbacks on the 53.",
       category: "contracts",
       sourceUrl: "https://www.profootballrumors.com/2026/11/falcons-release-qb-tua-tagovailoa",
       sourceLabel: "Pro Football Rumors",
     },
     {
-      title: "Turner-Yell to the 53; Dewberry, Miller elevated",
-      detail: "atlantafalcons.com (Saturday, Nov 28): S Delarrin Turner-Yell, a 2022 Broncos fifth-rounder with 31 career games, was signed from the practice squad to the active roster in Tagovailoa's spot (Atlanta Falcons On SI). Rookie G Kam Dewberry was elevated for his first appearance with Matthew Bergeron out, and RB Jam Miller for his game-day debut on offense and special teams. Penix, Andy Dalton and Jack Strand are the quarterbacks left on the 53.",
-      category: "general",
-      sourceUrl: "https://www.atlantafalcons.com/news/falcons-sign-safety-delarrin-turner-yell-kam-dewberry-jam-miller",
-      sourceLabel: "atlantafalcons.com",
-    },
-    {
-      title: "Vikings: Cashman questionable, two elevations",
-      detail: "Heavy (Saturday, Nov 28): Minnesota elevated G Henry Byrd and OLB Kenny Dyson Jr. from the practice squad for Sunday, both for the first time this season. LB Blake Cashman was added to the report as questionable with a back injury that came up Saturday, and starting LT Christian Darrisaw (shoulder) is already ruled out.",
-      category: "injuries",
-      sourceUrl: "https://heavy.com/sports/nfl/minnesota-vikings/byrd-dyson-practice-squad-roster-falcons/",
-      sourceLabel: "Heavy",
-    },
-    {
-      title: "Five Falcons ruled out at Minnesota",
-      detail: "atlantafalcons.com (Friday, Nov 27): G Matthew Bergeron (back), DB Billy Bowman Jr. (hamstring), WR Zachariah Branch (hamstring), WR Jahan Dotson (hamstring) and S DeMarcco Hellams (foot) are OUT after missing all three practices. Nobody else has a designation: DE James Pearce Jr., DE Za'Darius Smith, DE Cameron Thomas, LB Kendal Daniels and RT Jawaan Taylor were full, and LT Jake Matthews (rest) was limited. Branch misses his third straight game (AJC).",
+      title: "Who missed Minnesota",
+      detail: "atlantafalcons.com and AP (Nov 27-29): G Matthew Bergeron (back), DB Billy Bowman Jr. (hamstring), WR Zachariah Branch (hamstring), WR Jahan Dotson (hamstring) and S DeMarcco Hellams (foot) were out. The first Detroit-week injury report comes Wednesday.",
       category: "injuries",
       sourceUrl: "https://www.atlantafalcons.com/news/falcons-injury-report-minnesota-vikings-bergeron-dotson-bowman-branch-hellams",
       sourceLabel: "atlantafalcons.com",
     },
     {
-      title: "Hinton steps in for Bergeron",
-      detail: "Falcons Wire via Yahoo (Friday, Nov 27): Kyle Hinton is the next man up at left guard. Stefanski: 'We're working through it. Obviously, Kyle has played in there. We feel comfortable with him, if it is him.' Hinton told the AJC 'I'm pretty confident,' OC Tommy Rees said he has 'high confidence' in him, and Chris Lindstrom added: 'He's earned everybody's trust.' Atlanta Falcons On SI also names Andrew Voorhees as a guard option.",
-      category: "injuries",
-      sourceUrl: "https://sports.yahoo.com/nfl/articles/falcons-rule-multiple-starters-vikings-184317136.html",
-      sourceLabel: "Falcons Wire (Yahoo)",
-    },
-    {
-      title: "Brown at safety, Terrell at nickel",
-      detail: "AJC and Falcons Wire (Friday, Nov 27): with Hellams out, Sydney Brown is expected to start at safety, with newly promoted Jammie Robinson in a rotation. DC Jeff Ulbrich said the team will use 'a combination' of the two: 'Jammie and Sydney are both ready.' Rookie Avieon Terrell likely takes Billy Bowman Jr.'s nickel snaps (Atlanta Falcons On SI).",
-      category: "injuries",
-      sourceUrl: "https://www.ajc.com/sports/2026/11/falcons-vikings-injury-report/",
-      sourceLabel: "AJC",
-    },
-    {
-      title: "A thin receiver room: Zaccheaus, Collins, Blair",
-      detail: "AJC and Falcons Wire (Friday, Nov 27): with Dotson and Branch out, Olamide Zaccheaus, Beaux Collins and Chris Blair line up behind Drake London; Blair called the week an 'opportunity' (AJC). Falcons Wire expects a practice-squad elevation at receiver, possibly Vinny Anthony, and perhaps one in the secondary before Sunday.",
+      title: "Price's 99-yard return sets the tone",
+      detail: "AP and FOX 9 (Nov 29): Myles Price took the opening-quarter kickoff 99 yards for a touchdown, and the play cost Atlanta two defenders as Mike Ford Jr. and Delarrin Turner-Yell were hurt covering it. Minnesota was without LT Christian Darrisaw, WR Jordan Addison, CB Isaiah Rodgers and LB Blake Cashman.",
       category: "games",
-      sourceUrl: "https://sports.yahoo.com/nfl/articles/falcons-vs-vikings-final-injury-185626644.html",
-      sourceLabel: "Falcons Wire (Yahoo)",
-    },
-    {
-      title: "Vikings rule out Darrisaw, Rodgers and Addison",
-      detail: "Vikings.com (Friday, Nov 27): LT Christian Darrisaw (shoulder), CB Isaiah Rodgers (thigh) and WR Jordan Addison (thumb) are OUT, and S Harrison Smith (thigh) is questionable. QB Kyler Murray (hamstring) practiced fully with no designation and will back up Kirk Cousins (Daily Norseman via Yahoo). Vikings Territory expects Ryan Van Demark at left tackle, James Pierre at corner and Jauan Jennings in Addison's spot.",
-      category: "injuries",
-      sourceUrl: "https://www.vikings.com/news/falcons-injury-report-week-12-2026-nfl-season",
-      sourceLabel: "Vikings.com",
-    },
-    {
-      title: "Line: Vikings by 6.5 to 7",
-      detail: "TeamRankings (as of Sunday morning, Nov 29) lists Minnesota -7 with a 41.5 total, an implied score of MIN 24.2, ATL 17.2. Dimers (updated Friday, Nov 27) had the Vikings -6.5 with a 41-point total and gives Minnesota a 72% win probability to Atlanta's 28%. A to Z Sports' model (Nov 27) gives the Vikings 71%.",
-      category: "games",
-      sourceUrl: "https://www.dimers.com/nfl/predictions/2026_12_min_atl",
-      sourceLabel: "Dimers",
-    },
-    {
-      title: "Stefanski: Rees will be 'down on-field'",
-      detail: "Atlanta Falcons On SI via Yahoo (Thursday, Nov 26): Stefanski settled the week's open question: OC Tommy Rees calls plays from the sideline again in Minnesota, as he did in the Kansas City loss. 'He'll be down on-field,' Stefanski said. 'He's comfortable doing both. He's done both over the course of his career.' He did not say whose idea the move was, adding: 'We just have not been consistent enough... That's all of us.'",
-      category: "coaching",
-      sourceUrl: "https://sports.yahoo.com/nfl/articles/booth-sideline-falcons-kevin-stefanski-150004797.html",
-      sourceLabel: "Atlanta Falcons On SI (Yahoo)",
-    },
-    {
-      title: "Cousins, and 'they know that we know'",
-      detail: "Atlanta Falcons On SI (Thursday, Nov 26): Kirk Cousins, Atlanta's quarterback for the past two seasons, knows DC Jeff Ulbrich's defense, and he is 47-of-69 for 442 yards, two TDs and two picks in two games since returning to Minnesota. Stefanski: 'Sometimes it falls into the \"They know that we know that they know\" category,' and 'I don't think you overthink it. You change calls, you change signals.'",
-      category: "games",
-      sourceUrl: "https://www.si.com/nfl/falcons/onsi/falcons-face-a-different-kind-of-kirk-cousins-problem-against-vikings",
-      sourceLabel: "Atlanta Falcons On SI",
-    },
-    {
-      title: "Experts: 13 of 14 pick Minnesota",
-      detail: "atlantafalcons.com (Thursday, Nov 26): Will McFadden's roundup of 14 national picks has 13 taking the Vikings; ESPN's Seth Wickersham is the lone Atlanta pick. The Falcons are 2-2 on the road and 1-5 at home, and will wear white jerseys, white pants and red gloves at U.S. Bank Stadium (Falcons Wire, Nov 26).",
-      category: "games",
-      sourceUrl: "https://www.atlantafalcons.com/news/nfl-expert-picks-week-12-falcons-vikings",
-      sourceLabel: "atlantafalcons.com",
-    },
-    {
-      title: "Deablo comes off the injury report",
-      detail: "CBS Sports / RotoWire (Wednesday night, Nov 25): LB Divine Deablo was not listed on Wednesday's report, and per the team site's Will McFadden he is on track to play Sunday. Deablo fractured his right forearm, aggravated it against Cincinnati in Week 9 and missed the Kansas City game before the bye. His return would put the starting inside linebacker back on the field against Minnesota.",
-      category: "injuries",
-      sourceUrl: "https://www.cbssports.com/fantasy/football/news/falcons-divine-deablo-fades-wednesdays-injury-report/",
-      sourceLabel: "CBS Sports / RotoWire",
-    },
-    {
-      title: "Carolina wins; Atlanta is two games back",
-      detail: "Pro Football Network via Yahoo (Sunday, Nov 22): Carolina beat Baltimore 35-33 to reach 5-5, while Tampa Bay lost 31-21 at Detroit and New Orleans lost 21-13 at Chicago, leaving the Bucs, Saints and idle Falcons all at 3-7. PFN's simulation gives Carolina a 56% chance to win the NFC South, Tampa Bay 37%, Atlanta 4.4% and New Orleans 2.9%. Carolina visits Tampa Bay on Monday night, Nov 30; Atlanta closes the season at Carolina.",
-      category: "games",
-      sourceUrl: "https://sports.yahoo.com/articles/nfc-south-playoff-scenarios-standings-232014213.html",
-      sourceLabel: "Pro Football Network (Yahoo)",
+      sourceUrl: "https://www.espn.com/nfl/recap/_/gameId/401873084",
+      sourceLabel: "ESPN",
     },
   ],
 };
 
 export const INTERVIEWS = {
-  generatedAt: "2026-11-28T09:30:00Z",
-  windowLabel: "Bye Week + Game Week at Minnesota · Nov 15 → Nov 29",
+  generatedAt: "2026-11-30T10:30:00Z",
+  windowLabel: "Game Week at Minnesota + Detroit Week · Nov 23 → Dec 6",
   sessions: [
+    {
+      id: "penix-2026-11-29",
+      speaker: "Michael Penix Jr., Kevin Stefanski & Bijan Robinson",
+      role: "Quarterback, Head Coach & Running Back",
+      date: "2026-11-29",
+      venue: "U.S. Bank Stadium · Minneapolis",
+      session: "Week 12 at Minnesota · Postgame Press Conferences",
+      sourceUrl: "https://www.wjcl.com/article/falcons-stand-michael-penix-jr-after-turnover-plagued-loss/74559289",
+      summary: "After four turnovers turned a 14-14 game into a 28-14 loss, Penix owned the giveaways while Stefanski and Bijan Robinson closed ranks behind him. Stefanski said he never considered a quarterback change. Quotes via AP (WJCL), the AJC and NFL.com (via Heavy).",
+      pullQuote: "That will never be the case with me. Obviously, I've got to protect the ball.",
+      bullets: [
+        "Penix: 'All humans, we don't want to fail or look like a failure to anybody. So as a human, obviously, it's hard' (AP)",
+        "Penix on leading from behind: 'Guys are looking to the quarterback to rally you from behind' (AP)",
+        "Stefanski: 'He's a very, very conscientious player, and he's going to keep trying to get better' (AP); 'We'll continue to work and grind and get better' (AJC via Heavy)",
+        "Stefanski said he never considered putting in Andy Dalton, and that interceptions can involve factors beyond the quarterback (Heavy, Pro Football Network)",
+        "Robinson: 'We're going to back him,' and 'Everybody on this team is going to back him' (AP)",
+      ],
+      topics: ["vikings", "week-12", "postgame", "penix", "turnovers", "bijan"],
+    },
     {
       id: "stefanski-2026-11-27",
       speaker: "Kevin Stefanski, Jeff Ulbrich & Tommy Rees",
@@ -3477,25 +3491,6 @@ export const INTERVIEWS = {
         "Schedule per the AJC: meetings and lifts Monday and Tuesday, then the rest of the week off before Minnesota prep",
       ],
       topics: ["bye-week", "week-11", "terrell", "watts", "dotson", "nfc-south"],
-    },
-    {
-      id: "stefanski-2026-11-15",
-      speaker: "Kevin Stefanski",
-      role: "Head Coach",
-      date: "2026-11-15",
-      venue: "Mercedes-Benz Stadium · Atlanta",
-      session: "Week 10 vs. Kansas City · Postgame Press Conference",
-      sourceUrl: "https://www.espn.com/nfl/story/_/id/50495406/bijan-robinson-says-falcons-deserved-boos-loss-chiefs",
-      summary: "After a 35-13 loss that dropped Atlanta to 3-7 heading into the bye, Stefanski took responsibility for a third straight stalled offensive game, backed Michael Penix Jr. and explained moving OC Tommy Rees to the sideline. Quotes via ESPN, Falcons Wire and Heavy.",
-      pullQuote: "So, I'll take responsibility for everything that goes on in this football team.",
-      bullets: [
-        "Asked how much falls on Penix: 'The responsibility falls on me. All of this falls on me' (ESPN)",
-        "On Penix: 'Confident in Mike. He'll be better, just like all of us will be better' (ESPN via Heavy)",
-        "'Obviously, against a good football team, you have to play clean ball and we did not do that today' (Falcons Wire)",
-        "'Early in that game, we need to sustain drives, stay on the field, convert third downs. We did not do that' (Falcons Wire)",
-        "On Rees calling plays from the sideline: 'Tommy's done it from upstairs and downstairs but just trying to do something different' (Falcons Wire)",
-      ],
-      topics: ["chiefs", "week-10", "postgame", "penix", "rees", "bye-week"],
     },
   ],
 };
