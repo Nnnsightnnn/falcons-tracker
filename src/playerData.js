@@ -763,29 +763,6 @@ export const PLAYERS = [
     ],
   },
   {
-    id: "hartwig",
-    name: "Gus Hartwig",
-    number: 60,
-    position: "C",
-    positionGroup: "offense",
-    depthRank: 9,
-    height: 77, weight: 309, age: 24, experience: 2,
-    college: "Purdue",
-    acquired: "ps-2026",
-    stats: {},
-    form: 0,
-    status: "practice-squad",
-    psNote: "Signed Nov 10",
-    injuryNote: "Signed to the practice squad Tuesday (Nov 10) as interior depth after C Ryan Neuzil was traded to Baltimore (ESPN; Falcons Wire via Yahoo Sports). A 2025 undrafted free agent with the Jets out of Purdue, he was in Detroit's 2026 camp (ESPN). Jersey number per the ESPN roster.",
-    image: "https://a.espncdn.com/i/headshots/nfl/players/full/4432237.png",
-    career: [
-      { years: "2026–", team: "Atlanta Falcons", type: "NFL · practice squad (Nov 10)" },
-      { years: "2026", team: "Detroit Lions", type: "NFL · training camp" },
-      { years: "2025", team: "New York Jets", type: "NFL · undrafted free agent" },
-      { years: "College", team: "Purdue", type: "College" },
-    ],
-  },
-  {
     id: "jared-ivey",
     name: "Jared Ivey",
     number: 51,
@@ -1576,14 +1553,41 @@ export const PLAYERS = [
     stats: {},
     form: 0,
     status: "practice-squad",
-    injuryNote: "Signing with Atlanta on Monday (Nov 30), two days after Tua Tagovailoa's release, per ESPN's Adam Schefter and NFL Network's Ian Rapoport (ESPN; NFL.com). He is expected to begin on the practice squad (NFL.com, Athlon Sports via Yahoo), which lets the team elevate him on game days. Released by Indianapolis on Nov 20 and unclaimed on waivers; went 58.4% for 1,974 yards, 7 TD and 13 INT with the Colts this season after returning from the torn Achilles that ended his 2025 (ESPN). Stefanski still expects Michael Penix Jr. to start Sunday vs. Detroit. Contract terms and jersey number not yet published. Bio and ESPN ID per the ESPN roster API (Nov 30).",
-    psNote: "Signed Nov 30",
+    injuryNote: "Tuesday (Dec 1): signing made official on the practice squad (atlantafalcons.com; NBC Sports / PFT). SI's Albert Breer reported he is in line to remain on the practice squad through the rest of the season, with an injury needed for a promotion (Pro Football Rumors). He is not on the Week 13 depth chart, which lists Penix, Andy Dalton and Jack Strand (atlantafalcons.com). Career: 94 games over eight seasons, 96 TD passes, 68 INT (atlantafalcons.com). Earlier: agreed to sign Monday (Nov 30), two days after Tua Tagovailoa's release, per ESPN's Adam Schefter and NFL Network's Ian Rapoport (ESPN; NFL.com). He is expected to begin on the practice squad (NFL.com, Athlon Sports via Yahoo), which lets the team elevate him on game days. Released by Indianapolis on Nov 20 and unclaimed on waivers; went 58.4% for 1,974 yards, 7 TD and 13 INT with the Colts this season after returning from the torn Achilles that ended his 2025 (ESPN). Stefanski still expects Michael Penix Jr. to start Sunday vs. Detroit. Contract terms and jersey number not yet published. Bio and ESPN ID per the ESPN roster API (Nov 30).",
+    psNote: "Signed Dec 1",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/3917792.png",
     career: [
       { years: "2026–", team: "Atlanta Falcons", type: "NFL · practice squad" },
       { years: "2025–2026", team: "Indianapolis Colts", type: "NFL" },
       { years: "2019–2024", team: "New York Giants · Minnesota Vikings", type: "NFL · 2019 R1 #6" },
       { years: "2015–2018", team: "Duke", type: "College" },
+    ],
+  },
+  {
+    id: "darren-hall",
+    name: "Darren Hall",
+    number: 41,
+    position: "S",
+    positionGroup: "defense",
+    depthRank: 9,
+    height: 72,
+    weight: 190,
+    age: 26,
+    experience: 5,
+    college: "San Diego State",
+    acquired: "ps-2026",
+    stats: {},
+    form: 0,
+    status: "practice-squad",
+    injuryNote: "Signed to the practice squad Tuesday (Dec 1), alongside QB Daniel Jones, with C Gus Hartwig released (atlantafalcons.com; NBC Sports / PFT). His third stint in Atlanta: the Falcons drafted him in the fourth round (No. 108) in 2021, and he re-signed May 7, 2026, before going on injured reserve Aug 29 and being released Sept 8 (Wikipedia; Atlanta Falcons On SI). Also spent time with Indianapolis and Arizona, and was on Washington's practice squad from Oct 7 to Oct 20 this season (Wikipedia). Bio, jersey number and ESPN ID per the ESPN roster API (Dec 2).",
+    psNote: "Signed Dec 1",
+    image: "https://a.espncdn.com/i/headshots/nfl/players/full/4261606.png",
+    career: [
+      { years: "2026–", team: "Atlanta Falcons", type: "NFL · offseason (May-Sep), practice squad (Dec 1)" },
+      { years: "2026", team: "Washington Commanders", type: "NFL · practice squad" },
+      { years: "2023–2025", team: "Indianapolis Colts · Arizona Cardinals", type: "NFL" },
+      { years: "2021–2022", team: "Atlanta Falcons", type: "NFL · 2021 R4 #108" },
+      { years: "2017–2020", team: "San Diego State", type: "College" },
     ],
   },
   {
@@ -2091,7 +2095,7 @@ export const NEXT_GAME = {
   date: "2026-12-06",
   kickoff: "1:00 PM ET",
   tv: "CBS",
-  note: "Detroit week, Tuesday (Dec 1). Monday's moves: Stefanski named Michael Penix Jr. the starter for Sunday: 'I anticipate Mike being our starter. I believe in his ability to bounce back from yesterday' (ESPN), and The Athletic's Josh Kendall reported he stays the starter for the rest of the season (RotoWire). The same day Atlanta agreed to sign QB Daniel Jones, released by the Colts Nov 20, who is expected to begin on the practice squad (NFL.com, Athlon Sports via Yahoo); CBS Sports sees Week 14 at Cleveland as the earliest realistic Jones start. S Delarrin Turner-Yell (wrist) went to injured reserve (CBS Sports / RotoWire, ESPN), leaving the 53 one short with no corresponding move announced. Division: Carolina routed Tampa Bay 38-20 on Monday night behind Chuba Hubbard's 198 rushing yards and three TDs, so the Panthers lead at 6-5 and Atlanta, New Orleans and Tampa Bay are all 3-8 (NBC Sports). Detroit: Dan Campbell called LB Malcolm Rodriguez (ankle) and RG Tate Ratledge (ankle, knee) hard to judge: 'Tate's probably a little bit better than Malcolm right now. But, it's early' (Lions Wire via Yahoo). Pride of Detroit (via Yahoo) had the line opening at DET -4.5. Recap of Sunday: Atlanta (3-8) comes home off a 28-14 loss at Minnesota, its fourth straight defeat and sixth in seven games (AP, ClutchPoints). The Falcons tied it 14-14 in the third quarter before Michael Penix Jr. turned it over twice in the fourth (Byron Murphy's interception, then a backward pass recovered by Tyrion Ingram-Dawkins); he finished 14-of-21 for 175 yards with three interceptions and a lost fumble. Stefanski said he never considered going to Andy Dalton and Penix starts against Detroit: 'We'll continue to work and grind and get better' (AJC via Heavy; Pro Football Network via Yahoo). Bijan Robinson ran 27 times for 151 yards and a TD. Health: S Delarrin Turner-Yell dislocated his wrist and needs surgery (RotoWire, citing ESPN); CB Mike Ford Jr. (ribs, ankle) was also hurt in the first quarter; G Matthew Bergeron (back), WRs Jahan Dotson and Zachariah Branch (hamstrings), DB Billy Bowman Jr. and S DeMarcco Hellams missed Minnesota. The first Week 13 injury report comes Wednesday. Opponent: Detroit is 8-3 after a 39-35 Thanksgiving loss to Chicago (Standings Today, FanSided via Yahoo), so the Lions come in on extra rest. Dimers (Nov 29) has DET -3.5 with a 51.5 total and gives Atlanta a 34% win chance. Cleveland (away, Dec 13) is next.",
+  note: "Detroit week, Wednesday (Dec 2). Tuesday's moves: Atlanta made the Daniel Jones signing official on the practice squad, also signed S Darren Hall (its 2021 fourth-round pick) to the practice squad and released C Gus Hartwig (atlantafalcons.com; NBC Sports / PFT). SI's Albert Breer reported Jones is in line to stay on the practice squad the rest of the season, with an injury needed for a promotion, since Penix is still seen as the starter (Pro Football Rumors). The 53-man spot opened by Delarrin Turner-Yell's IR move was not filled. Depth chart: the team's unofficial Week 13 chart has no changes beyond Tagovailoa's release and Turner-Yell's IR move, with Penix, Andy Dalton and Jack Strand at QB, Hellams and Watts at safety and Bergeron at LG (atlantafalcons.com). Stefanski on Penix, Monday: 'Mike knows his responsibility in those moments' (atlantafalcons.com). Line: Detroit has moved from -3.5 to -5.5 and the total from 48.5 to a slate-high 52.5 at BetMGM, with 92% of spread tickets on the Lions (RotoWire); DraftKings has DET -5.5, Lions -265 / Falcons +217 (SI). Atlanta has lost four straight, all by at least 14 points (SI), and has a league-worst -13 turnover differential (NBC Sports). Detroit health: Dan Campbell on 97.1 The Ticket expects S Chuck Clark (hamstring) back: 'We get Chuck back this week. That would help' (Heavy via Yahoo); rookie edge Derrick Moore was in a walking boot and the Lions hope he can practice by Thursday, while DJ Wonnum is 'feeling better' (Particle, citing Heavy). Atlanta health: Dotson and Branch (hamstrings) are on early injury trackers (RotoWire); the first Week 13 injury report comes Wednesday afternoon. Detroit is 8-3, Atlanta 3-8. Cleveland (away, Dec 13) is next.",
 };
 
 // =========================================
@@ -2478,17 +2482,17 @@ export const NFC_SOUTH_STANDINGS_2026 = [
 // NEWS DIGEST — refreshed daily by scheduled task
 // =========================================
 export const NEWS_DIGEST = {
-  generatedAt: "2026-12-01T10:30:00Z",
+  generatedAt: "2026-12-02T10:00:00Z",
   cover: {
-    kicker: "Detroit week, Tuesday: Stefanski keeps Penix as the starter ('I believe in his ability to bounce back') as Atlanta adds Daniel Jones to the practice squad; Turner-Yell to IR; Carolina routs Tampa Bay and leads the NFC South at 6-5",
-    headLine1: "Penix keeps the job.",
-    headEm: "Daniel Jones joins the building.",
-    headLine3: "A day after four turnovers, Stefanski stands by his quarterback and adds a veteran behind him.",
-    deck: "Tuesday (Dec 1): Monday brought both answers. Kevin Stefanski: 'I anticipate Mike being our starter. I believe in his ability to bounce back from yesterday' (ESPN), and The Athletic's Josh Kendall reported Michael Penix Jr. stays the starter for the rest of the season (RotoWire). Penix has one TD pass and nine interceptions over the four-game losing streak (AP). Hours later Atlanta agreed to sign Daniel Jones, released by the Colts Nov 20, who is expected to start on the practice squad (NFL.com, Athlon Sports via Yahoo), joining Andy Dalton and Jack Strand behind Penix. S Delarrin Turner-Yell (wrist) went to injured reserve (CBS Sports / RotoWire). On Monday night Carolina beat Tampa Bay 38-20, so the Panthers lead at 6-5 and Atlanta, New Orleans and Tampa Bay sit at 3-8 (NBC Sports). Detroit (8-3) visits Sunday at 1 PM ET; the line opened DET -4.5 (Pride of Detroit via Yahoo).",
+    kicker: "Detroit week, Wednesday: Daniel Jones' signing is official, and SI's Albert Breer expects him to stay on the practice squad behind Penix; Darren Hall returns, Gus Hartwig released; Lions move to -5.5 with a slate-high 52.5 total",
+    headLine1: "Jones is in the building.",
+    headEm: "Penix still has the keys.",
+    headLine3: "The veteran signs to the practice squad as Detroit's line climbs two points toward the Lions.",
+    deck: "Wednesday (Dec 2): Atlanta made it official Tuesday, signing QB Daniel Jones and S Darren Hall, its 2021 fourth-round pick, to the practice squad and releasing C Gus Hartwig (atlantafalcons.com; NBC Sports / PFT). SI's Albert Breer reported Jones is in line to stay on the practice squad the rest of the season unless an injury forces a promotion (Pro Football Rumors), and the team's Week 13 depth chart is unchanged at the top: Michael Penix Jr., Andy Dalton, Jack Strand (atlantafalcons.com). The market has moved against Atlanta: Detroit opened -3.5 and is now -5.5, with the total up from 48.5 to a slate-high 52.5 (RotoWire). Dan Campbell expects S Chuck Clark back for Detroit (Heavy via Yahoo). The first Week 13 injury report comes this afternoon; Detroit (8-3) visits Sunday at 1 PM ET on CBS.",
     byline: "The Tracker Desk",
     filedFrom: "Flowery Branch",
     photoId: "penix-jr",
-    stampLabel: "Tue Dec 1 · Detroit week · Penix stays QB1 · Daniel Jones to the practice squad · Turner-Yell to IR · CAR 38, TB 20: Panthers 6-5, ATL/NO/TB 3-8 · Next: DET (8-3), Sun Dec 6, 1 PM ET, CBS · Opened DET -4.5",
+    stampLabel: "Wed Dec 2 \u00b7 Detroit week \u00b7 Jones signs to the practice squad (official) \u00b7 Darren Hall back, Hartwig released \u00b7 Depth chart unchanged: Penix QB1 \u00b7 Line DET -5.5 (opened -3.5), total 52.5 \u00b7 Next: DET (8-3), Sun Dec 6, 1 PM ET, CBS",
     // Custom cover photo. If the file at coverImageUrl 404s, the MagazineView
     // CoverImage component gracefully falls back to the photoId headshot.
     // STATUS (2026-07-20 scheduled run): cover request QUEUED, ending the two-cycle skip streak.
@@ -3219,9 +3223,13 @@ export const NEWS_DIGEST = {
     // (four Penix turnovers, Bijan 151, Turner-Yell wrist surgery, Stefanski sticks with Penix, Detroit next); fallback photoId kept at penix-jr. Pointer unchanged.
     // STATUS (2026-12-01 cloud run): image request SKIPPED (cloud run). Kicker and deck rotated onto Detroit week Tuesday (Penix stays
     // QB1, Daniel Jones to the practice squad, Turner-Yell to IR, CAR 38-20 over TB); fallback photoId kept at penix-jr. Pointer unchanged.
+    // STATUS (2026-12-02 cloud run): image request SKIPPED (cloud run). Kicker and deck rotated onto Detroit week Wednesday (Jones official
+    // on the practice squad, Breer: stays there, Darren Hall signed, Hartwig released, depth chart unchanged, DET -5.5 / 52.5); fallback photoId kept at penix-jr. Pointer unchanged.
     coverImageUrl: "/falcons-tracker/assets/cover/2026-09-25-penix-lambeau-return.jpg",
   },
   sources: [
+    "atlantafalcons.com (Dec 1)", "NBC Sports / PFT (Dec 1)", "Pro Football Rumors (Dec 1)", "SI Betting (Dec 1)", "NBC Sports (Dec 1)",
+    "RotoWire (Dec 1)", "Heavy (Yahoo, Dec 1)", "Particle / Heavy (Dec 1)", "Wikipedia (Darren Hall)", "Atlanta Falcons On SI (May 7)", "ESPN roster API (Dec 2)",
     "ESPN (Nov 30)", "NBC Sports / PFT (Nov 30)", "RotoWire (Nov 30)", "AP (ABC News, Nov 30)", "NFL.com (Nov 30)", "Athlon Sports (Yahoo, Nov 30)",
     "CBS Sports (Nov 30)", "CBS Sports / RotoWire (Nov 30)", "ESPN transactions (Nov 30)", "USA TODAY (Yahoo, Dec 1)", "atlantafalcons.com (Nov 30)",
     "NBC Sports (Dec 1)", "Pride of Detroit (Yahoo, Nov 30)", "Lions Wire (Yahoo, Dec 1)", "Heavy (Yahoo, Dec 1)", "ESPN roster API (Dec 1)",
@@ -3321,6 +3329,48 @@ export const NEWS_DIGEST = {
   ],
   topics: [
     {
+      title: "Jones official, and staying on the practice squad",
+      detail: "atlantafalcons.com and NBC Sports / PFT (Tuesday, Dec 1): Atlanta made Daniel Jones' practice-squad signing official. SI's Albert Breer reported he is in line to remain on the practice squad through the rest of the season, with an injury needed for a promotion since Penix is still seen as the starter (Pro Football Rumors). Jones has 94 career games, 96 TD passes and 68 INT (atlantafalcons.com).",
+      category: "contracts",
+      sourceUrl: "https://www.atlantafalcons.com/news/atlanta-falcons-sign-qb-daniel-jones-practice-squad",
+      sourceLabel: "atlantafalcons.com",
+    },
+    {
+      title: "Darren Hall back again; Hartwig released",
+      detail: "atlantafalcons.com (Tuesday, Dec 1): the Falcons also signed S Darren Hall to the practice squad and released C Gus Hartwig. Hall was Atlanta's 2021 fourth-round pick (No. 108), re-signed in May, went on IR in August and was released Sept 8; he spent part of October on Washington's practice squad (Wikipedia). The 53-man spot left by Turner-Yell's IR move is still open.",
+      category: "general",
+      sourceUrl: "https://www.atlantafalcons.com/news/atlanta-falcons-sign-qb-daniel-jones-practice-squad",
+      sourceLabel: "atlantafalcons.com",
+    },
+    {
+      title: "Week 13 depth chart: no changes up top",
+      detail: "atlantafalcons.com (Tuesday, Dec 1): the unofficial chart has no changes beyond Tua Tagovailoa's release and Delarrin Turner-Yell's IR move. QB reads Penix, Andy Dalton, Jack Strand; Jones is not listed. Olamide Zaccheaus stays the top kick returner and Zachariah Branch the punt returner.",
+      category: "coaching",
+      sourceUrl: "https://www.atlantafalcons.com/news/atlanta-falcons-week-13-depth-chart-vs-detroit-lions",
+      sourceLabel: "atlantafalcons.com",
+    },
+    {
+      title: "Line climbs to Lions -5.5, total 52.5",
+      detail: "RotoWire (Tuesday, Dec 1): at BetMGM Detroit moved from -3.5 to -5.5 and the total from 48.5 to a slate-high 52.5, with 92% of spread tickets and 89% of the handle on the Lions. DraftKings has Lions -265, Falcons +217 (SI). Atlanta has lost four straight by at least 14 and is 3-8 against the spread (SI).",
+      category: "games",
+      sourceUrl: "https://www.rotowire.com/football/article/nfl-week-13-odds-biggest-line-moves-betting-splits-and-key-injuries-149550",
+      sourceLabel: "RotoWire",
+    },
+    {
+      title: "Campbell expects Chuck Clark back",
+      detail: "Heavy via Yahoo (Tuesday, Dec 1): Dan Campbell on 97.1 The Ticket: 'We get Chuck back this week. That would help.' The Lions safety (hamstring) missed the Thanksgiving loss to Chicago. Rookie edge Derrick Moore was seen in a walking boot and Detroit hopes he can practice by Thursday; Campbell said DJ Wonnum is 'feeling better' (Particle, citing Heavy).",
+      category: "injuries",
+      sourceUrl: "https://sports.yahoo.com/nfl/articles/lions-latest-chuck-clark-injury-220320973.html",
+      sourceLabel: "Heavy (Yahoo)",
+    },
+    {
+      title: "The turnover problem, by the numbers",
+      detail: "NBC Sports (Tuesday, Dec 1): Atlanta's -13 turnover differential is the league's worst and Penix has 10 interceptions; since Week 8 he is at 54.5% with one TD and nine INT (atlantafalcons.com). Detroit brings 40 sacks, second in the NFL, and Jahmyr Gibbs leads the league with 1,303 rushing yards and 16 rushing TDs.",
+      category: "games",
+      sourceUrl: "https://www.nbcsports.com/nfl/news/lions-vs-falcons-prediction-odds-expert-picks-qb-matchup-injury-update-betting-trends-and-stats",
+      sourceLabel: "NBC Sports",
+    },
+    {
       title: "Stefanski: Penix is still the starter",
       detail: "ESPN (Monday, Nov 30): 'I anticipate Mike being our starter. I believe in his ability to bounce back from yesterday,' Stefanski said at his Monday news conference, adding, 'Obviously Mike understands his role in winning the turnover margin.' The Athletic's Josh Kendall reported Penix stays the starter for the rest of the season (RotoWire). Penix has one TD pass and nine interceptions over the four-game skid (AP).",
       category: "coaching",
@@ -3328,25 +3378,11 @@ export const NEWS_DIGEST = {
       sourceLabel: "ESPN",
     },
     {
-      title: "Daniel Jones signs, starts on the practice squad",
-      detail: "NFL.com and Athlon Sports via Yahoo (Monday, Nov 30): Atlanta is signing QB Daniel Jones, per NFL Network and ESPN, and he is expected to begin on the practice squad, two days after Tua Tagovailoa's release. The Colts released Jones on Nov 20; he went 58.4% for 1,974 yards, 7 TD and 13 INT in Indianapolis this year after returning from a torn Achilles (ESPN). CBS Sports sees Week 14 at Cleveland as his earliest realistic start. Terms not published.",
-      category: "contracts",
-      sourceUrl: "https://www.nfl.com/news/falcons-daniel-jones-signing",
-      sourceLabel: "NFL.com",
-    },
-    {
       title: "Turner-Yell goes to injured reserve",
       detail: "CBS Sports / RotoWire, citing ESPN's Marc Raimondi (Monday night, Nov 30): S Delarrin Turner-Yell (dislocated wrist) was placed on IR two days after his promotion to the 53 and will miss at least four games, with Week 17 vs. New Orleans his earliest return. No corresponding roster move was announced, leaving a 53-man spot open.",
       category: "injuries",
       sourceUrl: "https://www.cbssports.com/fantasy/football/news/falcons-delarrin-turner-yell-goes-to-ir/",
       sourceLabel: "CBS Sports / RotoWire",
-    },
-    {
-      title: "Panthers rout Bucs, lead the South at 6-5",
-      detail: "NBC Sports (Monday night, Nov 30): Carolina beat Tampa Bay 38-20 as Chuba Hubbard ran 25 times for 198 yards and three TDs and the defense sacked Baker Mayfield six times. The Panthers are 6-5; Atlanta, New Orleans and Tampa Bay are all 3-8, three games back with six to play.",
-      category: "games",
-      sourceUrl: "https://nbcphiladelphia.com/news/sports/nfl/panthers-buccaneers-score-bryce-young-baker-mayfield/4505134",
-      sourceLabel: "NBC Sports",
     },
     {
       title: "Vikings 28, Falcons 14",
@@ -3375,34 +3411,6 @@ export const NEWS_DIGEST = {
       category: "games",
       sourceUrl: "https://www.atlantafalcons.com/news/game-breakdown-what-happened-in-falcons-vs-vikings",
       sourceLabel: "atlantafalcons.com",
-    },
-    {
-      title: "Jammie Robinson picks off Cousins",
-      detail: "atlantafalcons.com (Nov 29): newly promoted S Jammie Robinson intercepted Kirk Cousins in the third quarter, the fifth interception by a Falcons defender this season. Minnesota ran seven plays from the 7-yard line or closer without scoring (AP). Cousins finished 19-of-29 for 186 yards, a TD and an interception.",
-      category: "games",
-      sourceUrl: "https://www.atlantafalcons.com/news/game-breakdown-what-happened-in-falcons-vs-vikings",
-      sourceLabel: "atlantafalcons.com",
-    },
-    {
-      title: "Lions: Rodriguez and Ratledge day to day",
-      detail: "Lions Wire via Yahoo (Monday, Nov 30): Dan Campbell said LB Malcolm Rodriguez (ankle) 'wasn't moving around great today' and RG Tate Ratledge (ankle, knee) is in the same boat: 'Tate's probably a little bit better than Malcolm right now. But, it's early.' CB DJ Reed came through his Thanksgiving return no worse. Detroit is 8-3 after a 39-35 loss to Chicago (Heavy via Yahoo).",
-      category: "injuries",
-      sourceUrl: "https://sports.yahoo.com/nfl/articles/lions-injury-dan-campbell-comments-004527383.html",
-      sourceLabel: "Lions Wire (Yahoo)",
-    },
-    {
-      title: "Line opens Lions -4.5",
-      detail: "Pride of Detroit via Yahoo (Monday, Nov 30): the Week 13 line opened with Detroit favored by 4.5 for Sunday's 1 PM ET game at Mercedes-Benz Stadium, noting Atlanta has lost its last four games by 14 or more. Dimers (Nov 29) had DET -3.5 with a 51.5 total and a 34% Atlanta win chance.",
-      category: "games",
-      sourceUrl: "https://sports.yahoo.com/betting/articles/lions-vs-falcons-odds-opening-130000438.html",
-      sourceLabel: "Pride of Detroit (Yahoo)",
-    },
-    {
-      title: "Tua clears waivers",
-      detail: "ESPN (Monday, Nov 30): Tua Tagovailoa cleared waivers and is an unrestricted free agent after Atlanta waived him Saturday (Nov 28) by mutual agreement (Pro Football Rumors). He signed a one-year deal in March, lost the starting job to Michael Penix Jr. and played three snaps as a Falcon. Penix, Andy Dalton and Jack Strand are the quarterbacks on the 53.",
-      category: "contracts",
-      sourceUrl: "https://www.profootballrumors.com/2026/11/falcons-release-qb-tua-tagovailoa",
-      sourceLabel: "Pro Football Rumors",
     },
     {
       title: "Who missed Minnesota",
