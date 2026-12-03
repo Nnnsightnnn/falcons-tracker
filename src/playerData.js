@@ -165,7 +165,7 @@ export const PLAYERS = [
     stats: { receptions: 31, recYds: 366, recTDs: 2, targets: 54 },
     form: 6.6,
     status: "questionable",
-    injuryNote: "Hamstring. Wednesday (Nov 25), first Week 12 report (atlantafalcons.com): did not practice (hamstring), a new listing. Thursday (Nov 26), second Week 12 report (atlantafalcons.com): did not practice (hamstring) for a second straight day. Friday (Nov 27), final Week 12 report (atlantafalcons.com): did not practice (hamstring) for a third straight day and ruled OUT at Minnesota. Falcons Wire expects Olamide Zaccheaus and Beaux Collins to absorb his snaps, with a possible practice-squad elevation for WR Vinny Anthony. Status set to questionable because the tracker schema has no single-game 'out' value.",
+    injuryNote: "Hamstring. Wednesday (Nov 25), first Week 12 report (atlantafalcons.com): did not practice (hamstring), a new listing. Thursday (Nov 26), second Week 12 report (atlantafalcons.com): did not practice (hamstring) for a second straight day. Friday (Nov 27), final Week 12 report (atlantafalcons.com): did not practice (hamstring) for a third straight day and ruled OUT at Minnesota. Falcons Wire expects Olamide Zaccheaus and Beaux Collins to absorb his snaps, with a possible practice-squad elevation for WR Vinny Anthony. Status set to questionable because the tracker schema has no single-game 'out' value. Wednesday (Dec 2), first Week 13 report (Atlanta Falcons On SI, Falcons Wire): did not practice (hamstring).",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/4361409.png",
     contract: { years: 2, total: 17000000, guaranteed: 8500000, apy: 8500000, throughYear: 2027, cap2026: 7500000 },
     career: [
@@ -326,7 +326,7 @@ export const PLAYERS = [
     stats: {},
     form: 7.8,
     status: "questionable",
-    injuryNote: "LG · signed 4yr/$96M extension Aug 1, 2026 (through 2030) Wednesday (Nov 25), first Week 12 report (atlantafalcons.com): did not practice (back); Falcons Wire listed it as a hamstring, but the official report says back. Thursday (Nov 26), second Week 12 report (atlantafalcons.com): did not practice (back) for a second straight day; the team site says Kyle Hinton would back him up. Friday (Nov 27), final Week 12 report (atlantafalcons.com): did not practice (back) for a third straight day and ruled OUT at Minnesota. Stefanski on Hinton: 'Obviously, Kyle has played in there. We feel comfortable with him, if it is him' (Falcons Wire, Nov 27). Status set to questionable because the tracker schema has no single-game 'out' value.",
+    injuryNote: "LG · signed 4yr/$96M extension Aug 1, 2026 (through 2030) Wednesday (Nov 25), first Week 12 report (atlantafalcons.com): did not practice (back); Falcons Wire listed it as a hamstring, but the official report says back. Thursday (Nov 26), second Week 12 report (atlantafalcons.com): did not practice (back) for a second straight day; the team site says Kyle Hinton would back him up. Friday (Nov 27), final Week 12 report (atlantafalcons.com): did not practice (back) for a third straight day and ruled OUT at Minnesota. Stefanski on Hinton: 'Obviously, Kyle has played in there. We feel comfortable with him, if it is him' (Falcons Wire, Nov 27). Status set to questionable because the tracker schema has no single-game 'out' value. Wednesday (Dec 2), first Week 13 report (Atlanta Falcons On SI, Falcons Wire): limited (back), back on the field after missing the Minnesota game.",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/4568510.png",
     contract: { years: 4, total: 96000000, guaranteed: 60000000, apy: 24000000, throughYear: 2030, cap2026: 7000000 },
     career: [{ years: "2023–", team: "Atlanta Falcons", type: "NFL" }],
@@ -1028,7 +1028,7 @@ export const PLAYERS = [
     stats: {},
     form: 0,
     status: "questionable",
-    injuryNote: "Hamstring. Strained in the fourth quarter of the 31-23 loss to Chicago (Oct 18) and listed doubtful to return (atlantafalcons.com); Stefanski had no update Monday (Oct 19, AP). Returned in Week 3 from a late-Nov 2025 Achilles rupture; in the nickel/slot mix behind Avieon Terrell. Wednesday (Oct 21), first Week 7 report: did not participate (hamstring) (atlantafalcons.com). Did not practice Wednesday or Thursday (Oct 21-22, hamstring) of 49ers week (official report via 49ers Webzone). Friday (Oct 23), final Week 7 report (atlantafalcons.com): did not practice and ruled OUT vs. San Francisco (hamstring). Status kept at questionable because the tracker schema has no single-game 'out' value. Wednesday (Oct 28), first Week 8 report (buccaneers.com, Falcons Wire): did not practice (hamstring). Thursday (Oct 29, atlantafalcons.com): returned to practice, limited (hamstring). Friday (Oct 30), final Week 8 report (atlantafalcons.com): limited (hamstring), listed QUESTIONABLE vs. Tampa Bay. Saturday (Oct 31): downgraded to OUT vs. Tampa Bay (hamstring), his second straight missed game; Sydney Brown, last week's primary nickel, is the likely fill-in if Avieon Terrell cannot go (atlantafalcons.com). Wednesday (Nov 4), estimated Week 9 report after a walkthrough on arrival in Madrid (atlantafalcons.com): full (hamstring), back to full participation after missing two games (Atlanta Falcons On SI). Thursday (Nov 5), first full practice in Madrid (atlantafalcons.com official report): full (hamstring) for a second straight day. Friday (Nov 6), final Week 9 report (atlantafalcons.com): full (hamstring) for a third straight day with no game designation, cleared to play vs. Cincinnati. Wednesday (Nov 25), first Week 12 report (atlantafalcons.com): did not practice (hamstring) again. Thursday (Nov 26), second Week 12 report (atlantafalcons.com): did not practice (hamstring) for a second straight day; Falcons Wire says rookie Avieon Terrell would likely replace him if he is held out Sunday. Friday (Nov 27), final Week 12 report (atlantafalcons.com): did not practice (hamstring) for a third straight day and ruled OUT at Minnesota. Rookie Avieon Terrell is the likely nickel replacement (Falcons Wire, Atlanta Falcons On SI). Status set to questionable because the tracker schema has no single-game 'out' value.",
+    injuryNote: "Hamstring. Strained in the fourth quarter of the 31-23 loss to Chicago (Oct 18) and listed doubtful to return (atlantafalcons.com); Stefanski had no update Monday (Oct 19, AP). Returned in Week 3 from a late-Nov 2025 Achilles rupture; in the nickel/slot mix behind Avieon Terrell. Wednesday (Oct 21), first Week 7 report: did not participate (hamstring) (atlantafalcons.com). Did not practice Wednesday or Thursday (Oct 21-22, hamstring) of 49ers week (official report via 49ers Webzone). Friday (Oct 23), final Week 7 report (atlantafalcons.com): did not practice and ruled OUT vs. San Francisco (hamstring). Status kept at questionable because the tracker schema has no single-game 'out' value. Wednesday (Oct 28), first Week 8 report (buccaneers.com, Falcons Wire): did not practice (hamstring). Thursday (Oct 29, atlantafalcons.com): returned to practice, limited (hamstring). Friday (Oct 30), final Week 8 report (atlantafalcons.com): limited (hamstring), listed QUESTIONABLE vs. Tampa Bay. Saturday (Oct 31): downgraded to OUT vs. Tampa Bay (hamstring), his second straight missed game; Sydney Brown, last week's primary nickel, is the likely fill-in if Avieon Terrell cannot go (atlantafalcons.com). Wednesday (Nov 4), estimated Week 9 report after a walkthrough on arrival in Madrid (atlantafalcons.com): full (hamstring), back to full participation after missing two games (Atlanta Falcons On SI). Thursday (Nov 5), first full practice in Madrid (atlantafalcons.com official report): full (hamstring) for a second straight day. Friday (Nov 6), final Week 9 report (atlantafalcons.com): full (hamstring) for a third straight day with no game designation, cleared to play vs. Cincinnati. Wednesday (Nov 25), first Week 12 report (atlantafalcons.com): did not practice (hamstring) again. Thursday (Nov 26), second Week 12 report (atlantafalcons.com): did not practice (hamstring) for a second straight day; Falcons Wire says rookie Avieon Terrell would likely replace him if he is held out Sunday. Friday (Nov 27), final Week 12 report (atlantafalcons.com): did not practice (hamstring) for a third straight day and ruled OUT at Minnesota. Rookie Avieon Terrell is the likely nickel replacement (Falcons Wire, Atlanta Falcons On SI). Status set to questionable because the tracker schema has no single-game 'out' value. Wednesday (Dec 2), first Week 13 report (Atlanta Falcons On SI, Falcons Wire): did not practice (hamstring).",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/4431194.png",
     contract: { years: 4, total: 5200000, guaranteed: 950000, apy: 1300000, throughYear: 2028, cap2026: 1100000 },
     career: [{ years: "2025–", team: "Atlanta Falcons", type: "NFL" }],
@@ -1099,7 +1099,7 @@ export const PLAYERS = [
     stats: { tackles: 36 },
     form: 6.6,
     status: "questionable",
-    injuryNote: "Named the next man up at safety by Kevin Stefanski on Monday (Nov 9) after the Jessie Bates III trade (Falcons Wire). Xavier Watts and Sydney Brown are also expected to absorb Bates' snaps. Earlier: limited (shoulder) on the Week 8 reports (Oct 28-29). Wednesday (Nov 11): listed as the starting safety alongside Xavier Watts on the unofficial Week 10 depth chart, with Sydney Brown as the backup (atlantafalcons.com). Sunday (Nov 15): first start in place of the traded Jessie Bates III, with a game-high 11 tackles in the 35-13 loss to Kansas City (Atlanta Falcons On SI). Wednesday (Nov 25), first Week 12 report (atlantafalcons.com): did not practice (foot), a new listing. Thursday (Nov 26), second Week 12 report (atlantafalcons.com): did not practice (foot) for a second straight day. Per the team site, DC Jeff Ulbrich said Sydney Brown and Jammie Robinson would get the work at safety if Hellams cannot play. Friday (Nov 27), final Week 12 report (atlantafalcons.com): did not practice (foot) for a third straight day and ruled OUT at Minnesota. Sydney Brown is expected to start, with Jammie Robinson in the rotation; Ulbrich: 'Jammie and Sydney are both ready' (AJC). Status set to questionable because the tracker schema has no single-game 'out' value.",
+    injuryNote: "Named the next man up at safety by Kevin Stefanski on Monday (Nov 9) after the Jessie Bates III trade (Falcons Wire). Xavier Watts and Sydney Brown are also expected to absorb Bates' snaps. Earlier: limited (shoulder) on the Week 8 reports (Oct 28-29). Wednesday (Nov 11): listed as the starting safety alongside Xavier Watts on the unofficial Week 10 depth chart, with Sydney Brown as the backup (atlantafalcons.com). Sunday (Nov 15): first start in place of the traded Jessie Bates III, with a game-high 11 tackles in the 35-13 loss to Kansas City (Atlanta Falcons On SI). Wednesday (Nov 25), first Week 12 report (atlantafalcons.com): did not practice (foot), a new listing. Thursday (Nov 26), second Week 12 report (atlantafalcons.com): did not practice (foot) for a second straight day. Per the team site, DC Jeff Ulbrich said Sydney Brown and Jammie Robinson would get the work at safety if Hellams cannot play. Friday (Nov 27), final Week 12 report (atlantafalcons.com): did not practice (foot) for a third straight day and ruled OUT at Minnesota. Sydney Brown is expected to start, with Jammie Robinson in the rotation; Ulbrich: 'Jammie and Sydney are both ready' (AJC). Status set to questionable because the tracker schema has no single-game 'out' value. Wednesday (Dec 2), first Week 13 report (Atlanta Falcons On SI, Falcons Wire): limited (foot); the AJC's Daniel Flick reported he expects to play Sunday (Atlanta Falcons On SI).",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/4567111.png",
     contract: { years: 4, total: 3800000, guaranteed: 200000, apy: 950000, throughYear: 2026, cap2026: 1100000 },
     career: [{ years: "2023–", team: "Atlanta Falcons", type: "NFL" }],
@@ -1146,7 +1146,7 @@ export const PLAYERS = [
     stats: {},
     form: 0,
     status: "questionable",
-    injuryNote: "Hamstring. Left the 16-0 loss at Tampa Bay (Nov 1) with a hamstring injury and did not return (AP). Ruled out for Week 9 vs. Cincinnati in Madrid by Stefanski on Monday (Nov 2), who was 'not sure, long term, how many games' the injury will cost (AJC); not ruled out of missing Week 10 vs. Kansas City as well. Jahan Dotson takes over punt returns and Olamide Zaccheaus figures to absorb slot snaps (AJC). Status kept at questionable because the tracker schema has no single-game 'out' value. Wednesday (Nov 4), estimated Week 9 report after a walkthrough on arrival in Madrid (atlantafalcons.com): did not participate (hamstring). Thursday (Nov 5), first full practice in Madrid (atlantafalcons.com official report): did not participate (hamstring); already ruled out for Sunday. Friday (Nov 6), final Week 9 report (atlantafalcons.com): did not practice (hamstring) and officially ruled OUT vs. Cincinnati. Sunday (Nov 8): INACTIVE for the 34-17 loss to Cincinnati in Madrid (Falcons Wire). Next chance: Week 10 vs. Kansas City (Nov 15); watch Wednesday's first report. Wednesday (Nov 11), first Week 10 report (atlantafalcons.com): did not practice (hamstring). Still listed at punt returner on the unofficial depth chart. Thursday (Nov 12, atlantafalcons.com): did not practice (hamstring) for a second straight day. Friday (Nov 13), final Week 10 report (atlantafalcons.com): did not practice (hamstring) and ruled OUT vs. Kansas City, his second straight missed game. Status kept at questionable because the tracker schema has no single-game 'out' value. Sunday (Nov 15): missed the Kansas City game (hamstring), his second straight absence; the Week 11 bye follows. Wednesday (Nov 25), first Week 12 report (atlantafalcons.com): did not practice (hamstring) despite going through warmups at Monday's unofficial session. Thursday (Nov 26), second Week 12 report (atlantafalcons.com): did not practice (hamstring) for a second straight day. Friday (Nov 27), final Week 12 report (atlantafalcons.com): did not practice (hamstring) for a third straight day and ruled OUT at Minnesota. It is his third straight missed game (AJC). Status set to questionable because the tracker schema has no single-game 'out' value.",
+    injuryNote: "Hamstring. Left the 16-0 loss at Tampa Bay (Nov 1) with a hamstring injury and did not return (AP). Ruled out for Week 9 vs. Cincinnati in Madrid by Stefanski on Monday (Nov 2), who was 'not sure, long term, how many games' the injury will cost (AJC); not ruled out of missing Week 10 vs. Kansas City as well. Jahan Dotson takes over punt returns and Olamide Zaccheaus figures to absorb slot snaps (AJC). Status kept at questionable because the tracker schema has no single-game 'out' value. Wednesday (Nov 4), estimated Week 9 report after a walkthrough on arrival in Madrid (atlantafalcons.com): did not participate (hamstring). Thursday (Nov 5), first full practice in Madrid (atlantafalcons.com official report): did not participate (hamstring); already ruled out for Sunday. Friday (Nov 6), final Week 9 report (atlantafalcons.com): did not practice (hamstring) and officially ruled OUT vs. Cincinnati. Sunday (Nov 8): INACTIVE for the 34-17 loss to Cincinnati in Madrid (Falcons Wire). Next chance: Week 10 vs. Kansas City (Nov 15); watch Wednesday's first report. Wednesday (Nov 11), first Week 10 report (atlantafalcons.com): did not practice (hamstring). Still listed at punt returner on the unofficial depth chart. Thursday (Nov 12, atlantafalcons.com): did not practice (hamstring) for a second straight day. Friday (Nov 13), final Week 10 report (atlantafalcons.com): did not practice (hamstring) and ruled OUT vs. Kansas City, his second straight missed game. Status kept at questionable because the tracker schema has no single-game 'out' value. Sunday (Nov 15): missed the Kansas City game (hamstring), his second straight absence; the Week 11 bye follows. Wednesday (Nov 25), first Week 12 report (atlantafalcons.com): did not practice (hamstring) despite going through warmups at Monday's unofficial session. Thursday (Nov 26), second Week 12 report (atlantafalcons.com): did not practice (hamstring) for a second straight day. Friday (Nov 27), final Week 12 report (atlantafalcons.com): did not practice (hamstring) for a third straight day and ruled OUT at Minnesota. It is his third straight missed game (AJC). Status set to questionable because the tracker schema has no single-game 'out' value. Wednesday (Dec 2), first Week 13 report (Atlanta Falcons On SI, Falcons Wire): FULL (hamstring), his first full practice since the Week 8 injury at Tampa Bay after missing four games.",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/4870612.png",
     contract: { years: 4, total: 5800000, guaranteed: 1850000, apy: 1450000, throughYear: 2029, cap2026: 1100000 },
     career: [
@@ -2095,7 +2095,7 @@ export const NEXT_GAME = {
   date: "2026-12-06",
   kickoff: "1:00 PM ET",
   tv: "CBS",
-  note: "Detroit week, Wednesday (Dec 2). Tuesday's moves: Atlanta made the Daniel Jones signing official on the practice squad, also signed S Darren Hall (its 2021 fourth-round pick) to the practice squad and released C Gus Hartwig (atlantafalcons.com; NBC Sports / PFT). SI's Albert Breer reported Jones is in line to stay on the practice squad the rest of the season, with an injury needed for a promotion, since Penix is still seen as the starter (Pro Football Rumors). The 53-man spot opened by Delarrin Turner-Yell's IR move was not filled. Depth chart: the team's unofficial Week 13 chart has no changes beyond Tagovailoa's release and Turner-Yell's IR move, with Penix, Andy Dalton and Jack Strand at QB, Hellams and Watts at safety and Bergeron at LG (atlantafalcons.com). Stefanski on Penix, Monday: 'Mike knows his responsibility in those moments' (atlantafalcons.com). Line: Detroit has moved from -3.5 to -5.5 and the total from 48.5 to a slate-high 52.5 at BetMGM, with 92% of spread tickets on the Lions (RotoWire); DraftKings has DET -5.5, Lions -265 / Falcons +217 (SI). Atlanta has lost four straight, all by at least 14 points (SI), and has a league-worst -13 turnover differential (NBC Sports). Detroit health: Dan Campbell on 97.1 The Ticket expects S Chuck Clark (hamstring) back: 'We get Chuck back this week. That would help' (Heavy via Yahoo); rookie edge Derrick Moore was in a walking boot and the Lions hope he can practice by Thursday, while DJ Wonnum is 'feeling better' (Particle, citing Heavy). Atlanta health: Dotson and Branch (hamstrings) are on early injury trackers (RotoWire); the first Week 13 injury report comes Wednesday afternoon. Detroit is 8-3, Atlanta 3-8. Cleveland (away, Dec 13) is next.",
+  note: "Detroit week, Thursday (Dec 3). First Week 13 injury report (Wednesday, Dec 2; Atlanta Falcons On SI, Falcons Wire): WR Zachariah Branch (hamstring) was FULL for the first time since his Week 8 injury; G Matthew Bergeron (back) and S DeMarcco Hellams (foot) were limited, and the AJC's Daniel Flick reported Hellams expects to play; WR Jahan Dotson and DB Billy Bowman Jr. (hamstrings) did not practice; Bijan Robinson and Divine Deablo were limited and Za'Darius Smith sat out, all for rest. Stefanski on Daniel Jones, Wednesday: 'Yeah, I'm not going much past this week. But he's on our practice squad, so we'll just continue to bring him along' (Falcons Wire); Tori McElhaney reported Tommy Rees stays on the field calling plays (ClutchPoints). Penix, Wednesday: 'I'm locked in' (ESPN's Marc Raimondi via Newsweek). Detroit's Wednesday report (detroitlions.com): EDGE Derrick Moore (ankle), CB Ennis Rakestraw Jr. (shoulder), G Tate Ratledge (knee) and LB Malcolm Rodriguez (ankle) did not practice; S Brian Branch (shoulder) and EDGE DJ Wonnum (back) were limited; S Chuck Clark (hamstring) and RB Isiah Pacheco (back) were full. Line: DET -5.5 at BetMGM and DraftKings as of Tuesday (RotoWire, SI); Atlanta has lost four straight, all by at least 14. Detroit is 8-3, Atlanta 3-8. Cleveland (away, Dec 13) is next.",
 };
 
 // =========================================
@@ -2482,17 +2482,17 @@ export const NFC_SOUTH_STANDINGS_2026 = [
 // NEWS DIGEST — refreshed daily by scheduled task
 // =========================================
 export const NEWS_DIGEST = {
-  generatedAt: "2026-12-02T10:00:00Z",
+  generatedAt: "2026-12-03T10:00:00Z",
   cover: {
-    kicker: "Detroit week, Wednesday: Daniel Jones' signing is official, and SI's Albert Breer expects him to stay on the practice squad behind Penix; Darren Hall returns, Gus Hartwig released; Lions move to -5.5 with a slate-high 52.5 total",
-    headLine1: "Jones is in the building.",
-    headEm: "Penix still has the keys.",
-    headLine3: "The veteran signs to the practice squad as Detroit's line climbs two points toward the Lions.",
-    deck: "Wednesday (Dec 2): Atlanta made it official Tuesday, signing QB Daniel Jones and S Darren Hall, its 2021 fourth-round pick, to the practice squad and releasing C Gus Hartwig (atlantafalcons.com; NBC Sports / PFT). SI's Albert Breer reported Jones is in line to stay on the practice squad the rest of the season unless an injury forces a promotion (Pro Football Rumors), and the team's Week 13 depth chart is unchanged at the top: Michael Penix Jr., Andy Dalton, Jack Strand (atlantafalcons.com). The market has moved against Atlanta: Detroit opened -3.5 and is now -5.5, with the total up from 48.5 to a slate-high 52.5 (RotoWire). Dan Campbell expects S Chuck Clark back for Detroit (Heavy via Yahoo). The first Week 13 injury report comes this afternoon; Detroit (8-3) visits Sunday at 1 PM ET on CBS.",
+    kicker: "Detroit week, Thursday: Zachariah Branch is a full participant for the first time since Week 8, Bergeron and Hellams return limited, Dotson and Bowman still out of practice; Stefanski won't look 'past this week' on Daniel Jones and Penix says he's 'locked in'",
+    headLine1: "Branch is back on the field.",
+    headEm: "Penix is 'locked in.'",
+    headLine3: "The first Detroit-week report brings the rookie returner back at full speed, with Bergeron and Hellams close behind.",
+    deck: "Thursday (Dec 3): Wednesday's first Week 13 injury report had WR Zachariah Branch (hamstring) as a full participant for the first time since he was hurt at Tampa Bay in Week 8, while G Matthew Bergeron (back) and S DeMarcco Hellams (foot), both out at Minnesota, were limited; the AJC's Daniel Flick reported Hellams expects to play (Atlanta Falcons On SI). WR Jahan Dotson and DB Billy Bowman Jr. (hamstrings) did not practice. Stefanski would not commit to a role for Daniel Jones beyond the practice squad: 'I'm not going much past this week' (Falcons Wire), and Penix said: 'I'm locked in' (ESPN via Newsweek). Detroit held out four, including rookie edge Derrick Moore and guard Tate Ratledge, while Chuck Clark was full (detroitlions.com). The Lions (8-3) visit Sunday at 1 PM ET on CBS.",
     byline: "The Tracker Desk",
     filedFrom: "Flowery Branch",
     photoId: "penix-jr",
-    stampLabel: "Wed Dec 2 \u00b7 Detroit week \u00b7 Jones signs to the practice squad (official) \u00b7 Darren Hall back, Hartwig released \u00b7 Depth chart unchanged: Penix QB1 \u00b7 Line DET -5.5 (opened -3.5), total 52.5 \u00b7 Next: DET (8-3), Sun Dec 6, 1 PM ET, CBS",
+    stampLabel: "Thu Dec 3 \u00b7 Detroit week \u00b7 Injury report: Branch FULL, Bergeron + Hellams limited, Dotson + Bowman DNP \u00b7 Stefanski on Jones: 'not going much past this week' \u00b7 Penix: 'I'm locked in' \u00b7 Lions: Moore, Ratledge, Rakestraw, Rodriguez DNP; Clark full \u00b7 Next: DET (8-3), Sun Dec 6, 1 PM ET, CBS",
     // Custom cover photo. If the file at coverImageUrl 404s, the MagazineView
     // CoverImage component gracefully falls back to the photoId headshot.
     // STATUS (2026-07-20 scheduled run): cover request QUEUED, ending the two-cycle skip streak.
@@ -3225,9 +3225,12 @@ export const NEWS_DIGEST = {
     // QB1, Daniel Jones to the practice squad, Turner-Yell to IR, CAR 38-20 over TB); fallback photoId kept at penix-jr. Pointer unchanged.
     // STATUS (2026-12-02 cloud run): image request SKIPPED (cloud run). Kicker and deck rotated onto Detroit week Wednesday (Jones official
     // on the practice squad, Breer: stays there, Darren Hall signed, Hartwig released, depth chart unchanged, DET -5.5 / 52.5); fallback photoId kept at penix-jr. Pointer unchanged.
+    // STATUS (2026-12-03 cloud run): image request SKIPPED (cloud run). Kicker and deck rotated onto Detroit week Thursday (first injury
+    // report: Branch full, Bergeron/Hellams limited, Dotson/Bowman DNP; Stefanski on Jones, Penix 'locked in'); fallback photoId kept at penix-jr. Pointer unchanged.
     coverImageUrl: "/falcons-tracker/assets/cover/2026-09-25-penix-lambeau-return.jpg",
   },
   sources: [
+    "Atlanta Falcons On SI (Dec 2)", "Falcons Wire (Yahoo, Dec 2)", "detroitlions.com (Dec 2)", "Newsweek (AOL, Dec 2-3)", "ClutchPoints (Yahoo, Dec 2)",
     "atlantafalcons.com (Dec 1)", "NBC Sports / PFT (Dec 1)", "Pro Football Rumors (Dec 1)", "SI Betting (Dec 1)", "NBC Sports (Dec 1)",
     "RotoWire (Dec 1)", "Heavy (Yahoo, Dec 1)", "Particle / Heavy (Dec 1)", "Wikipedia (Darren Hall)", "Atlanta Falcons On SI (May 7)", "ESPN roster API (Dec 2)",
     "ESPN (Nov 30)", "NBC Sports / PFT (Nov 30)", "RotoWire (Nov 30)", "AP (ABC News, Nov 30)", "NFL.com (Nov 30)", "Athlon Sports (Yahoo, Nov 30)",
@@ -3329,6 +3332,41 @@ export const NEWS_DIGEST = {
   ],
   topics: [
     {
+      title: "Branch back at full speed",
+      detail: "Atlanta Falcons On SI and Falcons Wire (Wednesday, Dec 2): rookie WR and returner Zachariah Branch (hamstring) was a full participant in the first Week 13 practice, his first full session since he was hurt at Tampa Bay in Week 8. He has missed the last four games.",
+      category: "injuries",
+      sourceUrl: "https://www.si.com/nfl/falcons/onsi/falcons-injury-report-3-key-players-return-to-practice-ahead-of-lions-clash",
+      sourceLabel: "Atlanta Falcons On SI",
+    },
+    {
+      title: "Bergeron and Hellams limited; Dotson, Bowman sit",
+      detail: "Falcons Wire (Wednesday, Dec 2): G Matthew Bergeron (back) and S DeMarcco Hellams (foot), both out at Minnesota, were limited, and the AJC's Daniel Flick reported Hellams expects to play (Atlanta Falcons On SI). WR Jahan Dotson and DB Billy Bowman Jr. (hamstrings) did not practice. Bijan Robinson and Divine Deablo were limited and Za'Darius Smith sat out, all for rest.",
+      category: "injuries",
+      sourceUrl: "https://sports.yahoo.com/nfl/articles/falcons-lions-injury-report-latest-220020551.html",
+      sourceLabel: "Falcons Wire (Yahoo)",
+    },
+    {
+      title: "Stefanski on Jones: 'not going much past this week'",
+      detail: "Falcons Wire (Wednesday, Dec 2): asked about Daniel Jones' role, Stefanski said, 'Yeah, I'm not going much past this week. But he's on our practice squad, so we'll just continue to bring him along.' Per the AJC's Tori McElhaney, he said quarterback practice reps will not change much and OC Tommy Rees stays on the field calling plays (ClutchPoints).",
+      category: "coaching",
+      sourceUrl: "https://sports.yahoo.com/nfl/articles/kevin-stefanski-comments-falcons-signing-170527814.html",
+      sourceLabel: "Falcons Wire (Yahoo)",
+    },
+    {
+      title: "Penix: 'I'm locked in'",
+      detail: "Newsweek via AOL, citing ESPN's Marc Raimondi (Wednesday, Dec 2): Penix called Jones 'another arm for scout team work' with Tua Tagovailoa gone, and added, 'I'm locked in. I just focus on what's right in front of me and just my preparation.' Jones: 'It seems like a good culture and (I'm) excited to be here.'",
+      category: "general",
+      sourceUrl: "https://www.aol.com/articles/michael-penix-jr-reacts-falcons-020515000.html",
+      sourceLabel: "Newsweek (AOL)",
+    },
+    {
+      title: "Lions hold out four, Clark full",
+      detail: "detroitlions.com (Wednesday, Dec 2): EDGE Derrick Moore (ankle), CB Ennis Rakestraw Jr. (shoulder), G Tate Ratledge (knee) and LB Malcolm Rodriguez (ankle) did not practice. S Brian Branch (shoulder) and EDGE DJ Wonnum (back) were limited, while S Chuck Clark (hamstring) and RB Isiah Pacheco (back) were full.",
+      category: "injuries",
+      sourceUrl: "https://www.detroitlions.com/news/lions-vs-falcons-practice-report-dec-2-moore-ratledge-wonnum",
+      sourceLabel: "detroitlions.com",
+    },
+    {
       title: "Jones official, and staying on the practice squad",
       detail: "atlantafalcons.com and NBC Sports / PFT (Tuesday, Dec 1): Atlanta made Daniel Jones' practice-squad signing official. SI's Albert Breer reported he is in line to remain on the practice squad through the rest of the season, with an injury needed for a promotion since Penix is still seen as the starter (Pro Football Rumors). Jones has 94 career games, 96 TD passes and 68 INT (atlantafalcons.com).",
       category: "contracts",
@@ -3355,13 +3393,6 @@ export const NEWS_DIGEST = {
       category: "games",
       sourceUrl: "https://www.rotowire.com/football/article/nfl-week-13-odds-biggest-line-moves-betting-splits-and-key-injuries-149550",
       sourceLabel: "RotoWire",
-    },
-    {
-      title: "Campbell expects Chuck Clark back",
-      detail: "Heavy via Yahoo (Tuesday, Dec 1): Dan Campbell on 97.1 The Ticket: 'We get Chuck back this week. That would help.' The Lions safety (hamstring) missed the Thanksgiving loss to Chicago. Rookie edge Derrick Moore was seen in a walking boot and Detroit hopes he can practice by Thursday; Campbell said DJ Wonnum is 'feeling better' (Particle, citing Heavy).",
-      category: "injuries",
-      sourceUrl: "https://sports.yahoo.com/nfl/articles/lions-latest-chuck-clark-injury-220320973.html",
-      sourceLabel: "Heavy (Yahoo)",
     },
     {
       title: "The turnover problem, by the numbers",
@@ -3392,40 +3423,37 @@ export const NEWS_DIGEST = {
       sourceLabel: "AP (ABC News)",
     },
     {
-      title: "Four turnovers for Penix",
-      detail: "AP and atlantafalcons.com (Nov 29): Penix went 14-of-21 for 175 yards with no TD passes, three interceptions and a lost fumble. Byron Murphy's pick on third-and-9 with 13:11 left broke the 14-14 tie, and a backward pass on a dump-off was recovered by Tyrion Ingram-Dawkins at the Atlanta 22. The last interception came on fourth-and-19 deep for Drake London (WJCL).",
-      category: "games",
-      sourceUrl: "https://www.atlantafalcons.com/news/game-breakdown-what-happened-in-falcons-vs-vikings",
-      sourceLabel: "atlantafalcons.com",
-    },
-    {
-      title: "Penix: 'I've got to protect the ball'",
-      detail: "AP via WJCL (Sunday night, Nov 29): 'All humans, we don't want to fail or look like a failure to anybody. So as a human, obviously, it's hard,' Penix said. 'That will never be the case with me. Obviously, I've got to protect the ball.' Bijan Robinson: 'Everybody on this team is going to back him.'",
-      category: "general",
-      sourceUrl: "https://www.wjcl.com/article/falcons-stand-michael-penix-jr-after-turnover-plagued-loss/74559289",
-      sourceLabel: "AP (WJCL)",
-    },
-    {
       title: "Bijan: 151 yards and a third 1,000-yard season",
       detail: "AP and atlantafalcons.com (Nov 29-30): Bijan Robinson ran 27 times for 151 yards and a 3-yard TD and caught two passes for 32 yards. He is at 1,102 rushing yards, and his third straight 1,000-yard season ties Warrick Dunn for the longest streak in team history (AP). OC Tommy Rees on getting him going: 'Give him the ball.'",
       category: "games",
       sourceUrl: "https://www.atlantafalcons.com/news/game-breakdown-what-happened-in-falcons-vs-vikings",
       sourceLabel: "atlantafalcons.com",
     },
-    {
-      title: "Who missed Minnesota",
-      detail: "atlantafalcons.com and AP (Nov 27-29): G Matthew Bergeron (back), DB Billy Bowman Jr. (hamstring), WR Zachariah Branch (hamstring), WR Jahan Dotson (hamstring) and S DeMarcco Hellams (foot) were out. The first Detroit-week injury report comes Wednesday.",
-      category: "injuries",
-      sourceUrl: "https://www.atlantafalcons.com/news/falcons-injury-report-minnesota-vikings-bergeron-dotson-bowman-branch-hellams",
-      sourceLabel: "atlantafalcons.com",
-    },
   ],
 };
 
 export const INTERVIEWS = {
-  generatedAt: "2026-12-01T10:30:00Z",
+  generatedAt: "2026-12-03T10:00:00Z",
   windowLabel: "Game Week at Minnesota + Detroit Week · Nov 23 → Dec 6",
   sessions: [
+    {
+      id: "stefanski-2026-12-02",
+      speaker: "Kevin Stefanski & Michael Penix Jr.",
+      role: "Head Coach & Quarterback",
+      date: "2026-12-02",
+      venue: "IBM Performance Field · Flowery Branch",
+      session: "Week 13 vs. Detroit · Wednesday Availabilities",
+      sourceUrl: "https://sports.yahoo.com/nfl/articles/kevin-stefanski-comments-falcons-signing-170527814.html",
+      summary: "A day after Daniel Jones signed to the practice squad, Stefanski declined to sketch a role for him beyond this week, and Penix framed the veteran as a scout-team arm while saying his own focus is unchanged. Quotes via Falcons Wire (Yahoo), Newsweek (citing ESPN's Marc Raimondi) and ClutchPoints.",
+      pullQuote: "Yeah, I'm not going much past this week. But he's on our practice squad, so we'll just continue to bring him along.",
+      bullets: [
+        "Stefanski credited GM Ian Cunningham and the personnel staff for constantly looking for players to bring in, and said 'Mike is excited to add a new teammate' (Falcons Wire)",
+        "Per the AJC's Tori McElhaney, Stefanski called the signing 'great for him and great for us' and said quarterback practice reps will not change much (ClutchPoints)",
+        "Tommy Rees will keep calling plays from the field (McElhaney via ClutchPoints)",
+        "Penix on Jones: 'He's a good quarterback, as well,' and on himself: 'I'm locked in' (Newsweek, citing ESPN)",
+      ],
+      topics: ["lions-week", "week-13", "daniel-jones", "penix", "rees"],
+    },
     {
       id: "stefanski-2026-11-30",
       speaker: "Kevin Stefanski",
@@ -3517,25 +3545,6 @@ export const INTERVIEWS = {
         "Declined to say whether OC Tommy Rees calls plays from the booth or the sideline on Sunday: 'Going to work through it, yeah. Still something I want to think through,' and, asked if he had decided, 'No, not yet' (Atlanta Falcons On SI)",
       ],
       topics: ["vikings-week", "week-12", "self-scout", "rees", "pressure", "post-bye"],
-    },
-    {
-      id: "stefanski-2026-11-16",
-      speaker: "Kevin Stefanski",
-      role: "Head Coach",
-      date: "2026-11-16",
-      venue: "IBM Performance Field · Flowery Branch",
-      session: "Week 11 Bye · Monday Press Conference",
-      sourceUrl: "https://www.atlantanewsfirst.com/2026/11/17/coach-kevin-stefanski-says-falcons-bye-is-an-opportunity-learn-some-hard-lessons/",
-      summary: "Opening the bye at 3-7, Stefanski framed the off week as a self-scout, kept Tommy Rees as the offensive play-caller and said Drake London was cleared after Sunday's concussion check. Quotes via AP (Atlanta News First) and ESPN.",
-      pullQuote: "We will all learn from it. We're not going to hide from it. Going to own it and make corrections.",
-      bullets: [
-        "Called the bye a chance to 'learn some lessons, some hard lessons' (AP)",
-        "'I think we need to look at our process,' adding the staff would self-scout with fresh eyes (ESPN)",
-        "'A lot of this is we got to give the guys a plan that they can go execute' (ESPN)",
-        "On the slow starts: 'We've got to play better early' and 'Got to put a plan together that the guys can go execute early' (AP)",
-        "Confirmed Tommy Rees keeps play-calling duties and that Drake London was cleared after a late concussion check (ESPN)",
-      ],
-      topics: ["bye-week", "self-scout", "rees", "london", "week-11"],
     },
   ],
 };
