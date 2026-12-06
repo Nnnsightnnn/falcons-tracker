@@ -849,8 +849,8 @@ export const PLAYERS = [
     acquired: "fa-2026",
     stats: { tackles: 92, tfl: 7, sacks: 2, int_def: 1 },
     form: 8.0,
-    status: "questionable",
-    injuryNote: "Arm. Injured in the first half of the 31-23 loss to Chicago (Oct 18) and ruled out late in the second quarter (atlantafalcons.com); Stefanski had no update Monday (Oct 19, AP). Had battled a hamstring issue through Weeks 4-6 practices without missing a game. MIKE · 3yr/$30M FA signing from Las Vegas. Wednesday (Oct 21), first Week 7 report: did not participate, with the injury listed as forearm (atlantafalcons.com). Did not practice Wednesday or Thursday (Oct 21-22, forearm) of 49ers week (official report via 49ers Webzone). Friday (Oct 23), final Week 7 report (atlantafalcons.com): did not practice and ruled OUT vs. San Francisco (forearm). Status kept at questionable because the tracker schema has no single-game 'out' value. Wednesday (Oct 28), first Week 8 report (buccaneers.com, Falcons Wire): did not practice (forearm). Thursday (Oct 29, atlantafalcons.com): returned to practice, limited (forearm). Friday (Oct 30), final Week 8 report (atlantafalcons.com): limited (forearm), listed QUESTIONABLE vs. Tampa Bay. Saturday (Oct 31): downgraded to OUT vs. Tampa Bay (forearm), his second straight missed game; Kendal Daniels expected to wear the green dot with Harold Perkins Jr. beside him (atlantafalcons.com). Wednesday (Nov 4), estimated Week 9 report after a walkthrough on arrival in Madrid (atlantafalcons.com): limited (forearm). Thursday (Nov 5), first full practice in Madrid (atlantafalcons.com official report): limited (forearm) again. Friday (Nov 6), final Week 9 report (atlantafalcons.com): upgraded to full (forearm) and listed QUESTIONABLE; the team left the door open for his return. Sunday (Nov 8): not on the inactive list for the 34-17 loss to Cincinnati in Madrid (Falcons Wire), so he was active for the first time since the Oct 18 forearm injury. Status moved to active. Wednesday (Nov 11), first Week 10 report (atlantafalcons.com): limited (forearm); he played with the arm wrapped in Madrid. Thursday (Nov 12, atlantafalcons.com): did not practice (forearm), a step back from Wednesday's limited session. Friday (Nov 13), final Week 10 report (atlantafalcons.com): did not practice (forearm) and listed DOUBTFUL vs. Kansas City. Saturday (Nov 14): downgraded to OUT vs. Kansas City (forearm) after one practice all week (atlantafalcons.com). Status kept at questionable because the tracker schema has no single-game 'out' value. Sunday (Nov 15): inactive vs. Kansas City (forearm); Josh Woods started in his place (AP via WYFF). Status set to questionable to match the out designation. Monday (Nov 16): AP (via Atlanta News First) reported the fractured right forearm and said the bye comes at a good time for him after he played one game in a cast; no return date given. Wednesday (Nov 25): left off the first Week 12 injury report entirely, so he is on track to play at Minnesota (atlantafalcons.com via CBS Sports / RotoWire). Status moved to active. Week 13 (Falcons Wire): limited Wednesday through Friday, listed for rest on the team's table (The Detroit News lists a hamstring), then DOUBTFUL vs. Detroit on Friday's final report (Dec 4). Status set to questionable because the tracker schema has no 'doubtful' value.",
+    status: "ir",
+    injuryNote: "Arm. Injured in the first half of the 31-23 loss to Chicago (Oct 18) and ruled out late in the second quarter (atlantafalcons.com); Stefanski had no update Monday (Oct 19, AP). Had battled a hamstring issue through Weeks 4-6 practices without missing a game. MIKE · 3yr/$30M FA signing from Las Vegas. Wednesday (Oct 21), first Week 7 report: did not participate, with the injury listed as forearm (atlantafalcons.com). Did not practice Wednesday or Thursday (Oct 21-22, forearm) of 49ers week (official report via 49ers Webzone). Friday (Oct 23), final Week 7 report (atlantafalcons.com): did not practice and ruled OUT vs. San Francisco (forearm). Status kept at questionable because the tracker schema has no single-game 'out' value. Wednesday (Oct 28), first Week 8 report (buccaneers.com, Falcons Wire): did not practice (forearm). Thursday (Oct 29, atlantafalcons.com): returned to practice, limited (forearm). Friday (Oct 30), final Week 8 report (atlantafalcons.com): limited (forearm), listed QUESTIONABLE vs. Tampa Bay. Saturday (Oct 31): downgraded to OUT vs. Tampa Bay (forearm), his second straight missed game; Kendal Daniels expected to wear the green dot with Harold Perkins Jr. beside him (atlantafalcons.com). Wednesday (Nov 4), estimated Week 9 report after a walkthrough on arrival in Madrid (atlantafalcons.com): limited (forearm). Thursday (Nov 5), first full practice in Madrid (atlantafalcons.com official report): limited (forearm) again. Friday (Nov 6), final Week 9 report (atlantafalcons.com): upgraded to full (forearm) and listed QUESTIONABLE; the team left the door open for his return. Sunday (Nov 8): not on the inactive list for the 34-17 loss to Cincinnati in Madrid (Falcons Wire), so he was active for the first time since the Oct 18 forearm injury. Status moved to active. Wednesday (Nov 11), first Week 10 report (atlantafalcons.com): limited (forearm); he played with the arm wrapped in Madrid. Thursday (Nov 12, atlantafalcons.com): did not practice (forearm), a step back from Wednesday's limited session. Friday (Nov 13), final Week 10 report (atlantafalcons.com): did not practice (forearm) and listed DOUBTFUL vs. Kansas City. Saturday (Nov 14): downgraded to OUT vs. Kansas City (forearm) after one practice all week (atlantafalcons.com). Status kept at questionable because the tracker schema has no single-game 'out' value. Sunday (Nov 15): inactive vs. Kansas City (forearm); Josh Woods started in his place (AP via WYFF). Status set to questionable to match the out designation. Monday (Nov 16): AP (via Atlanta News First) reported the fractured right forearm and said the bye comes at a good time for him after he played one game in a cast; no return date given. Wednesday (Nov 25): left off the first Week 12 injury report entirely, so he is on track to play at Minnesota (atlantafalcons.com via CBS Sports / RotoWire). Status moved to active. Week 13 (Falcons Wire): limited Wednesday through Friday, listed for rest on the team's table (The Detroit News lists a hamstring), then DOUBTFUL vs. Detroit on Friday's final report (Dec 4). Saturday (Dec 5): placed on injured reserve (hamstring), so he misses at least the next four games, possibly the rest of the season (Atlanta Falcons On SI, SB Nation / The Falcoholic, NFLTradeRumors). Kendal Daniels may take the green dot, with Harold Perkins Jr. and Josh Woods in the rotation (Atlanta Falcons On SI). Status moved to ir.",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/4037626.png",
     contract: { years: 3, total: 30000000, guaranteed: 18000000, apy: 10000000, throughYear: 2028, cap2026: 8500000 },
     career: [
@@ -1454,8 +1454,8 @@ export const PLAYERS = [
     stats: {},
     form: 0,
     status: "practice-squad",
-    injuryNote: "Signed to the practice squad Oct 1. Elevated for Week 7 vs. San Francisco (Oct 24) for linebacker depth with Divine Deablo out. A former Vikings third-round pick (2022, No. 66) with 30 tackles and two forced fumbles in 50 games for Minnesota and Cincinnati. Elevated again Saturday (Oct 31) for Week 8 at Tampa Bay with Divine Deablo ruled out (atlantafalcons.com, Falcons Wire).",
-    psNote: "Elevated Wk 7-8",
+    injuryNote: "Signed to the practice squad Oct 1. Elevated for Week 7 vs. San Francisco (Oct 24) for linebacker depth with Divine Deablo out. A former Vikings third-round pick (2022, No. 66) with 30 tackles and two forced fumbles in 50 games for Minnesota and Cincinnati. Elevated again Saturday (Oct 31) for Week 8 at Tampa Bay with Divine Deablo ruled out (atlantafalcons.com, Falcons Wire). Elevated a third time Saturday (Dec 5) for Week 13 vs. Detroit after Deablo went to IR (Falcons Wire, NFLTradeRumors).",
+    psNote: "Elevated Wk 7-8, 13",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/4360255.png",
     career: [
       { years: "2026–", team: "Atlanta Falcons", type: "NFL · practice squad" },
@@ -1579,8 +1579,8 @@ export const PLAYERS = [
     stats: {},
     form: 0,
     status: "practice-squad",
-    injuryNote: "Signed to the practice squad Tuesday (Dec 1), alongside QB Daniel Jones, with C Gus Hartwig released (atlantafalcons.com; NBC Sports / PFT). His third stint in Atlanta: the Falcons drafted him in the fourth round (No. 108) in 2021, and he re-signed May 7, 2026, before going on injured reserve Aug 29 and being released Sept 8 (Wikipedia; Atlanta Falcons On SI). Also spent time with Indianapolis and Arizona, and was on Washington's practice squad from Oct 7 to Oct 20 this season (Wikipedia). Bio, jersey number and ESPN ID per the ESPN roster API (Dec 2).",
-    psNote: "Signed Dec 1",
+    injuryNote: "Signed to the practice squad Tuesday (Dec 1), alongside QB Daniel Jones, with C Gus Hartwig released (atlantafalcons.com; NBC Sports / PFT). His third stint in Atlanta: the Falcons drafted him in the fourth round (No. 108) in 2021, and he re-signed May 7, 2026, before going on injured reserve Aug 29 and being released Sept 8 (Wikipedia; Atlanta Falcons On SI). Also spent time with Indianapolis and Arizona, and was on Washington's practice squad from Oct 7 to Oct 20 this season (Wikipedia). Bio, jersey number and ESPN ID per the ESPN roster API (Dec 2). Saturday (Dec 5): elevated for Week 13 vs. Detroit, with Billy Bowman Jr. out and DeMarcco Hellams questionable (Falcons Wire, NFLTradeRumors).",
+    psNote: "Signed Dec 1 · Elevated Wk 13",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/4261606.png",
     career: [
       { years: "2026–", team: "Atlanta Falcons", type: "NFL · offseason (May-Sep), practice squad (Dec 1)" },
@@ -1596,7 +1596,7 @@ export const PLAYERS = [
     number: 38,
     position: "RB",
     positionGroup: "offense",
-    depthRank: 9,
+    depthRank: 3,
     height: 70,
     weight: 209,
     age: 22,
@@ -1605,12 +1605,11 @@ export const PLAYERS = [
     acquired: "ps-2026",
     stats: {},
     form: 0,
-    status: "practice-squad",
-    psNote: "Elevated Wk 12",
-    injuryNote: "Saturday (Nov 28): elevated from the practice squad for Week 12 at Minnesota for his game-day debut, adding backfield and special-teams depth (atlantafalcons.com). Signed to the practice squad on Oct 6-7. A Patriots seventh-round pick released at the 53-man deadline in August; ran for 1,596 yards and 13 TDs in four seasons at Alabama (Falcons Wire).",
+    status: "active",
+    injuryNote: "Saturday (Dec 5): signed from the practice squad to the 53-man roster, filling the spot opened by Delarrin Turner-Yell's IR move; expected to spell Bijan Robinson (NFLTradeRumors, SB Nation / The Falcoholic). In his Week 12 debut at Minnesota he had 18 yards on four carries and seven special-teams snaps (Atlanta Falcons On SI). Saturday (Nov 28): elevated from the practice squad for Week 12 at Minnesota for his game-day debut, adding backfield and special-teams depth (atlantafalcons.com). Signed to the practice squad on Oct 6-7. A Patriots seventh-round pick released at the 53-man deadline in August; ran for 1,596 yards and 13 TDs in four seasons at Alabama (Falcons Wire).",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/4685477.png",
     career: [
-      { years: "2026–", team: "Atlanta Falcons", type: "NFL · practice squad" },
+      { years: "2026–", team: "Atlanta Falcons", type: "NFL · practice squad (Oct), 53-man roster (Dec 5)" },
       { years: "2026", team: "New England Patriots", type: "NFL · 2026 R7 · camp" },
       { years: "2022–2025", team: "Alabama", type: "College" },
     ],
@@ -2095,7 +2094,7 @@ export const NEXT_GAME = {
   date: "2026-12-06",
   kickoff: "1:00 PM ET",
   tv: "CBS",
-  note: "Detroit week, Saturday (Dec 5). FINAL REPORT (Falcons Wire, Friday Dec 4): QB Michael Penix Jr. (back) was a surprise addition, did not practice and is QUESTIONABLE; he was scheduled for an MRI Friday afternoon and no result had been reported as of Saturday morning (atlantafalcons.com, ESPN). Andy Dalton took all of the first-team reps Friday and starts if Penix cannot, with Jack Strand as backup; Daniel Jones stays on the practice squad. Stefanski: 'Got through (Thursday). Took all of his reps, but was feeling it (Friday) morning' (atlantafalcons.com). OUT: WR Jahan Dotson, DB Billy Bowman Jr. (hamstrings). DOUBTFUL: LB Divine Deablo (rest on the team table; The Detroit News lists a hamstring). QUESTIONABLE: G Matthew Bergeron (back), S DeMarcco Hellams (foot), WR Zachariah Branch (hamstring), DE Cameron Thomas (groin). No designation: Pearce, Daniels (both full Friday). Lions final report (MLive, Detroit Lions On SI): LB Malcolm Rodriguez (ankle) and CB Ennis Rakestraw Jr. (shoulder) OUT; EDGE Derrick Moore (ankle), S Brian Branch (shoulder), DE DJ Wonnum (back), G Tate Ratledge (knee) and RB Isiah Pacheco (back) QUESTIONABLE; LB Devin White activated off IR. Detroit (8-3) lost to Chicago on Thanksgiving after leading 35-24 late (SI). Line before the Penix news: DET -5.5, total 54.5, Lions -256 / Falcons +210 (DraftKings via SI, Dec 4 morning). Inactives at 11:30 AM ET Sunday. PRIOR: Thursday's second Week 13 report (Falcons Wire, Dec 3): WR Zachariah Branch (hamstring) slipped from full to LIMITED; G Matthew Bergeron (back) and S DeMarcco Hellams (foot) were limited again; WR Jahan Dotson and DB Billy Bowman Jr. (hamstrings) missed a second straight day; LB Kendal Daniels (Achilles), EDGE James Pearce Jr. (back) and DE Cameron Thomas (groin) were added, all limited; RT Jawaan Taylor sat for rest. Detroit's Thursday report (detroitlions.com): G Tate Ratledge (knee) returned limited; Moore, Rakestraw and Rodriguez missed again. DC Jeff Ulbrich on Jahmyr Gibbs: 'To make an assumption he is tackled is a poor assumption' (ESPN's Marc Raimondi via Wire Report). Expert picks (atlantafalcons.com, Dec 3): 13 of 14 take Detroit, with ESPN's Seth Wickersham the lone Atlanta pick. Dimers (Dec 3): DET -4.5, total 54.5, Lions 71.2% to win. Earlier in the week: Wednesday (Dec 2) first Week 13 injury report (Wednesday, Dec 2; Atlanta Falcons On SI, Falcons Wire): WR Zachariah Branch (hamstring) was FULL for the first time since his Week 8 injury; G Matthew Bergeron (back) and S DeMarcco Hellams (foot) were limited, and the AJC's Daniel Flick reported Hellams expects to play; WR Jahan Dotson and DB Billy Bowman Jr. (hamstrings) did not practice; Bijan Robinson and Divine Deablo were limited and Za'Darius Smith sat out, all for rest. Stefanski on Daniel Jones, Wednesday: 'Yeah, I'm not going much past this week. But he's on our practice squad, so we'll just continue to bring him along' (Falcons Wire); Tori McElhaney reported Tommy Rees stays on the field calling plays (ClutchPoints). Penix, Wednesday: 'I'm locked in' (ESPN's Marc Raimondi via Newsweek). Detroit's Wednesday report (detroitlions.com): EDGE Derrick Moore (ankle), CB Ennis Rakestraw Jr. (shoulder), G Tate Ratledge (knee) and LB Malcolm Rodriguez (ankle) did not practice; S Brian Branch (shoulder) and EDGE DJ Wonnum (back) were limited; S Chuck Clark (hamstring) and RB Isiah Pacheco (back) were full. Line: DET -5.5 at BetMGM and DraftKings as of Tuesday (RotoWire, SI); Atlanta has lost four straight, all by at least 14. Detroit is 8-3, Atlanta 3-8. Cleveland (away, Dec 13) is next.",
+  note: "GAME DAY, Sunday (Dec 6). Penix (back) is still QUESTIONABLE: no MRI result had been reported as of early Sunday, and the team said it would not decide before the inactive list at 11:30 AM ET (Falcons Wire, Atlanta Falcons On SI, Dec 5). Andy Dalton starts if Penix cannot, with Jack Strand as backup. SATURDAY MOVES (NFLTradeRumors, Falcons Wire, Dec 5): LB Divine Deablo to injured reserve (hamstring), out at least four games and possibly the season; RB Jam Miller signed from the practice squad to the 53 (expected to spell Bijan Robinson); LB Brian Asamoah II and DB Darren Hall elevated for the game. Kendal Daniels may take the green dot, with Harold Perkins Jr. and Josh Woods in the LB rotation (Atlanta Falcons On SI). Detroit placed LB Malcolm Rodriguez on IR (NFLTradeRumors). Line after the Penix news: Falcons 6.5-point underdogs, total 53.5 (SI Betting, Dec 4). PRIOR, Saturday (Dec 5). FINAL REPORT (Falcons Wire, Friday Dec 4): QB Michael Penix Jr. (back) was a surprise addition, did not practice and is QUESTIONABLE; he was scheduled for an MRI Friday afternoon and no result had been reported as of Saturday morning (atlantafalcons.com, ESPN). Andy Dalton took all of the first-team reps Friday and starts if Penix cannot, with Jack Strand as backup; Daniel Jones stays on the practice squad. Stefanski: 'Got through (Thursday). Took all of his reps, but was feeling it (Friday) morning' (atlantafalcons.com). OUT: WR Jahan Dotson, DB Billy Bowman Jr. (hamstrings). DOUBTFUL: LB Divine Deablo (rest on the team table; The Detroit News lists a hamstring). QUESTIONABLE: G Matthew Bergeron (back), S DeMarcco Hellams (foot), WR Zachariah Branch (hamstring), DE Cameron Thomas (groin). No designation: Pearce, Daniels (both full Friday). Lions final report (MLive, Detroit Lions On SI): LB Malcolm Rodriguez (ankle) and CB Ennis Rakestraw Jr. (shoulder) OUT; EDGE Derrick Moore (ankle), S Brian Branch (shoulder), DE DJ Wonnum (back), G Tate Ratledge (knee) and RB Isiah Pacheco (back) QUESTIONABLE; LB Devin White activated off IR. Detroit (8-3) lost to Chicago on Thanksgiving after leading 35-24 late (SI). Line before the Penix news: DET -5.5, total 54.5, Lions -256 / Falcons +210 (DraftKings via SI, Dec 4 morning). Inactives at 11:30 AM ET Sunday. PRIOR: Thursday's second Week 13 report (Falcons Wire, Dec 3): WR Zachariah Branch (hamstring) slipped from full to LIMITED; G Matthew Bergeron (back) and S DeMarcco Hellams (foot) were limited again; WR Jahan Dotson and DB Billy Bowman Jr. (hamstrings) missed a second straight day; LB Kendal Daniels (Achilles), EDGE James Pearce Jr. (back) and DE Cameron Thomas (groin) were added, all limited; RT Jawaan Taylor sat for rest. Detroit's Thursday report (detroitlions.com): G Tate Ratledge (knee) returned limited; Moore, Rakestraw and Rodriguez missed again. DC Jeff Ulbrich on Jahmyr Gibbs: 'To make an assumption he is tackled is a poor assumption' (ESPN's Marc Raimondi via Wire Report). Expert picks (atlantafalcons.com, Dec 3): 13 of 14 take Detroit, with ESPN's Seth Wickersham the lone Atlanta pick. Dimers (Dec 3): DET -4.5, total 54.5, Lions 71.2% to win. Earlier in the week: Wednesday (Dec 2) first Week 13 injury report (Wednesday, Dec 2; Atlanta Falcons On SI, Falcons Wire): WR Zachariah Branch (hamstring) was FULL for the first time since his Week 8 injury; G Matthew Bergeron (back) and S DeMarcco Hellams (foot) were limited, and the AJC's Daniel Flick reported Hellams expects to play; WR Jahan Dotson and DB Billy Bowman Jr. (hamstrings) did not practice; Bijan Robinson and Divine Deablo were limited and Za'Darius Smith sat out, all for rest. Stefanski on Daniel Jones, Wednesday: 'Yeah, I'm not going much past this week. But he's on our practice squad, so we'll just continue to bring him along' (Falcons Wire); Tori McElhaney reported Tommy Rees stays on the field calling plays (ClutchPoints). Penix, Wednesday: 'I'm locked in' (ESPN's Marc Raimondi via Newsweek). Detroit's Wednesday report (detroitlions.com): EDGE Derrick Moore (ankle), CB Ennis Rakestraw Jr. (shoulder), G Tate Ratledge (knee) and LB Malcolm Rodriguez (ankle) did not practice; S Brian Branch (shoulder) and EDGE DJ Wonnum (back) were limited; S Chuck Clark (hamstring) and RB Isiah Pacheco (back) were full. Line: DET -5.5 at BetMGM and DraftKings as of Tuesday (RotoWire, SI); Atlanta has lost four straight, all by at least 14. Detroit is 8-3, Atlanta 3-8. Cleveland (away, Dec 13) is next.",
 };
 
 // =========================================
@@ -2482,17 +2481,17 @@ export const NFC_SOUTH_STANDINGS_2026 = [
 // NEWS DIGEST — refreshed daily by scheduled task
 // =========================================
 export const NEWS_DIGEST = {
-  generatedAt: "2026-12-05T10:00:00Z",
+  generatedAt: "2026-12-06T09:45:00Z",
   cover: {
-    kicker: "Detroit week, Saturday: Michael Penix Jr. hurts his back, misses Friday practice and is questionable after an MRI; Andy Dalton takes the first-team reps and starts if Penix can't; Dotson and Bowman out, Deablo doubtful",
-    headLine1: "A back injury, an MRI, and a question mark.",
-    headEm: "Dalton takes the first-team reps.",
-    headLine3: "Penix is questionable for Detroit, and the 39-year-old backup is ready if called.",
-    deck: "Saturday (Dec 5): Michael Penix Jr. was a surprise addition to Friday's final Week 13 report with a back injury, did not practice and is listed questionable. Kevin Stefanski said he took all his reps Thursday but 'was feeling it' Friday morning and again at walkthrough, so the team shut him down and sent him for an MRI (atlantafalcons.com, ESPN); no result had been reported by Saturday morning. Andy Dalton took all of the first-team reps and starts if Penix cannot, with rookie Jack Strand as his backup (atlantafalcons.com). Stefanski on Dalton: 'He's ready to roll if called upon' (Falcons Wire). WR Jahan Dotson and DB Billy Bowman Jr. are out, LB Divine Deablo is doubtful, and Bergeron, Hellams, Branch and Cameron Thomas are questionable. Detroit is without Malcolm Rodriguez and Ennis Rakestraw Jr. Inactives come at 11:30 AM ET Sunday; kickoff is 1 PM ET on CBS.",
+    kicker: "Game day vs. Detroit: Penix (back) still questionable with no MRI result made public; Dalton starts if he can't; Deablo goes to IR, Jam Miller joins the 53, Asamoah and Darren Hall elevated",
+    headLine1: "Inactives at 11:30 decide the quarterback.",
+    headEm: "Deablo is done for a while.",
+    headLine3: "The Falcons (3-8) host the Lions (8-3) at 1 PM with Penix a game-time call.",
+    deck: "Sunday (Dec 6): Michael Penix Jr. is still questionable with the back injury that shut him down Friday. The team had given no MRI result or decision as of Saturday night, and the answer comes with the inactive list at 11:30 AM ET (Falcons Wire, Atlanta Falcons On SI). Andy Dalton took the first-team reps Friday and starts if Penix cannot, with Jack Strand backing him up. Saturday's moves (NFLTradeRumors): LB Divine Deablo went to injured reserve with a hamstring injury, out at least four games and possibly the season; RB Jam Miller was signed from the practice squad to the 53; and LB Brian Asamoah II and DB Darren Hall were elevated. Kendal Daniels may take the green dot (Atlanta Falcons On SI). Dotson and Bowman are out. Detroit put Malcolm Rodriguez on IR. The Falcons are 6.5-point underdogs with a 53.5 total (SI Betting). Kickoff is 1 PM ET on CBS.",
     byline: "The Tracker Desk",
-    filedFrom: "Flowery Branch",
+    filedFrom: "Mercedes-Benz Stadium",
     photoId: "andy-dalton",
-    stampLabel: "Sat Dec 5 \u00b7 Detroit week \u00b7 Penix (back) Q after MRI \u00b7 Dalton took 1st-team reps, starts if needed \u00b7 OUT: Dotson, Bowman \u00b7 DOUBT: Deablo \u00b7 Q: Bergeron, Hellams, Branch, C. Thomas \u00b7 Lions: Rodriguez, Rakestraw out \u00b7 Next: DET (8-3), Sun Dec 6, 1 PM ET, CBS",
+    stampLabel: "Sun Dec 6 \u00b7 Game day vs. DET \u00b7 Penix (back) Q, call at 11:30 AM inactives \u00b7 Dalton starts if needed \u00b7 Deablo to IR \u00b7 Jam Miller to the 53 \u00b7 Asamoah, D. Hall elevated \u00b7 OUT: Dotson, Bowman \u00b7 Q: Bergeron, Hellams, Branch, C. Thomas \u00b7 DET -6.5, 53.5 \u00b7 1 PM ET, CBS",
     // Custom cover photo. If the file at coverImageUrl 404s, the MagazineView
     // CoverImage component gracefully falls back to the photoId headshot.
     // STATUS (2026-07-20 scheduled run): cover request QUEUED, ending the two-cycle skip streak.
@@ -3231,9 +3230,12 @@ export const NEWS_DIGEST = {
     // report: Branch to limited, Daniels/Pearce/Thomas added, Ulbrich on Gibbs, experts 13-1 DET); fallback photoId moved to zachariah-branch. Pointer unchanged.
     // STATUS (2026-12-05 cloud run): image request SKIPPED (cloud run). Kicker and deck rotated onto Detroit week Saturday (Penix back
     // injury, questionable, MRI; Dalton first-team reps; final designations); fallback photoId moved to andy-dalton (not the injured QB). Pointer unchanged.
+    // STATUS (2026-12-06 cloud run): image request SKIPPED (cloud run). Kicker and deck rotated onto game day (Penix still Q, no MRI
+    // result; Deablo to IR, Jam Miller to the 53, Asamoah/Hall elevated; DET -6.5); fallback photoId kept at andy-dalton. Pointer unchanged.
     coverImageUrl: "/falcons-tracker/assets/cover/2026-09-25-penix-lambeau-return.jpg",
   },
   sources: [
+    "NFLTradeRumors (Dec 5)", "Falcons Wire (Yahoo, Dec 5)", "Atlanta Falcons On SI (Yahoo, Dec 5)", "SB Nation / The Falcoholic (Yahoo, Dec 5-6)", "SI Betting (Dec 4-5)", "Atlanta Falcons On SI (Dec 4)",
     "atlantafalcons.com (Dec 4)", "ESPN (Dec 4)", "Falcons Wire (Yahoo, Dec 4)", "The Detroit News (Yahoo, Dec 4)", "SB Nation / The Falcoholic (Yahoo, Dec 4)",
     "MLive (Yahoo, Dec 4)", "Detroit Lions On SI (Yahoo, Dec 4)", "Atlanta Falcons On SI (Dec 4)", "Athlon Sports (Dec 4)", "SI Betting (Dec 4)", "HEAVY (Yahoo, Dec 4)",
     "Falcons Wire (Yahoo, Dec 3)", "detroitlions.com (Dec 3)", "atlantafalcons.com (Dec 3)", "Wire Report (Dec 3)", "Dimers (Dec 3)", "Pride of Detroit (Yahoo, Dec 3)",
@@ -3339,11 +3341,32 @@ export const NEWS_DIGEST = {
   ],
   topics: [
     {
-      title: "Penix questionable with a back injury",
-      detail: "atlantafalcons.com and ESPN (Friday, Dec 4): Michael Penix Jr. was a surprise addition to the final Week 13 report, did not practice and is questionable for Detroit. Stefanski said he took all his reps Thursday but 'was feeling it' Friday morning and again at walkthrough, so the team shut him down and scheduled an MRI for Friday afternoon. No result had been reported as of Saturday morning.",
+      title: "Penix still a game-time call",
+      detail: "Falcons Wire and Atlanta Falcons On SI (Saturday, Dec 5): the team had given no update on Michael Penix Jr.'s back or his Friday MRI, and said the answer comes with the inactive list at 11:30 AM ET Sunday. He is questionable after not practicing Friday; Stefanski said Friday, 'I don't know yet because we don't have an MRI yet on what exactly it is' (Atlanta Falcons On SI).",
       category: "injuries",
-      sourceUrl: "https://www.atlantafalcons.com/news/what-we-know-about-michael-penix-jr-s-back-injury",
-      sourceLabel: "atlantafalcons.com",
+      sourceUrl: "https://sports.yahoo.com/nfl/articles/falcons-changes-53-man-roster-212035528.html",
+      sourceLabel: "Falcons Wire (Yahoo)",
+    },
+    {
+      title: "Deablo lands on injured reserve",
+      detail: "NFLTradeRumors and Atlanta Falcons On SI (Saturday, Dec 5): LB Divine Deablo went to IR with a hamstring injury, so he misses at least the next four games and possibly the rest of the season. He played eight games (33 tackles) after a forearm fracture earlier in the year. Kendal Daniels may take the green dot, with Harold Perkins Jr. and Josh Woods in the rotation.",
+      category: "injuries",
+      sourceUrl: "https://sports.yahoo.com/nfl/articles/falcons-could-lose-starting-lb-214748848.html",
+      sourceLabel: "Atlanta Falcons On SI (Yahoo)",
+    },
+    {
+      title: "Jam Miller joins the 53; Asamoah and Hall elevated",
+      detail: "NFLTradeRumors and SB Nation / The Falcoholic (Saturday, Dec 5): RB Jam Miller was signed from the practice squad to the 53, filling the spot left open by Delarrin Turner-Yell's IR move, and should spell Bijan Robinson. LB Brian Asamoah II and DB Darren Hall were elevated for Detroit. The roster sits at 52.",
+      category: "general",
+      sourceUrl: "https://sports.yahoo.com/nfl/articles/divine-deablo-lands-injured-jam-033658590.html",
+      sourceLabel: "SB Nation (Yahoo)",
+    },
+    {
+      title: "Line moves to Detroit -6.5",
+      detail: "SI Betting (Friday, Dec 4): after Penix's back injury, Atlanta moved from 5.5 to 6.5-point underdogs and the total rose from 52.5 to 53.5. Detroit also placed LB Malcolm Rodriguez (ankle) on IR Saturday (NFLTradeRumors). Kickoff is 1 PM ET on CBS.",
+      category: "games",
+      sourceUrl: "https://www.si.com/betting/lions-vs-falcons-odds-shift-as-michael-penix-jr-s-injury-has-him-questionable-for-sunday-01m91e5yqe4z",
+      sourceLabel: "SI Betting",
     },
     {
       title: "Dalton takes the first-team reps",
@@ -3353,8 +3376,8 @@ export const NEWS_DIGEST = {
       sourceLabel: "ESPN",
     },
     {
-      title: "Final designations: Dotson, Bowman out; Deablo doubtful",
-      detail: "Falcons Wire (Friday, Dec 4): WR Jahan Dotson and DB Billy Bowman Jr. (hamstrings) are out after missing all week. LB Divine Deablo is doubtful (rest on the team table; The Detroit News lists a hamstring). G Matthew Bergeron (back), S DeMarcco Hellams (foot), WR Zachariah Branch (hamstring) and DE Cameron Thomas (groin) are questionable. James Pearce Jr. and Kendal Daniels went full and carry no designation.",
+      title: "Final designations: Dotson, Bowman out; four questionable",
+      detail: "Falcons Wire (Friday, Dec 4): WR Jahan Dotson and DB Billy Bowman Jr. (hamstrings) are out after missing all week. LB Divine Deablo was listed doubtful before his Saturday IR move. G Matthew Bergeron (back), S DeMarcco Hellams (foot), WR Zachariah Branch (hamstring) and DE Cameron Thomas (groin) are questionable. James Pearce Jr. and Kendal Daniels went full and carry no designation.",
       category: "injuries",
       sourceUrl: "https://sports.yahoo.com/nfl/articles/falcons-vs-lions-final-week-204829075.html",
       sourceLabel: "Falcons Wire (Yahoo)",
@@ -3403,31 +3426,10 @@ export const NEWS_DIGEST = {
     },
     {
       title: "Darren Hall back again; Hartwig released",
-      detail: "atlantafalcons.com (Tuesday, Dec 1): the Falcons also signed S Darren Hall to the practice squad and released C Gus Hartwig. Hall was Atlanta's 2021 fourth-round pick (No. 108), re-signed in May, went on IR in August and was released Sept 8; he spent part of October on Washington's practice squad (Wikipedia). The 53-man spot left by Turner-Yell's IR move is still open.",
+      detail: "atlantafalcons.com (Tuesday, Dec 1): the Falcons also signed S Darren Hall to the practice squad and released C Gus Hartwig. Hall was Atlanta's 2021 fourth-round pick (No. 108), re-signed in May, went on IR in August and was released Sept 8; he spent part of October on Washington's practice squad (Wikipedia). The 53-man spot left by Turner-Yell's IR move stayed open until Jam Miller's promotion on Dec 5.",
       category: "general",
       sourceUrl: "https://www.atlantafalcons.com/news/atlanta-falcons-sign-qb-daniel-jones-practice-squad",
       sourceLabel: "atlantafalcons.com",
-    },
-    {
-      title: "Week 13 depth chart: no changes up top",
-      detail: "atlantafalcons.com (Tuesday, Dec 1): the unofficial chart has no changes beyond Tua Tagovailoa's release and Delarrin Turner-Yell's IR move. QB reads Penix, Andy Dalton, Jack Strand; Jones is not listed. Olamide Zaccheaus stays the top kick returner and Zachariah Branch the punt returner.",
-      category: "coaching",
-      sourceUrl: "https://www.atlantafalcons.com/news/atlanta-falcons-week-13-depth-chart-vs-detroit-lions",
-      sourceLabel: "atlantafalcons.com",
-    },
-    {
-      title: "The turnover problem, by the numbers",
-      detail: "NBC Sports (Tuesday, Dec 1): Atlanta's -13 turnover differential is the league's worst and Penix has 10 interceptions; since Week 8 he is at 54.5% with one TD and nine INT (atlantafalcons.com). Detroit brings 40 sacks, second in the NFL, and Jahmyr Gibbs leads the league with 1,303 rushing yards and 16 rushing TDs.",
-      category: "games",
-      sourceUrl: "https://www.nbcsports.com/nfl/news/lions-vs-falcons-prediction-odds-expert-picks-qb-matchup-injury-update-betting-trends-and-stats",
-      sourceLabel: "NBC Sports",
-    },
-    {
-      title: "Stefanski: Penix is still the starter",
-      detail: "ESPN (Monday, Nov 30): 'I anticipate Mike being our starter. I believe in his ability to bounce back from yesterday,' Stefanski said at his Monday news conference, adding, 'Obviously Mike understands his role in winning the turnover margin.' The Athletic's Josh Kendall reported Penix stays the starter for the rest of the season (RotoWire). Penix has one TD pass and nine interceptions over the four-game skid (AP).",
-      category: "coaching",
-      sourceUrl: "https://www.espn.com/nfl/story/_/id/50646527/",
-      sourceLabel: "ESPN",
     },
   ],
 };
