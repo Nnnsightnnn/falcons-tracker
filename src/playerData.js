@@ -27,7 +27,7 @@ export const PLAYERS = [
     stats: { completions: 166, attempts: 276, passYds: 1982, passTDs: 9, ints: 3, qbRating: 88.5 },
     form: 0,
     status: "questionable",
-    injuryNote: "Played through the rib injury from the Oct 11 Baltimore game: started vs. Chicago (Oct 18) with no designation and went 19-of-33 for 225 yards, three TDs and no interceptions, but was sacked five times (three by Kyler Gordon) and lost a fumble on the game-ending strip. No new injury reported. Now 2-2 as a starter since returning from November 2025 ACL surgery. Wednesday (Oct 28): named NFC Offensive Player of the Week for the 29-20 win over San Francisco (Field Level Media). Sunday (Nov 1): 8-of-24 for 125 yards and a career-high four interceptions (passer rating 12.0) in the 16-0 loss in the rain at Tampa Bay, his first start at Raymond James, with 30-plus family and friends in the stands (AP, NFL.com, Heavy). No injury reported. Sunday (Nov 15): 23-of-43 for 286 yards, no touchdowns and an interception (Nohl Williams, in the end zone with 2:39 left) in the 35-13 home loss to Kansas City; Atlanta opened with four straight three-and-outs (AP via WYFF, ESPN). Stefanski: 'Confident in Mike. He'll be better, just like all of us will be better' (ESPN via Heavy). No injury reported. Sunday (Nov 29): 14-of-21 for 175 yards, no touchdowns, three interceptions and a lost fumble (a backward pass recovered by Tyrion Ingram-Dawkins) in the 28-14 loss at Minnesota; two of the four turnovers came in the fourth quarter of a 14-14 game, including Byron Murphy's pick on third-and-9 (AP, atlantafalcons.com). Stefanski said he never considered a switch to Andy Dalton (Heavy, ClutchPoints). Penix: 'That will never be the case with me. Obviously, I've got to protect the ball' (AP via WJCL). No injury reported. Friday (Dec 4), final Week 13 report (Falcons Wire): a surprise addition with a back injury, did not practice and listed QUESTIONABLE vs. Detroit. Stefanski: 'Got through (Thursday). Took all of his reps, but was feeling it (Friday) morning,' adding he was shut down after treatment at walkthrough and scheduled for an MRI Friday afternoon (atlantafalcons.com, ESPN). No MRI result had been reported as of Saturday morning. Andy Dalton took the first-team reps Friday and starts if Penix cannot. Sunday (Dec 6): active and started vs. Detroit after the back MRI cleared him (ESPN), but hurt his LEFT (throwing) shoulder on Atlanta's first offensive snap, hit by Devin White going out of bounds; he finished the three-and-out and was ruled out for the game (AP via News4JAX, ESPN, CBS Sports). Stefanski: 'We'll get an MRI on that, and I'll know more once we have those results' (Newsweek via AOL); the MRI was set for Monday (Heavy via Yahoo), with no result public as of Monday morning. Dalton starts at Cleveland if Penix is out (ESPN). Season line per ESPN: 61.2%, 1,905 yards, 10 TD, 10 INT, with nine INT and one TD over the last four games.",
+    injuryNote: "Played through the rib injury from the Oct 11 Baltimore game: started vs. Chicago (Oct 18) with no designation and went 19-of-33 for 225 yards, three TDs and no interceptions, but was sacked five times (three by Kyler Gordon) and lost a fumble on the game-ending strip. No new injury reported. Now 2-2 as a starter since returning from November 2025 ACL surgery. Wednesday (Oct 28): named NFC Offensive Player of the Week for the 29-20 win over San Francisco (Field Level Media). Sunday (Nov 1): 8-of-24 for 125 yards and a career-high four interceptions (passer rating 12.0) in the 16-0 loss in the rain at Tampa Bay, his first start at Raymond James, with 30-plus family and friends in the stands (AP, NFL.com, Heavy). No injury reported. Sunday (Nov 15): 23-of-43 for 286 yards, no touchdowns and an interception (Nohl Williams, in the end zone with 2:39 left) in the 35-13 home loss to Kansas City; Atlanta opened with four straight three-and-outs (AP via WYFF, ESPN). Stefanski: 'Confident in Mike. He'll be better, just like all of us will be better' (ESPN via Heavy). No injury reported. Sunday (Nov 29): 14-of-21 for 175 yards, no touchdowns, three interceptions and a lost fumble (a backward pass recovered by Tyrion Ingram-Dawkins) in the 28-14 loss at Minnesota; two of the four turnovers came in the fourth quarter of a 14-14 game, including Byron Murphy's pick on third-and-9 (AP, atlantafalcons.com). Stefanski said he never considered a switch to Andy Dalton (Heavy, ClutchPoints). Penix: 'That will never be the case with me. Obviously, I've got to protect the ball' (AP via WJCL). No injury reported. Friday (Dec 4), final Week 13 report (Falcons Wire): a surprise addition with a back injury, did not practice and listed QUESTIONABLE vs. Detroit. Stefanski: 'Got through (Thursday). Took all of his reps, but was feeling it (Friday) morning,' adding he was shut down after treatment at walkthrough and scheduled for an MRI Friday afternoon (atlantafalcons.com, ESPN). No MRI result had been reported as of Saturday morning. Andy Dalton took the first-team reps Friday and starts if Penix cannot. Sunday (Dec 6): active and started vs. Detroit after the back MRI cleared him (ESPN), but hurt his LEFT (throwing) shoulder on Atlanta's first offensive snap, hit by Devin White going out of bounds; he finished the three-and-out and was ruled out for the game (AP via News4JAX, ESPN, CBS Sports). Stefanski: 'We'll get an MRI on that, and I'll know more once we have those results' (Newsweek via AOL); the MRI was set for Monday (Heavy via Yahoo), with no result public as of Monday morning. Dalton starts at Cleveland if Penix is out (ESPN). Monday (Dec 7): RULED OUT for Week 14 at Cleveland. The team declined to share MRI specifics, and Penix is getting additional opinions (AJC). Stefanski: 'Going to get some other opinions on that, like you do with your players and quarterbacks, for sure. I will have more to update after we get those, but out this week. And again, further update pending' (Falcons Wire via Yahoo). Asked whether Penix could miss the rest of the season, he declined to speculate: 'No. 1, no medical degree' (AJC). No IR move as of Tuesday. Season line per ESPN: 61.2%, 1,905 yards, 10 TD, 10 INT, with nine INT and one TD over the last four games.",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/4360423.png",
     contract: { years: 4, total: 22080000, guaranteed: 22080000, apy: 5520000, throughYear: 2027, cap2026: 5900000 },
     career: [
@@ -48,7 +48,7 @@ export const PLAYERS = [
     stats: {},
     form: 0,
     status: "active",
-    injuryNote: "Signed Monday (Oct 19), the day after the Bears loss, as Cooper Rush was released. Philadelphia had released him Oct 9 after he won the Eagles' backup job. Expected to compete with Tua Tagovailoa for the QB2 job behind Michael Penix Jr. (The Athletic's Jonathan Jones), though Tua likely stays No. 2 against the 49ers (AP). Stefanski: 'I think at this point we're just trying to get Andy up to speed.' 84-83-2 as a starter over 16 seasons, with 254 career TD passes. Contract terms not published. Saturday (Nov 28): Tua Tagovailoa was waived, leaving Penix, Dalton and rookie Jack Strand as the three quarterbacks on the 53 (Falcons Wire roster, NBC Sports / PFT). Friday (Dec 4): took all of the first-team reps with Penix (back) held out; Stefanski said Dalton starts if Penix cannot play, with Jack Strand as his backup: 'He's ready to roll if called upon' (Falcons Wire, atlantafalcons.com). Dalton: 'And if I get a chance to play, I'll be really excited about it' (ESPN). It would be his first start since Week 8 of 2025 (Athlon). Sunday (Dec 6): replaced Penix (left shoulder) after the opening series and went 23-of-40 for 253 yards, a touchdown to Drake London and two interceptions in the 20-12 loss to Detroit, his Falcons debut (ESPN, NFL.com). Stefanski: 'Not surprised that [Dalton] was able to operate at a high level' (ESPN). Stefanski said Dalton starts at Cleveland (Dec 13) if Penix is out, with Jack Strand as backup (ESPN, Heavy).",
+    injuryNote: "Signed Monday (Oct 19), the day after the Bears loss, as Cooper Rush was released. Philadelphia had released him Oct 9 after he won the Eagles' backup job. Expected to compete with Tua Tagovailoa for the QB2 job behind Michael Penix Jr. (The Athletic's Jonathan Jones), though Tua likely stays No. 2 against the 49ers (AP). Stefanski: 'I think at this point we're just trying to get Andy up to speed.' 84-83-2 as a starter over 16 seasons, with 254 career TD passes. Contract terms not published. Saturday (Nov 28): Tua Tagovailoa was waived, leaving Penix, Dalton and rookie Jack Strand as the three quarterbacks on the 53 (Falcons Wire roster, NBC Sports / PFT). Friday (Dec 4): took all of the first-team reps with Penix (back) held out; Stefanski said Dalton starts if Penix cannot play, with Jack Strand as his backup: 'He's ready to roll if called upon' (Falcons Wire, atlantafalcons.com). Dalton: 'And if I get a chance to play, I'll be really excited about it' (ESPN). It would be his first start since Week 8 of 2025 (Athlon). Sunday (Dec 6): replaced Penix (left shoulder) after the opening series and went 23-of-40 for 253 yards, a touchdown to Drake London and two interceptions in the 20-12 loss to Detroit, his Falcons debut (ESPN, NFL.com). Stefanski: 'Not surprised that [Dalton] was able to operate at a high level' (ESPN). Stefanski said Dalton starts at Cleveland (Dec 13) if Penix is out, with Jack Strand as backup (ESPN, Heavy). Monday (Dec 7): with Penix ruled out, Dalton is in line for his 170th career start (NFL.com). Stefanski called it 'too early for me to say on a lot of the roster stuff' when asked about the order behind him, leaving the door open for Daniel Jones to be promoted from the practice squad (AJC).",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/14012.png",
     career: [
       { years: "2026–", team: "Atlanta Falcons", type: "NFL" },
@@ -2094,7 +2094,7 @@ export const NEXT_GAME = {
   date: "2026-12-13",
   kickoff: "1:00 PM ET",
   tv: "CBS",
-  note: "Stefanski's return to Cleveland, the team that hired him in 2020. QUARTERBACK: Michael Penix Jr. hurt his left (throwing) shoulder on Atlanta's first snap vs. Detroit and was ruled out; an MRI was set for Monday (Dec 7) and no result was public as of Monday morning (ESPN, Heavy via Yahoo). Stefanski said Andy Dalton starts if Penix is out, with Jack Strand as backup; Daniel Jones remains on the practice squad (ESPN, Heavy). Dalton went 23-of-40 for 253 yards, a TD and two INTs in relief Sunday (ESPN). OTHER INJURIES FROM SUNDAY (AP via News4JAX): S Sydney Brown (calf); WR Beaux Collins evaluated for a possible concussion; Drake London (shoulder) left and returned. Still out last week: WR Jahan Dotson and DB Billy Bowman Jr. (hamstrings); LB Divine Deablo is on IR. Atlanta (3-9) has lost five straight and Sunday's loss sealed a ninth straight losing season, the longest skid in franchise history (ESPN). Cleveland is 7-5 (ESPN, Heavy) and is also dealing with a quarterback injury (ClutchPoints via Yahoo). First injury report Wednesday (Dec 9).",
+  note: "Stefanski's return to Cleveland, which fired him Jan. 5 after a 45-56 regular-season run; Atlanta hired him Jan. 17 (Heavy). Stefanski on Monday: 'Obviously, a lot of familiar faces for me on both sides of the ball and with the coaching staff' (Heavy). QUARTERBACK: Michael Penix Jr. (left shoulder) is RULED OUT. The team declined to share MRI specifics and Penix is seeking more opinions; Stefanski would not speculate on the rest of the season (AJC, Falcons Wire via Yahoo, NFL.com). Andy Dalton (23-of-40, 253 yards, TD, 2 INT in relief vs. Detroit) is in line for his 170th career start (NFL.com). Stefanski called the order behind him 'too early' to set, leaving the door open for practice-squad QB Daniel Jones over rookie Jack Strand (AJC). OTHER INJURIES from Sunday: S Sydney Brown (calf), WR Beaux Collins (concussion check), Drake London (shoulder, returned) (AP); WR Jahan Dotson and DB Billy Bowman Jr. (hamstrings) missed Detroit; LB Divine Deablo is on IR. First injury report Wednesday (Dec 9). CLEVELAND is 7-5 after a 27-10 win over Cincinnati in which Shedeur Sanders, starting since Deshaun Watson's season-ending knee injury, went 14-of-21 for 209 yards and two TDs and ran for 75 (Heavy, baltimoreravens.com). The Browns lost LB Carson Schwesinger for the season (tibia and fibula fractures) (baltimoreravens.com). LINE: Atlanta opened +1.5 and moved to +3.5 after the Detroit loss (SI Betting, Dec 7); DraftKings had CLE -4.5 Monday (Heavy) and Dimers showed CLE -5.5 early Tuesday. Total 36.5 (Dawgs By Nature via Yahoo, Dimers). Atlanta is 3-9 with five straight losses.",
 };
 
 // =========================================
@@ -2483,17 +2483,17 @@ export const NFC_SOUTH_STANDINGS_2026 = [
 // NEWS DIGEST — refreshed daily by scheduled task
 // =========================================
 export const NEWS_DIGEST = {
-  generatedAt: "2026-12-07T10:30:00Z",
+  generatedAt: "2026-12-08T11:00:00Z",
   cover: {
-    kicker: "Lions 20, Falcons 12: Penix hurts his throwing shoulder on the first snap, Dalton throws for 253 in relief, and a ninth straight losing season is sealed",
-    headLine1: "One snap, then an MRI.",
-    headEm: "Penix's left shoulder is the question now.",
-    headLine3: "Dalton starts at Cleveland if Penix can't go; Atlanta is 3-9.",
-    deck: "Monday (Dec 7): Michael Penix Jr. was cleared from his back injury and started against Detroit, then hurt his left (throwing) shoulder on Atlanta's first offensive snap when Devin White hit him going out of bounds. He finished the three-and-out and was ruled out (AP, ESPN). Andy Dalton went 23-of-40 for 253 yards, a touchdown to Drake London and two interceptions in a 20-12 loss (ESPN). Stefanski said Penix needs an MRI ('I'll know more once we have those results,' Newsweek) and that Dalton starts at Cleveland if Penix is out (ESPN). The loss, Atlanta's fifth straight, sealed a ninth straight losing season, the longest skid in franchise history (ESPN). Sydney Brown (calf) and Beaux Collins (concussion check) were also hurt (AP). Detroit lost Jahmyr Gibbs (ankle) and Penei Sewell (knee) during the game. Next: at Cleveland (7-5), Sunday 1 PM ET on CBS.",
+    kicker: "Cleveland week, Tuesday: Penix ruled out and seeking more opinions on his throwing shoulder; Dalton in line to start Stefanski's return to Cleveland",
+    headLine1: "Out this week.",
+    headEm: "Further update pending.",
+    headLine3: "Dalton gets Cleveland; Stefanski leaves the door open for Daniel Jones.",
+    deck: "Tuesday (Dec 8): Kevin Stefanski ruled Michael Penix Jr. out for Sunday at Cleveland on Monday, a day after he hurt his left (throwing) shoulder on Atlanta's first snap vs. Detroit. The team declined to share MRI specifics, and Penix is getting more opinions: 'I will have more to update after we get those, but out this week. And again, further update pending' (Falcons Wire via Yahoo, AJC). Stefanski would not guess whether the season is over for Penix ('No. 1, no medical degree,' AJC). Andy Dalton is in line for his 170th career start (NFL.com), and Stefanski called the order behind him 'too early' to set, leaving the door open for practice-squad QB Daniel Jones (AJC). Cleveland (7-5) beat Cincinnati 27-10 behind Shedeur Sanders but lost LB Carson Schwesinger for the season (baltimoreravens.com). The line has moved toward the Browns, from ATL +1.5 at open to +4.5 or +5.5 by Tuesday; total 36.5. Sunday 1 PM ET on CBS.",
     byline: "The Tracker Desk",
     filedFrom: "Flowery Branch",
     photoId: "andy-dalton",
-    stampLabel: "Mon Dec 7 \u00b7 DET 20, ATL 12 \u00b7 Penix (L shoulder) MRI Monday \u00b7 Dalton 23/40, 253, TD, 2 INT \u00b7 Dalton starts at CLE if Penix out \u00b7 ATL 3-9, 5 straight L \u00b7 9th straight losing season \u00b7 S. Brown (calf), B. Collins (concussion check) \u00b7 Next: at CLE, Sun 1 PM ET, CBS",
+    stampLabel: "Tue Dec 8 \u00b7 Penix (L shoulder) OUT at CLE, more opinions pending \u00b7 Dalton in line to start (170th career) \u00b7 Jones door open \u00b7 CLE 7-5, Sanders 2 TD vs. CIN, Schwesinger out for year \u00b7 CLE -4.5 to -5.5, O/U 36.5 \u00b7 First injury report Wed \u00b7 Sun 1 PM ET, CBS",
     // Custom cover photo. If the file at coverImageUrl 404s, the MagazineView
     // CoverImage component gracefully falls back to the photoId headshot.
     // STATUS (2026-07-20 scheduled run): cover request QUEUED, ending the two-cycle skip streak.
@@ -3236,9 +3236,13 @@ export const NEWS_DIGEST = {
     // result; Deablo to IR, Jam Miller to the 53, Asamoah/Hall elevated; DET -6.5); fallback photoId kept at andy-dalton. Pointer unchanged.
     // STATUS (2026-12-07 cloud run): image request SKIPPED (cloud run). Kicker and deck rotated onto the 20-12 loss to Detroit (Penix
     // left shoulder on the first snap, MRI Monday; Dalton 253 yds in relief and starts at CLE if needed; ninth straight losing season); fallback photoId kept at andy-dalton. Pointer unchanged.
+    // STATUS (2026-12-08 cloud run): image request SKIPPED (cloud run). Kicker and deck rotated onto Cleveland week Tuesday (Penix ruled
+    // out, more opinions pending; Dalton in line to start; Jones door open; Stefanski's Cleveland return); fallback photoId kept at andy-dalton. Pointer unchanged.
     coverImageUrl: "/falcons-tracker/assets/cover/2026-09-25-penix-lambeau-return.jpg",
   },
   sources: [
+    "AJC (Dec 7)", "Falcons Wire (Yahoo, Dec 7)", "NFL.com (Dec 7)", "Field Level Media (Dec 7)", "Heavy (Dec 7)", "Yardbarker / SportsTalkATL (Dec 7)",
+    "Yardbarker (Dec 7)", "SI Betting (Dec 7)", "Dimers (Dec 8)", "Dawgs By Nature (Yahoo, Dec 7)", "baltimoreravens.com (Dec 7)", "Atlanta Falcons On SI (Dec 7)",
     "ESPN (Dec 6)", "NFL.com (Dec 6)", "AP (News4JAX, Dec 6)", "CBS Sports (Dec 6)", "ClutchPoints (Yahoo, Dec 6)", "Heavy (Yahoo, Dec 7)", "Heavy (Dec 7)",
     "Newsweek (AOL, Dec 7)", "Ball Exclusives (Yardbarker, Dec 6)", "NBC Sports / PFT (Dec 6)", "theScore (Dec 6)", "neworleanssaints.com (Dec 6)", "ESPN roster API (Dec 7)",
     "NFLTradeRumors (Dec 5)", "Falcons Wire (Yahoo, Dec 5)", "Atlanta Falcons On SI (Yahoo, Dec 5)", "SB Nation / The Falcoholic (Yahoo, Dec 5-6)", "SI Betting (Dec 4-5)", "Atlanta Falcons On SI (Dec 4)",
@@ -3347,6 +3351,41 @@ export const NEWS_DIGEST = {
   ],
   topics: [
     {
+      title: "Penix ruled out at Cleveland, seeking more opinions",
+      detail: "AJC and Falcons Wire (Monday, Dec 7): Stefanski ruled Michael Penix Jr. out for Sunday at Cleveland. The team declined to share MRI specifics, and Penix is getting more opinions on his left shoulder. Stefanski: 'I will have more to update after we get those, but out this week. And again, further update pending.' He would not speculate on the rest of the season: 'No. 1, no medical degree.'",
+      category: "injuries",
+      sourceUrl: "https://www.ajc.com/sports/2026/12/falcons-qb-penix-out-browns/",
+      sourceLabel: "AJC",
+    },
+    {
+      title: "Dalton in line for start No. 170; door open for Jones",
+      detail: "NFL.com and AJC (Monday, Dec 7): Andy Dalton, 39, is in line for his 170th career start at Cleveland. Asked whether rookie Jack Strand stays the backup, Stefanski said it was 'too early for me to say on a lot of the roster stuff,' leaving the door open for Daniel Jones, who would need a promotion from the practice squad. Yardbarker: unclear whether Jones is ready by Sunday.",
+      category: "coaching",
+      sourceUrl: "https://www.nfl.com/news/falcons-rule-out-qb-michael-penix-jr-week-14-browns-dalton",
+      sourceLabel: "NFL.com",
+    },
+    {
+      title: "Stefanski's homecoming: 'a lot of familiar faces'",
+      detail: "Heavy (Monday, Dec 7): Stefanski returns to Cleveland, which fired him Jan. 5 after a 45-56 regular-season run; Atlanta hired him Jan. 17. 'Obviously, a lot of familiar faces for me on both sides of the ball and with the coaching staff,' he said Monday. SportsTalkATL (via Yardbarker) reported no offensive staff changes for now.",
+      category: "coaching",
+      sourceUrl: "https://heavy.com/sports/nfl/cleveland-browns/kevin-stefanski-breaks-silence-reunion-shedeur/",
+      sourceLabel: "Heavy",
+    },
+    {
+      title: "Browns: Sanders rolling, Schwesinger lost",
+      detail: "baltimoreravens.com and Heavy (Monday, Dec 7): Cleveland (7-5) beat Cincinnati 27-10 as Shedeur Sanders, starting since Deshaun Watson's season-ending knee injury, went 14-of-21 for 209 yards and two TDs and led the team with 75 rushing yards. LB Carson Schwesinger is out for the season with tibia and fibula fractures.",
+      category: "games",
+      sourceUrl: "https://www.baltimoreravens.com/news/shedeur-sanders-high-step-sparks-browns-carson-schwesinger-season-ending-injury-week-13-steelers-recapture-division-lead-around-afc-north",
+      sourceLabel: "baltimoreravens.com",
+    },
+    {
+      title: "Line moves toward Cleveland",
+      detail: "SI Betting (Monday, Dec 7): Atlanta opened as a 1.5-point underdog and moved to +3.5 after the Detroit loss. Heavy had DraftKings at CLE -4.5 Monday, and Dimers showed CLE -5.5 early Tuesday with a 36.5 total and a 62% Browns win probability.",
+      category: "games",
+      sourceUrl: "https://www.si.com/betting/michael-penix-jr-injury-update-causes-major-shift-in-falcons-vs-browns-odds-in-nfl-week-14",
+      sourceLabel: "SI Betting",
+    },
+    {
       title: "Penix hurts his throwing shoulder on the first snap",
       detail: "AP and ESPN (Sunday, Dec 6): cleared from his back injury, Michael Penix Jr. started vs. Detroit but hurt his left shoulder when Devin White hit him going out of bounds on Atlanta's first play. He finished the three-and-out and was ruled out. Stefanski: 'I don't have many more details other than throwing shoulder, but you've got to get imaging on that' (ESPN). The MRI was set for Monday; no result was public Monday morning.",
       category: "injuries",
@@ -3389,13 +3428,6 @@ export const NEWS_DIGEST = {
       sourceLabel: "NBC Sports / PFT",
     },
     {
-      title: "Penix still a game-time call",
-      detail: "Falcons Wire and Atlanta Falcons On SI (Saturday, Dec 5): the team had given no update on Michael Penix Jr.'s back or his Friday MRI, and said the answer comes with the inactive list at 11:30 AM ET Sunday. He is questionable after not practicing Friday; Stefanski said Friday, 'I don't know yet because we don't have an MRI yet on what exactly it is' (Atlanta Falcons On SI). Sunday: the MRI cleared him to play (ESPN).",
-      category: "injuries",
-      sourceUrl: "https://sports.yahoo.com/nfl/articles/falcons-changes-53-man-roster-212035528.html",
-      sourceLabel: "Falcons Wire (Yahoo)",
-    },
-    {
       title: "Deablo lands on injured reserve",
       detail: "NFLTradeRumors and Atlanta Falcons On SI (Saturday, Dec 5): LB Divine Deablo went to IR with a hamstring injury, so he misses at least the next four games and possibly the rest of the season. He played eight games (33 tackles) after a forearm fracture earlier in the year. Kendal Daniels may take the green dot, with Harold Perkins Jr. and Josh Woods in the rotation.",
       category: "injuries",
@@ -3409,34 +3441,31 @@ export const NEWS_DIGEST = {
       sourceUrl: "https://sports.yahoo.com/nfl/articles/divine-deablo-lands-injured-jam-033658590.html",
       sourceLabel: "SB Nation (Yahoo)",
     },
-    {
-      title: "Final designations: Dotson, Bowman out; four questionable",
-      detail: "Falcons Wire (Friday, Dec 4): WR Jahan Dotson and DB Billy Bowman Jr. (hamstrings) are out after missing all week. LB Divine Deablo was listed doubtful before his Saturday IR move. G Matthew Bergeron (back), S DeMarcco Hellams (foot), WR Zachariah Branch (hamstring) and DE Cameron Thomas (groin) are questionable. James Pearce Jr. and Kendal Daniels went full and carry no designation.",
-      category: "injuries",
-      sourceUrl: "https://sports.yahoo.com/nfl/articles/falcons-vs-lions-final-week-204829075.html",
-      sourceLabel: "Falcons Wire (Yahoo)",
-    },
-    {
-      title: "Lions rule out Rodriguez and Rakestraw",
-      detail: "MLive and Detroit Lions On SI (Friday, Dec 4): LB Malcolm Rodriguez (ankle) and CB Ennis Rakestraw Jr. (shoulder) are out. EDGE Derrick Moore (ankle), S Brian Branch (shoulder), DE DJ Wonnum (back), G Tate Ratledge (knee) and RB Isiah Pacheco (back) are questionable. Detroit activated LB Devin White off IR, and Bobby Wagner is not expected to debut. The 8-3 Lions are coming off a Thanksgiving loss to Chicago (SI).",
-      category: "injuries",
-      sourceUrl: "https://sports.yahoo.com/nfl/articles/detroit-lions-rule-two-against-204629808.html",
-      sourceLabel: "Detroit Lions On SI (Yahoo)",
-    },
-    {
-      title: "Ulbrich on Gibbs: don't assume he's down",
-      detail: "Wire Report, citing ESPN's Marc Raimondi (Thursday, Dec 3): DC Jeff Ulbrich stressed finishing tackles against Jahmyr Gibbs, the league's leading rusher: 'To make an assumption he is tackled is a poor assumption.' He also said Atlanta played improved football in Minnesota and wants that carried forward.",
-      category: "coaching",
-      sourceUrl: "https://wire.report/article/falcons-coordinator-ulbrich-warns-against-assuming-gibbs-is-tackled-2026-12-03",
-      sourceLabel: "Wire Report",
-    },
   ],
 };
 
 export const INTERVIEWS = {
-  generatedAt: "2026-12-07T10:30:00Z",
-  windowLabel: "Detroit Week + Cleveland Week · Nov 29 → Dec 13",
+  generatedAt: "2026-12-08T11:00:00Z",
+  windowLabel: "Detroit Week + Cleveland Week · Nov 30 → Dec 13",
   sessions: [
+    {
+      id: "stefanski-2026-12-07",
+      speaker: "Kevin Stefanski",
+      role: "Head Coach",
+      date: "2026-12-07",
+      venue: "IBM Performance Field · Flowery Branch",
+      session: "Week 14 at Cleveland · Monday Press Conference",
+      sourceUrl: "https://sports.yahoo.com/nfl/articles/falcons-rule-michael-penix-jr-173909076.html",
+      summary: "A day after the Detroit loss, Stefanski ruled Michael Penix Jr. out for Cleveland, said Penix is getting more opinions on his left shoulder, and declined to set the quarterback order behind Andy Dalton. He also acknowledged the familiar faces waiting in Cleveland. Quotes via Falcons Wire (Yahoo), the AJC and Heavy.",
+      pullQuote: "I will have more to update after we get those, but out this week. And again, further update pending.",
+      bullets: [
+        "On Penix: 'Going to get some other opinions on that, like you do with your players and quarterbacks, for sure' (Falcons Wire)",
+        "On whether Penix's season is over: 'I really don't want to speculate just because I'm not smart enough. No. 1, no medical degree' (AJC)",
+        "On the depth chart behind Dalton, including Daniel Jones: 'Too early for me to say on a lot of the roster stuff' (AJC)",
+        "On returning to Cleveland: 'Obviously, a lot of familiar faces for me on both sides of the ball and with the coaching staff' (Heavy)",
+      ],
+      topics: ["browns-week", "week-14", "penix", "shoulder", "dalton", "daniel-jones", "cleveland"],
+    },
     {
       id: "stefanski-2026-12-06",
       speaker: "Kevin Stefanski",
@@ -3526,25 +3555,6 @@ export const INTERVIEWS = {
         "Penix has one TD pass and nine interceptions over the four-game losing streak, with Andy Dalton and Jack Strand behind him and Daniel Jones expected on the practice squad (AP, NFL.com)",
       ],
       topics: ["lions-week", "week-13", "penix", "qb", "turnovers", "daniel-jones"],
-    },
-    {
-      id: "penix-2026-11-29",
-      speaker: "Michael Penix Jr., Kevin Stefanski & Bijan Robinson",
-      role: "Quarterback, Head Coach & Running Back",
-      date: "2026-11-29",
-      venue: "U.S. Bank Stadium · Minneapolis",
-      session: "Week 12 at Minnesota · Postgame Press Conferences",
-      sourceUrl: "https://www.wjcl.com/article/falcons-stand-michael-penix-jr-after-turnover-plagued-loss/74559289",
-      summary: "After four turnovers turned a 14-14 game into a 28-14 loss, Penix owned the giveaways while Stefanski and Bijan Robinson closed ranks behind him. Stefanski said he never considered a quarterback change. Quotes via AP (WJCL), the AJC and NFL.com (via Heavy).",
-      pullQuote: "That will never be the case with me. Obviously, I've got to protect the ball.",
-      bullets: [
-        "Penix: 'All humans, we don't want to fail or look like a failure to anybody. So as a human, obviously, it's hard' (AP)",
-        "Penix on leading from behind: 'Guys are looking to the quarterback to rally you from behind' (AP)",
-        "Stefanski: 'He's a very, very conscientious player, and he's going to keep trying to get better' (AP); 'We'll continue to work and grind and get better' (AJC via Heavy)",
-        "Stefanski said he never considered putting in Andy Dalton, and that interceptions can involve factors beyond the quarterback (Heavy, Pro Football Network)",
-        "Robinson: 'We're going to back him,' and 'Everybody on this team is going to back him' (AP)",
-      ],
-      topics: ["vikings", "week-12", "postgame", "penix", "turnovers", "bijan"],
     },
   ],
 };
