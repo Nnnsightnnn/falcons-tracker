@@ -785,32 +785,6 @@ export const PLAYERS = [
     ],
   },
   {
-    id: "charles-snowden",
-    name: "Charles Snowden",
-    number: 47,
-    position: "EDGE",
-    posSlot: "LEDGE",
-    positionGroup: "defense",
-    depthRank: 3,
-    height: 78, weight: 250, age: 28, experience: 3,
-    college: "Virginia",
-    acquired: "fa-2026-in-season",
-    stats: {},
-    form: 0,
-    status: "active",
-    injuryNote: "Signed off Washington's practice squad to the 53-man roster on Tuesday (Oct 20), per NFL Network's Ian Rapoport, with Bralen Trice released in the corresponding move. Not yet on the Week 7 depth chart because the team had not announced the signing (Falcons Wire). A 6-foot-6 edge, undrafted out of Virginia in 2021, he started nine games for the Raiders in both 2024 and 2025 and has 67 career tackles, 4.5 sacks and 11 QB hits (Falcons Wire, Pro Football Rumors). Signed by Dallas in June, he was suspended for the first three games of 2026 over a prior DUI arrest and released in August with an injury settlement, then joined Washington's practice squad Sept 29 (Heavy). Wears No. 47 (team roster); contract terms not published. Wednesday (Oct 28), first Week 8 report: limited (back) per Falcons Wire; not listed in the buccaneers.com version. Thursday (Oct 29): limited (back) per atlantafalcons.com; not listed in The Falcoholic version. Friday (Oct 30), final Week 8 report (atlantafalcons.com): limited (back), listed QUESTIONABLE vs. Tampa Bay.",
-    image: "https://a.espncdn.com/i/headshots/nfl/players/full/4240849.png",
-    career: [
-      { years: "2026–", team: "Atlanta Falcons", type: "NFL" },
-      { years: "2026", team: "Washington Commanders", type: "NFL · practice squad" },
-      { years: "2026", team: "Dallas Cowboys", type: "NFL · offseason" },
-      { years: "2023–2025", team: "Las Vegas Raiders", type: "NFL · 18 starts (2024-25)" },
-      { years: "2022", team: "Tampa Bay Buccaneers", type: "NFL · offseason" },
-      { years: "2021", team: "Chicago Bears", type: "NFL · UDFA" },
-      { years: "2017–2020", team: "Virginia", type: "College · 2020 All-ACC second team" },
-    ],
-  },
-  {
     id: "deangelo-malone",
     name: "DeAngelo Malone",
     number: 50,
@@ -2094,7 +2068,7 @@ export const NEXT_GAME = {
   date: "2026-12-13",
   kickoff: "1:00 PM ET",
   tv: "CBS",
-  note: "Stefanski's return to Cleveland, which fired him Jan. 5 after a 45-56 regular-season run; Atlanta hired him Jan. 17 (Heavy). Stefanski on Monday: 'Obviously, a lot of familiar faces for me on both sides of the ball and with the coaching staff' (Heavy). QUARTERBACK: Michael Penix Jr. (left shoulder) is RULED OUT. The team declined to share MRI specifics and Penix is seeking more opinions; Stefanski would not speculate on the rest of the season (AJC, Falcons Wire via Yahoo, NFL.com). Andy Dalton (23-of-40, 253 yards, TD, 2 INT in relief vs. Detroit) is in line for his 170th career start (NFL.com). Stefanski called the order behind him 'too early' to set, leaving the door open for practice-squad QB Daniel Jones over rookie Jack Strand (AJC). OTHER INJURIES from Sunday: S Sydney Brown (calf), WR Beaux Collins (concussion check), Drake London (shoulder, returned) (AP); WR Jahan Dotson and DB Billy Bowman Jr. (hamstrings) missed Detroit; LB Divine Deablo is on IR. First injury report Wednesday (Dec 9). CLEVELAND is 7-5 after a 27-10 win over Cincinnati in which Shedeur Sanders, starting since Deshaun Watson's season-ending knee injury, went 14-of-21 for 209 yards and two TDs and ran for 75 (Heavy, baltimoreravens.com). The Browns lost LB Carson Schwesinger for the season (tibia and fibula fractures) (baltimoreravens.com). LINE: Atlanta opened +1.5 and moved to +3.5 after the Detroit loss (SI Betting, Dec 7); DraftKings had CLE -4.5 Monday (Heavy) and Dimers showed CLE -5.5 early Tuesday. Total 36.5 (Dawgs By Nature via Yahoo, Dimers). Atlanta is 3-9 with five straight losses.",
+  note: "Stefanski's return to Cleveland, which fired him Jan. 5 after a 45-56 regular-season run; Atlanta hired him Jan. 17 (Heavy). Stefanski on Monday: 'Obviously, a lot of familiar faces for me on both sides of the ball and with the coaching staff' (Heavy). QUARTERBACK: Michael Penix Jr. (left shoulder) is RULED OUT. The team declined to share MRI specifics and Penix is seeking more opinions; Stefanski would not speculate on the rest of the season (AJC, Falcons Wire via Yahoo, NFL.com). Andy Dalton (23-of-40, 253 yards, TD, 2 INT in relief vs. Detroit) is in line for his 170th career start (NFL.com). Stefanski called the order behind him 'too early' to set, leaving the door open for practice-squad QB Daniel Jones over rookie Jack Strand (AJC). On scheme familiarity: 'there's inside knowledge on both sides,' but 'I don't think it factors into the game plan' (The Spun via PFT, Dec 8). ROSTER: DE Charles Snowden released Tuesday (Dec 8), leaving the 53 at 51 (atlantafalcons.com, Heavy). OTHER INJURIES from Sunday: S Sydney Brown (calf), WR Beaux Collins (concussion protocol), TE Austin Hooper (head, evaluated), Drake London (shoulder, returned) (AP, DK Network); WR Jahan Dotson and DB Billy Bowman Jr. (hamstrings) missed Detroit; LB Divine Deablo is on IR. First injury report Wednesday (Dec 9). SERIES: Cleveland leads 12-4; Atlanta won the last meeting 23-20 on Oct 2, 2022 (The Land On Demand). Browns playoff probability 30.2% per ESPN Analytics (Heavy). CLEVELAND is 7-5 after a 27-10 win over Cincinnati in which Shedeur Sanders, starting since Deshaun Watson's season-ending knee injury, went 14-of-21 for 209 yards and two TDs and ran for 75 (Heavy, baltimoreravens.com). The Browns lost LB Carson Schwesinger for the season (tibia and fibula fractures) (baltimoreravens.com). LINE: Atlanta opened +1.5 and moved to +3.5 after the Detroit loss (SI Betting, Dec 7); DraftKings had CLE -4.5 Monday (Heavy) and Dimers showed CLE -5.5 early Tuesday. Total 36.5 (Dawgs By Nature via Yahoo, Dimers). Atlanta is 3-9 with five straight losses.",
 };
 
 // =========================================
@@ -2483,17 +2457,17 @@ export const NFC_SOUTH_STANDINGS_2026 = [
 // NEWS DIGEST — refreshed daily by scheduled task
 // =========================================
 export const NEWS_DIGEST = {
-  generatedAt: "2026-12-08T11:00:00Z",
+  generatedAt: "2026-12-09T11:00:00Z",
   cover: {
-    kicker: "Cleveland week, Tuesday: Penix ruled out and seeking more opinions on his throwing shoulder; Dalton in line to start Stefanski's return to Cleveland",
-    headLine1: "Out this week.",
-    headEm: "Further update pending.",
-    headLine3: "Dalton gets Cleveland; Stefanski leaves the door open for Daniel Jones.",
-    deck: "Tuesday (Dec 8): Kevin Stefanski ruled Michael Penix Jr. out for Sunday at Cleveland on Monday, a day after he hurt his left (throwing) shoulder on Atlanta's first snap vs. Detroit. The team declined to share MRI specifics, and Penix is getting more opinions: 'I will have more to update after we get those, but out this week. And again, further update pending' (Falcons Wire via Yahoo, AJC). Stefanski would not guess whether the season is over for Penix ('No. 1, no medical degree,' AJC). Andy Dalton is in line for his 170th career start (NFL.com), and Stefanski called the order behind him 'too early' to set, leaving the door open for practice-squad QB Daniel Jones (AJC). Cleveland (7-5) beat Cincinnati 27-10 behind Shedeur Sanders but lost LB Carson Schwesinger for the season (baltimoreravens.com). The line has moved toward the Browns, from ATL +1.5 at open to +4.5 or +5.5 by Tuesday; total 36.5. Sunday 1 PM ET on CBS.",
+    kicker: "Cleveland week, Wednesday: Snowden released and the 53 drops to 51; Cleveland's beat says Shedeur Sanders has a point to prove against his old coach; first injury report today",
+    headLine1: "Inside knowledge",
+    headEm: "on both sides.",
+    headLine3: "Dalton gets Cleveland, Sanders gets his shot at Stefanski.",
+    deck: "Wednesday (Dec 9): Atlanta released DE Charles Snowden on Tuesday, six games and two starts after signing him off Washington's practice squad (atlantafalcons.com, Heavy), leaving two open spots on the 53. In Cleveland, beat writer Mary Kay Cabot said Stefanski's old staff 'didn't necessarily put the faith and trust in him that maybe he would have liked,' framing Sunday as Shedeur Sanders' chance to answer (cleveland.com via Yahoo). Stefanski kept it even: 'there's inside knowledge on both sides,' but 'I don't think it factors into the game plan' (The Spun via PFT). The first Cleveland-week injury report lands today, with Penix already out and Beaux Collins in the concussion protocol (DK Network). Earlier: Monday (Dec 7), Stefanski ruled Michael Penix Jr. out for Sunday at Cleveland on Monday, a day after he hurt his left (throwing) shoulder on Atlanta's first snap vs. Detroit. The team declined to share MRI specifics, and Penix is getting more opinions: 'I will have more to update after we get those, but out this week. And again, further update pending' (Falcons Wire via Yahoo, AJC). Stefanski would not guess whether the season is over for Penix ('No. 1, no medical degree,' AJC). Andy Dalton is in line for his 170th career start (NFL.com), and Stefanski called the order behind him 'too early' to set, leaving the door open for practice-squad QB Daniel Jones (AJC). Cleveland (7-5) beat Cincinnati 27-10 behind Shedeur Sanders but lost LB Carson Schwesinger for the season (baltimoreravens.com). The line has moved toward the Browns, from ATL +1.5 at open to +4.5 or +5.5 by Tuesday; total 36.5. Sunday 1 PM ET on CBS.",
     byline: "The Tracker Desk",
     filedFrom: "Flowery Branch",
     photoId: "andy-dalton",
-    stampLabel: "Tue Dec 8 \u00b7 Penix (L shoulder) OUT at CLE, more opinions pending \u00b7 Dalton in line to start (170th career) \u00b7 Jones door open \u00b7 CLE 7-5, Sanders 2 TD vs. CIN, Schwesinger out for year \u00b7 CLE -4.5 to -5.5, O/U 36.5 \u00b7 First injury report Wed \u00b7 Sun 1 PM ET, CBS",
+    stampLabel: "Wed Dec 9 \u00b7 DE Snowden released, 53 at 51 \u00b7 Penix (L shoulder) OUT at CLE \u00b7 Dalton to start (170th career) \u00b7 Sanders 'point to prove' vs. Stefanski \u00b7 Series CLE 12-4 \u00b7 CLE -3.5 to -5.5, O/U 35.5-36.5 \u00b7 First injury report today \u00b7 Sun 1 PM ET, CBS",
     // Custom cover photo. If the file at coverImageUrl 404s, the MagazineView
     // CoverImage component gracefully falls back to the photoId headshot.
     // STATUS (2026-07-20 scheduled run): cover request QUEUED, ending the two-cycle skip streak.
@@ -3238,9 +3212,13 @@ export const NEWS_DIGEST = {
     // left shoulder on the first snap, MRI Monday; Dalton 253 yds in relief and starts at CLE if needed; ninth straight losing season); fallback photoId kept at andy-dalton. Pointer unchanged.
     // STATUS (2026-12-08 cloud run): image request SKIPPED (cloud run). Kicker and deck rotated onto Cleveland week Tuesday (Penix ruled
     // out, more opinions pending; Dalton in line to start; Jones door open; Stefanski's Cleveland return); fallback photoId kept at andy-dalton. Pointer unchanged.
+    // STATUS (2026-12-09 cloud run): image request SKIPPED (cloud run). Kicker and deck rotated onto Cleveland week Wednesday (Snowden
+    // released, 53 at 51; Sanders 'point to prove' per cleveland.com; Stefanski 'inside knowledge on both sides'); fallback photoId kept at andy-dalton. Pointer unchanged.
     coverImageUrl: "/falcons-tracker/assets/cover/2026-09-25-penix-lambeau-return.jpg",
   },
   sources: [
+    "atlantafalcons.com transactions (Dec 8)", "Heavy (Dec 8)", "cleveland.com (Yahoo, Dec 8)", "The Spun (Yahoo, Dec 8)", "The Land On Demand (Dec 8)",
+    "Dawg Pound Daily (Dec 8)", "DK Network (Dec 8)", "USA TODAY (Yahoo, Dec 7)", "Lindy's Sports (Yahoo, Dec 8)", "ESPN (Dec 7)", "SportsLine (Dec 9)",
     "AJC (Dec 7)", "Falcons Wire (Yahoo, Dec 7)", "NFL.com (Dec 7)", "Field Level Media (Dec 7)", "Heavy (Dec 7)", "Yardbarker / SportsTalkATL (Dec 7)",
     "Yardbarker (Dec 7)", "SI Betting (Dec 7)", "Dimers (Dec 8)", "Dawgs By Nature (Yahoo, Dec 7)", "baltimoreravens.com (Dec 7)", "Atlanta Falcons On SI (Dec 7)",
     "ESPN (Dec 6)", "NFL.com (Dec 6)", "AP (News4JAX, Dec 6)", "CBS Sports (Dec 6)", "ClutchPoints (Yahoo, Dec 6)", "Heavy (Yahoo, Dec 7)", "Heavy (Dec 7)",
@@ -3351,6 +3329,34 @@ export const NEWS_DIGEST = {
   ],
   topics: [
     {
+      title: "Snowden released; the 53 drops to 51",
+      detail: "atlantafalcons.com and Heavy (Tuesday, Dec 8): Atlanta released DE Charles Snowden, whom it signed off Washington's practice squad in mid-October. NFL Network's Mike Garafolo first reported the move; Snowden played six games with two starts for the Falcons. With Jam Miller's promotion already filling the Turner-Yell spot, the active roster now has two open spots before Cleveland.",
+      category: "general",
+      sourceUrl: "https://heavy.com/sports/nfl/atlanta-falcons/falcons-part-ways-starter-loss-lions/",
+      sourceLabel: "Heavy",
+    },
+    {
+      title: "Cleveland's beat: Sanders has a point to prove",
+      detail: "cleveland.com via Yahoo (Tuesday, Dec 8): Browns beat writer Mary Kay Cabot said Stefanski's old staff 'didn't necessarily put the faith and trust in him that maybe he would have liked,' and called Shedeur Sanders' postgame remarks after the Bengals win 'a pointed shot.' Co-host Dan Labbe said it will be on Todd Monken's staff to keep that motivation in check.",
+      category: "games",
+      sourceUrl: "https://sports.yahoo.com/nfl/articles/shedeur-sanders-point-prove-against-153721706.html",
+      sourceLabel: "cleveland.com (Yahoo)",
+    },
+    {
+      title: "First Cleveland-week injury report due today",
+      detail: "DK Network (Tuesday, Dec 8): no designations yet, with most teams holding their first practice Wednesday (Dec 9). Atlanta's watch list: Penix (left shoulder, already ruled out), WR Jahan Dotson (hamstring), WR Beaux Collins (concussion protocol after a hard landing on a diving catch), TE Austin Hooper (evaluated for a head injury in the first half vs. Detroit) and S Sydney Brown (calf).",
+      category: "injuries",
+      sourceUrl: "https://dknetwork.draftkings.com/2026/12/08/nfl-injury-report-week-14/",
+      sourceLabel: "DK Network",
+    },
+    {
+      title: "Series history: Cleveland leads 12-4",
+      detail: "The Land On Demand (Tuesday, Dec 8): Tony Grossi's scouting report lists the Browns up 12-4 all time, with Atlanta winning the last meeting 23-20 on Oct 2, 2022. He has the Falcons 18th in offense, 25th in defense and minus-14 in turnover differential. Heavy (Dec 7) cited ESPN Analytics putting Cleveland's playoff probability at 30.2%.",
+      category: "games",
+      sourceUrl: "https://thelandondemand.com/grossi/browns-scouting-report-atlanta-falcons/",
+      sourceLabel: "The Land On Demand",
+    },
+    {
       title: "Penix ruled out at Cleveland, seeking more opinions",
       detail: "AJC and Falcons Wire (Monday, Dec 7): Stefanski ruled Michael Penix Jr. out for Sunday at Cleveland. The team declined to share MRI specifics, and Penix is getting more opinions on his left shoulder. Stefanski: 'I will have more to update after we get those, but out this week. And again, further update pending.' He would not speculate on the rest of the season: 'No. 1, no medical degree.'",
       category: "injuries",
@@ -3366,7 +3372,7 @@ export const NEWS_DIGEST = {
     },
     {
       title: "Stefanski's homecoming: 'a lot of familiar faces'",
-      detail: "Heavy (Monday, Dec 7): Stefanski returns to Cleveland, which fired him Jan. 5 after a 45-56 regular-season run; Atlanta hired him Jan. 17. 'Obviously, a lot of familiar faces for me on both sides of the ball and with the coaching staff,' he said Monday. SportsTalkATL (via Yardbarker) reported no offensive staff changes for now.",
+      detail: "Heavy (Monday, Dec 7): Stefanski returns to Cleveland, which fired him Jan. 5 after a 45-56 regular-season run; Atlanta hired him Jan. 17. 'Obviously, a lot of familiar faces for me on both sides of the ball and with the coaching staff,' he said Monday. He added that 'there's inside knowledge on both sides' but 'I don't think it factors into the game plan' (The Spun via PFT, Dec 8). SportsTalkATL (via Yardbarker) reported no offensive staff changes for now.",
       category: "coaching",
       sourceUrl: "https://heavy.com/sports/nfl/cleveland-browns/kevin-stefanski-breaks-silence-reunion-shedeur/",
       sourceLabel: "Heavy",
@@ -3384,13 +3390,6 @@ export const NEWS_DIGEST = {
       category: "games",
       sourceUrl: "https://www.si.com/betting/michael-penix-jr-injury-update-causes-major-shift-in-falcons-vs-browns-odds-in-nfl-week-14",
       sourceLabel: "SI Betting",
-    },
-    {
-      title: "Penix hurts his throwing shoulder on the first snap",
-      detail: "AP and ESPN (Sunday, Dec 6): cleared from his back injury, Michael Penix Jr. started vs. Detroit but hurt his left shoulder when Devin White hit him going out of bounds on Atlanta's first play. He finished the three-and-out and was ruled out. Stefanski: 'I don't have many more details other than throwing shoulder, but you've got to get imaging on that' (ESPN). The MRI was set for Monday; no result was public Monday morning.",
-      category: "injuries",
-      sourceUrl: "https://www.espn.com/nfl/story/_/id/50704717/falcons-quarterback-michael-penix-suffers-shoulder-injury",
-      sourceLabel: "ESPN",
     },
     {
       title: "Lions 20, Falcons 12",
@@ -3414,38 +3413,17 @@ export const NEWS_DIGEST = {
       sourceLabel: "Heavy",
     },
     {
-      title: "Sydney Brown, Beaux Collins and London banged up",
-      detail: "AP (Sunday, Dec 6): S Sydney Brown hurt his calf, and WR Beaux Collins was evaluated for a possible concussion after a hard landing on a diving attempt. Drake London left in the first quarter with a shoulder injury but returned. No updates yet; the first Cleveland-week injury report is Wednesday.",
-      category: "injuries",
-      sourceUrl: "https://www.news4jax.com/sports/2026/12/06/star-rb-gibbs-and-all-pro-ot-sewell-go-down-for-lions-falcons-qb-penix-also-injured/",
-      sourceLabel: "AP (News4JAX)",
-    },
-    {
       title: "Panthers lose, Bucs win; Carolina still leads at 6-6",
       detail: "Sunday (Dec 6): Minnesota beat Carolina 30-17 on Sunday night (NBC Sports / PFT), Tampa Bay beat the Chargers 20-12 to reach 4-8 (theScore), and Green Bay beat New Orleans 33-20 (neworleanssaints.com). The NFC South reads Carolina 6-6, Tampa Bay 4-8, New Orleans and Atlanta 3-9.",
       category: "games",
       sourceUrl: "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-smoke-panthers-30-17-to-move-to-9-3",
       sourceLabel: "NBC Sports / PFT",
     },
-    {
-      title: "Deablo lands on injured reserve",
-      detail: "NFLTradeRumors and Atlanta Falcons On SI (Saturday, Dec 5): LB Divine Deablo went to IR with a hamstring injury, so he misses at least the next four games and possibly the rest of the season. He played eight games (33 tackles) after a forearm fracture earlier in the year. Kendal Daniels may take the green dot, with Harold Perkins Jr. and Josh Woods in the rotation.",
-      category: "injuries",
-      sourceUrl: "https://sports.yahoo.com/nfl/articles/falcons-could-lose-starting-lb-214748848.html",
-      sourceLabel: "Atlanta Falcons On SI (Yahoo)",
-    },
-    {
-      title: "Jam Miller joins the 53; Asamoah and Hall elevated",
-      detail: "NFLTradeRumors and SB Nation / The Falcoholic (Saturday, Dec 5): RB Jam Miller was signed from the practice squad to the 53, filling the spot left open by Delarrin Turner-Yell's IR move, and should spell Bijan Robinson. LB Brian Asamoah II and DB Darren Hall were elevated for Detroit. The roster sits at 52.",
-      category: "general",
-      sourceUrl: "https://sports.yahoo.com/nfl/articles/divine-deablo-lands-injured-jam-033658590.html",
-      sourceLabel: "SB Nation (Yahoo)",
-    },
   ],
 };
 
 export const INTERVIEWS = {
-  generatedAt: "2026-12-08T11:00:00Z",
+  generatedAt: "2026-12-09T11:00:00Z",
   windowLabel: "Detroit Week + Cleveland Week · Nov 30 → Dec 13",
   sessions: [
     {
@@ -3463,6 +3441,7 @@ export const INTERVIEWS = {
         "On whether Penix's season is over: 'I really don't want to speculate just because I'm not smart enough. No. 1, no medical degree' (AJC)",
         "On the depth chart behind Dalton, including Daniel Jones: 'Too early for me to say on a lot of the roster stuff' (AJC)",
         "On returning to Cleveland: 'Obviously, a lot of familiar faces for me on both sides of the ball and with the coaching staff' (Heavy)",
+        "On scheme familiarity: 'there's inside knowledge on both sides,' adding, 'I don't think it factors into the game plan, that type of thing' (The Spun via PFT)",
       ],
       topics: ["browns-week", "week-14", "penix", "shoulder", "dalton", "daniel-jones", "cleveland"],
     },
