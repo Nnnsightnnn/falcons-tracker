@@ -729,8 +729,8 @@ export const PLAYERS = [
     acquired: "fa-2026-1yr",
     stats: { tackles: 31, sacks: 4 },
     form: 6.9,
-    status: "ir",
-    injuryNote: "Signed March 12 on a one-year, $2.765M deal for veteran edge depth. Entering his ninth active NFL season across the Rams, 49ers and Colts; missed the 2024 season with a torn Achilles before returning in Indianapolis. Slides up to the LEDGE starter role after Atlanta's surprise cutdown-day release of Azeez Ojulari, working opposite Za'Darius Smith with Pearce serving an eight-game ban from Aug 30. Missed the Week 3 win at Green Bay (hamstring), then returned from a questionable tag to play in the 45-24 Monday-night win at New Orleans (Oct 5). Added to the Week 5 report as limited (hamstring) on Thursday (Oct 8), limited again Friday (Oct 9) and listed questionable for Sunday night vs. Baltimore. Wednesday (Oct 21), first Week 7 report: limited (hamstring) (atlantafalcons.com). Friday (Oct 23), final Week 7 report (atlantafalcons.com): limited (hamstring) and listed QUESTIONABLE. Sunday (Oct 25): active and played in the 29-20 win over San Francisco (not on the inactive list, atlantafalcons.com; quoted postgame by NFL.com). Wednesday (Oct 28), first Week 8 report (buccaneers.com, Falcons Wire): limited (hamstring). Thursday (Oct 29, atlantafalcons.com): limited (hamstring). Friday (Oct 30), final Week 8 report (atlantafalcons.com): limited (hamstring) all week, listed QUESTIONABLE vs. Tampa Bay. Sunday (Nov 1): active, but left the 16-0 loss at Tampa Bay with a hamstring injury (AP; CBS Sports listed him unlikely to return). Hamstring: re-aggravated a hamstring injury he has nursed since Week 2 and limped off in the third quarter of the 16-0 loss at Tampa Bay (Nov 1) (AJC). Ruled out for Week 9 vs. Cincinnati in Madrid by Stefanski on Monday (Nov 2), with no long-term timeline; could also miss Week 10 (AJC). Has 11 tackles and 2.5 sacks in seven games (PFT). Status kept at questionable because the tracker schema has no single-game 'out' value. Tuesday (Nov 3): placed on injured reserve (hamstring), so he must miss at least four games (atlantafalcons.com). Wednesday (Dec 9), first Week 14 report (atlantafalcons.com, Falcons Wire): designated to return from injured reserve, opening his 21-day practice window, and limited (hamstring). The team has 21 days to activate him or he reverts to season-ending IR (atlantafalcons.com, Falcons Wire). Thursday (Dec 10), second Week 14 report (Falcons Wire, Atlanta Falcons On SI): limited (hamstring) for a second day; still technically on IR during the 21-day window (Falcons Wire). Friday (Dec 11), final Week 14 report (Falcons Wire via Yahoo, BVM Sports): FULL participant (hamstring) and listed QUESTIONABLE; he must be activated from IR to play (no activation reported yet).",
+    status: "active",
+    injuryNote: "Signed March 12 on a one-year, $2.765M deal for veteran edge depth. Entering his ninth active NFL season across the Rams, 49ers and Colts; missed the 2024 season with a torn Achilles before returning in Indianapolis. Slides up to the LEDGE starter role after Atlanta's surprise cutdown-day release of Azeez Ojulari, working opposite Za'Darius Smith with Pearce serving an eight-game ban from Aug 30. Missed the Week 3 win at Green Bay (hamstring), then returned from a questionable tag to play in the 45-24 Monday-night win at New Orleans (Oct 5). Added to the Week 5 report as limited (hamstring) on Thursday (Oct 8), limited again Friday (Oct 9) and listed questionable for Sunday night vs. Baltimore. Wednesday (Oct 21), first Week 7 report: limited (hamstring) (atlantafalcons.com). Friday (Oct 23), final Week 7 report (atlantafalcons.com): limited (hamstring) and listed QUESTIONABLE. Sunday (Oct 25): active and played in the 29-20 win over San Francisco (not on the inactive list, atlantafalcons.com; quoted postgame by NFL.com). Wednesday (Oct 28), first Week 8 report (buccaneers.com, Falcons Wire): limited (hamstring). Thursday (Oct 29, atlantafalcons.com): limited (hamstring). Friday (Oct 30), final Week 8 report (atlantafalcons.com): limited (hamstring) all week, listed QUESTIONABLE vs. Tampa Bay. Sunday (Nov 1): active, but left the 16-0 loss at Tampa Bay with a hamstring injury (AP; CBS Sports listed him unlikely to return). Hamstring: re-aggravated a hamstring injury he has nursed since Week 2 and limped off in the third quarter of the 16-0 loss at Tampa Bay (Nov 1) (AJC). Ruled out for Week 9 vs. Cincinnati in Madrid by Stefanski on Monday (Nov 2), with no long-term timeline; could also miss Week 10 (AJC). Has 11 tackles and 2.5 sacks in seven games (PFT). Status kept at questionable because the tracker schema has no single-game 'out' value. Tuesday (Nov 3): placed on injured reserve (hamstring), so he must miss at least four games (atlantafalcons.com). Wednesday (Dec 9), first Week 14 report (atlantafalcons.com, Falcons Wire): designated to return from injured reserve, opening his 21-day practice window, and limited (hamstring). The team has 21 days to activate him or he reverts to season-ending IR (atlantafalcons.com, Falcons Wire). Thursday (Dec 10), second Week 14 report (Falcons Wire, Atlanta Falcons On SI): limited (hamstring) for a second day; still technically on IR during the 21-day window (Falcons Wire). Friday (Dec 11), final Week 14 report (Falcons Wire via Yahoo, BVM Sports): FULL participant (hamstring) and listed QUESTIONABLE; he must be activated from IR to play. Saturday (Dec 12): ACTIVATED off injured reserve for Cleveland with no corresponding move, filling the 53rd spot after the team entered the weekend at 52 (atlantafalcons.com, Pro Football Rumors); with the activation he no longer carries a game designation.",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/3045527.png",
     contract: { years: 1, total: 2765000, guaranteed: 1500000, apy: 2765000, throughYear: 2026, cap2026: 2765000 },
     career: [
@@ -1540,7 +1540,7 @@ export const PLAYERS = [
   {
     id: "daniel-jones",
     name: "Daniel Jones",
-    number: null,
+    number: 6,
     position: "QB",
     positionGroup: "offense",
     depthRank: 9,
@@ -1553,8 +1553,8 @@ export const PLAYERS = [
     stats: {},
     form: 0,
     status: "practice-squad",
-    injuryNote: "Tuesday (Dec 1): signing made official on the practice squad (atlantafalcons.com; NBC Sports / PFT). SI's Albert Breer reported he is in line to remain on the practice squad through the rest of the season, with an injury needed for a promotion (Pro Football Rumors). He is not on the Week 13 depth chart, which lists Penix, Andy Dalton and Jack Strand (atlantafalcons.com). Career: 94 games over eight seasons, 96 TD passes, 68 INT (atlantafalcons.com). Earlier: agreed to sign Monday (Nov 30), two days after Tua Tagovailoa's release, per ESPN's Adam Schefter and NFL Network's Ian Rapoport (ESPN; NFL.com). He is expected to begin on the practice squad (NFL.com, Athlon Sports via Yahoo), which lets the team elevate him on game days. Released by Indianapolis on Nov 20 and unclaimed on waivers; went 58.4% for 1,974 yards, 7 TD and 13 INT with the Colts this season after returning from the torn Achilles that ended his 2025 (ESPN). Stefanski still expects Michael Penix Jr. to start Sunday vs. Detroit. Contract terms and jersey number not yet published. Bio and ESPN ID per the ESPN roster API (Nov 30). Wednesday (Dec 9): named Andy Dalton's backup for Cleveland. Stefanski: 'Going to make Daniel Jones the backup this week,' and 'He's been here now for a little over a week, so he knows enough to be the backup' (atlantafalcons.com). He must be elevated or signed to the 53 to dress; the team said it will work through the roster mechanics this week (atlantafalcons.com, NBC Sports / PFT). Jones: 'There's so much information and it's really too much to learn right now' (Atlanta News First).",
-    psNote: "Signed Dec 1 \u00b7 Named Wk 14 backup",
+    injuryNote: "Tuesday (Dec 1): signing made official on the practice squad (atlantafalcons.com; NBC Sports / PFT). SI's Albert Breer reported he is in line to remain on the practice squad through the rest of the season, with an injury needed for a promotion (Pro Football Rumors). He is not on the Week 13 depth chart, which lists Penix, Andy Dalton and Jack Strand (atlantafalcons.com). Career: 94 games over eight seasons, 96 TD passes, 68 INT (atlantafalcons.com). Earlier: agreed to sign Monday (Nov 30), two days after Tua Tagovailoa's release, per ESPN's Adam Schefter and NFL Network's Ian Rapoport (ESPN; NFL.com). He is expected to begin on the practice squad (NFL.com, Athlon Sports via Yahoo), which lets the team elevate him on game days. Released by Indianapolis on Nov 20 and unclaimed on waivers; went 58.4% for 1,974 yards, 7 TD and 13 INT with the Colts this season after returning from the torn Achilles that ended his 2025 (ESPN). Stefanski still expects Michael Penix Jr. to start Sunday vs. Detroit. Contract terms and jersey number not yet published. Bio and ESPN ID per the ESPN roster API (Nov 30). Wednesday (Dec 9): named Andy Dalton's backup for Cleveland. Stefanski: 'Going to make Daniel Jones the backup this week,' and 'He's been here now for a little over a week, so he knows enough to be the backup' (atlantafalcons.com). He must be elevated or signed to the 53 to dress; the team said it will work through the roster mechanics this week (atlantafalcons.com, NBC Sports / PFT). Jones: 'There's so much information and it's really too much to learn right now' (Atlanta News First). Saturday (Dec 12): elevated from the practice squad for Cleveland, his first elevation this season, to back up Dalton (atlantafalcons.com, Atlanta News First / AP). He can be elevated three times before he must be signed to the 53 to keep dressing, and with a practice-squad QB as the backup the emergency third-QB designation no longer applies to Jack Strand (atlantafalcons.com). Wears No. 6 per the ESPN roster API (Dec 13).",
+    psNote: "Signed Dec 1 \u00b7 Elevated Wk 14 (QB2)",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/3917792.png",
     career: [
       { years: "2026–", team: "Atlanta Falcons", type: "NFL · practice squad" },
@@ -1810,10 +1810,36 @@ export const PLAYERS = [
     stats: {},
     form: 0,
     status: "practice-squad",
-    injuryNote: "Defensive tackle on the practice squad.",
+    injuryNote: "Defensive tackle on the practice squad. Saturday (Dec 12): elevated for Week 14 at Cleveland, his first elevation this season, with DL LaCale London ruled out and Gervon Dexter questionable (atlantafalcons.com).",
+    psNote: "Elevated Wk 14",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/4426332.png",
     career: [
       { years: "2026–", team: "Atlanta Falcons", type: "NFL · practice squad" },
+    ],
+  },
+  {
+    id: "charles-snowden",
+    name: "Charles Snowden",
+    number: 47,
+    position: "DE",
+    positionGroup: "defense",
+    depthRank: 9,
+    height: 79,
+    weight: 240,
+    age: 28,
+    experience: 3,
+    college: "Virginia",
+    acquired: "ps-2026",
+    stats: {},
+    form: 0,
+    status: "practice-squad",
+    injuryNote: "Re-signed to the practice squad (Dec 10), per The Athletic's Josh Kendall (NFLTradeRumors via Yardbarker), after Atlanta released him from the 53 on Tuesday (Dec 8). Signed to the active roster off Washington's practice squad in October; six games and 12 tackles for Atlanta this season. Undrafted out of Virginia in 2021, with stops in Chicago, Tampa Bay, Las Vegas, Dallas and Washington. Bio, jersey number and ESPN ID per the ESPN roster API (Dec 13).",
+    psNote: "Re-signed Dec 10",
+    image: "https://a.espncdn.com/i/headshots/nfl/players/full/4240849.png",
+    career: [
+      { years: "2026–", team: "Atlanta Falcons", type: "NFL · 53 (Oct-Dec 8), practice squad (Dec 10)" },
+      { years: "2021–2026", team: "Bears · Buccaneers · Raiders · Cowboys · Commanders", type: "NFL · 2021 UDFA" },
+      { years: "2016–2020", team: "Virginia", type: "College" },
     ],
   },
 ];
@@ -2094,7 +2120,7 @@ export const NEXT_GAME = {
   date: "2026-12-13",
   kickoff: "1:00 PM ET",
   tv: "CBS",
-  note: "Stefanski's return to Cleveland, which fired him Jan. 5 after a 45-56 regular-season run; Atlanta hired him Jan. 17 (Heavy). FINAL REPORT (Friday, Dec 11; Falcons Wire via Yahoo, BVM Sports): OUT: DB Billy Bowman Jr. (hamstring), WR Beaux Collins (concussion), DL LaCale London (hip). QUESTIONABLE: TE Kyle Pitts (foot, back to limited), DL Gervon Dexter (knee, limited), S Sydney Brown (calf, DNP), OT Cameron Williams (illness, DNP), DE Samson Ebukam (hamstring, full; must be activated from IR to play). No designation: Dotson, Branch, Daniels and Taylor full; Bergeron and Hellams limited; Za'Darius Smith rest. BROWNS: RB Quinshon Judkins (concussion) won't play, per the Akron Beacon Journal's Chris Easterling (Fantasy Footballers); Fannin, Boston, Concepcion and Jeudy carry no designation (Cleveland Plain Dealer's Mary Kay Cabot). Dylan Sampson and Raheim Sanders take the backfield. DANIEL JONES: elevation deadline is Saturday 4 PM ET (Atlanta Falcons On SI); no move announced as of Saturday morning. LINE (Predictem, updated Dec 11): CLE -4, total 36; FanDuel (Dec 8) had CLE -3.5, total 35.5, ATL +160. QUARTERBACK: Michael Penix Jr. (left shoulder) went on INJURED RESERVE Wednesday (Dec 9); no surgery needed, first eligible Week 18 (atlantafalcons.com, Atlanta News First). Stefanski: 'Andy is the starter.' Andy Dalton makes his 170th career start, and Stefanski named practice-squad QB Daniel Jones the backup over rookie Jack Strand: 'Going to make Daniel Jones the backup this week' (atlantafalcons.com). Jones must be elevated or signed to dress. Browns coach Todd Monken: 'I'm a huge Kevin Stefanski fan' (Field Level Media via NFP); Shedeur Sanders: 'It's just another game to me' (NFP). ROSTER (Dec 9): LBs Brian Asamoah (from the practice squad) and Jamal Hill (off Jacksonville's practice squad) signed to the 53 (NBC Sports / PFT); DE Samson Ebukam designated to return from IR. With Snowden released Tuesday and Penix to IR, the 53 stands at 52. THURSDAY REPORT (Dec 10; Falcons Wire, Atlanta Falcons On SI): TE Kyle Pitts (foot) DOWNGRADED to DNP; DL Gervon Dexter (knee) DNP; Collins, Bowman and London DNP again; OL Cameron Williams (illness) and RT Jawaan Taylor (rest) DNP; G Bergeron (back) back to limited; LB Kendal Daniels (Achilles) added, limited; Dotson, Branch, Brown, Hellams and Ebukam limited; Za'Darius Smith full. BROWNS THURSDAY (Athlon via Yardbarker): RB Quinshon Judkins (concussion) DNP a second day, decision after Friday; Fannin, Graham, Howard, Jenkins and Pride upgraded to limited. EXPERTS: 14 of 14 pick Cleveland (atlantafalcons.com, Dec 10). LATEST LINE: CLE -3.5, total 36.5, Browns 59.2% to win (Dimers, Dec 10 4:39 PM ET). WEDNESDAY REPORT (atlantafalcons.com, Falcons Wire): DNP: WR Beaux Collins (concussion), DB Billy Bowman Jr. (hamstring), DL LaCale London (hip), DE Za'Darius Smith (rest). Limited: TE Kyle Pitts (foot), WR Jahan Dotson (hamstring), WR Zachariah Branch (hamstring), S Sydney Brown (calf), S DeMarcco Hellams (foot), DL Gervon Dexter (knee), DE Ebukam (hamstring). Full: G Matthew Bergeron (back). TE Austin Hooper not listed. BROWNS (Wednesday, ClutchPoints, Field Level Media): DNP: RB Quinshon Judkins (concussion), TE Harold Fannin Jr. (groin), DT Mason Graham (shoulder, ankle), RT Tytus Howard (knee), C Elgton Jenkins (knee, groin), CB Toriano Pride Jr. (concussion); WRs Jerry Jeudy, Denzel Boston, KC Concepcion and Malachi Corley limited. LB Carson Schwesinger is on season-ending IR. SERIES: Cleveland leads 12-4; Atlanta won the last meeting 23-20 on Oct 2, 2022 (The Land On Demand). Browns playoff probability 30.2% per ESPN Analytics (Heavy). CLEVELAND is 7-5 after a 27-10 win over Cincinnati in which Shedeur Sanders, starting since Deshaun Watson's season-ending knee injury, went 14-of-21 for 209 yards and two TDs and ran for 75 (Heavy, baltimoreravens.com). The Browns lost LB Carson Schwesinger for the season (tibia and fibula fractures) (baltimoreravens.com). LINE: Atlanta opened +1.5 and moved to +3.5 after the Detroit loss (SI Betting, Dec 7); DraftKings had CLE -4.5 Monday (Heavy) and Dimers showed CLE -5.5 early Tuesday. Total 36.5 (Dawgs By Nature via Yahoo, Dimers). Atlanta is 3-9 with five straight losses.",
+  note: "Stefanski's return to Cleveland, which fired him Jan. 5 after a 45-56 regular-season run; Atlanta hired him Jan. 17 (Heavy). GAME DAY (Sunday, Dec 13): Saturday's moves activated DE Samson Ebukam off injured reserve with no corresponding move, filling the 53, and elevated QB Daniel Jones (Dalton's backup) and DT Zacch Pickens from the practice squad (atlantafalcons.com, Pro Football Rumors, Atlanta News First / AP). With a practice-squad QB as the backup, the emergency third-QB rule no longer covers Jack Strand (atlantafalcons.com). Inactives due 11:30 AM ET. LATE LINES: DraftKings Network (Dec 12) had CLE -3, total 35.5, ATL +147; Kalshi prices via Covers had CLE -3.5, total 35.5, Browns about 61% to win. Athlon (via Yahoo) predicts a 16-13 Atlanta win. WEATHER: low 40s, a 90% chance of rain and gusts in the low 20s (DK Network). FINAL REPORT (Friday, Dec 11; Falcons Wire via Yahoo, BVM Sports): OUT: DB Billy Bowman Jr. (hamstring), WR Beaux Collins (concussion), DL LaCale London (hip). QUESTIONABLE: TE Kyle Pitts (foot, back to limited), DL Gervon Dexter (knee, limited), S Sydney Brown (calf, DNP), OT Cameron Williams (illness, DNP), DE Samson Ebukam (hamstring, full; must be activated from IR to play). No designation: Dotson, Branch, Daniels and Taylor full; Bergeron and Hellams limited; Za'Darius Smith rest. BROWNS: RB Quinshon Judkins (concussion) won't play, per the Akron Beacon Journal's Chris Easterling (Fantasy Footballers); Fannin, Boston, Concepcion and Jeudy carry no designation (Cleveland Plain Dealer's Mary Kay Cabot). Dylan Sampson and Raheim Sanders take the backfield. DANIEL JONES: elevated Saturday (Dec 12), his first of three allowed elevations (atlantafalcons.com). LINE (Predictem, updated Dec 11): CLE -4, total 36; FanDuel (Dec 8) had CLE -3.5, total 35.5, ATL +160. QUARTERBACK: Michael Penix Jr. (left shoulder) went on INJURED RESERVE Wednesday (Dec 9); no surgery needed, first eligible Week 18 (atlantafalcons.com, Atlanta News First). Stefanski: 'Andy is the starter.' Andy Dalton makes his 170th career start, and Stefanski named practice-squad QB Daniel Jones the backup over rookie Jack Strand: 'Going to make Daniel Jones the backup this week' (atlantafalcons.com). Jones must be elevated or signed to dress. Browns coach Todd Monken: 'I'm a huge Kevin Stefanski fan' (Field Level Media via NFP); Shedeur Sanders: 'It's just another game to me' (NFP). ROSTER (Dec 9): LBs Brian Asamoah (from the practice squad) and Jamal Hill (off Jacksonville's practice squad) signed to the 53 (NBC Sports / PFT); DE Samson Ebukam designated to return from IR. With Snowden released Tuesday and Penix to IR, the 53 stands at 52. THURSDAY REPORT (Dec 10; Falcons Wire, Atlanta Falcons On SI): TE Kyle Pitts (foot) DOWNGRADED to DNP; DL Gervon Dexter (knee) DNP; Collins, Bowman and London DNP again; OL Cameron Williams (illness) and RT Jawaan Taylor (rest) DNP; G Bergeron (back) back to limited; LB Kendal Daniels (Achilles) added, limited; Dotson, Branch, Brown, Hellams and Ebukam limited; Za'Darius Smith full. BROWNS THURSDAY (Athlon via Yardbarker): RB Quinshon Judkins (concussion) DNP a second day, decision after Friday; Fannin, Graham, Howard, Jenkins and Pride upgraded to limited. EXPERTS: 14 of 14 pick Cleveland (atlantafalcons.com, Dec 10). LATEST LINE: CLE -3.5, total 36.5, Browns 59.2% to win (Dimers, Dec 10 4:39 PM ET). WEDNESDAY REPORT (atlantafalcons.com, Falcons Wire): DNP: WR Beaux Collins (concussion), DB Billy Bowman Jr. (hamstring), DL LaCale London (hip), DE Za'Darius Smith (rest). Limited: TE Kyle Pitts (foot), WR Jahan Dotson (hamstring), WR Zachariah Branch (hamstring), S Sydney Brown (calf), S DeMarcco Hellams (foot), DL Gervon Dexter (knee), DE Ebukam (hamstring). Full: G Matthew Bergeron (back). TE Austin Hooper not listed. BROWNS (Wednesday, ClutchPoints, Field Level Media): DNP: RB Quinshon Judkins (concussion), TE Harold Fannin Jr. (groin), DT Mason Graham (shoulder, ankle), RT Tytus Howard (knee), C Elgton Jenkins (knee, groin), CB Toriano Pride Jr. (concussion); WRs Jerry Jeudy, Denzel Boston, KC Concepcion and Malachi Corley limited. LB Carson Schwesinger is on season-ending IR. SERIES: Cleveland leads 12-4; Atlanta won the last meeting 23-20 on Oct 2, 2022 (The Land On Demand). Browns playoff probability 30.2% per ESPN Analytics (Heavy). CLEVELAND is 7-5 after a 27-10 win over Cincinnati in which Shedeur Sanders, starting since Deshaun Watson's season-ending knee injury, went 14-of-21 for 209 yards and two TDs and ran for 75 (Heavy, baltimoreravens.com). The Browns lost LB Carson Schwesinger for the season (tibia and fibula fractures) (baltimoreravens.com). LINE: Atlanta opened +1.5 and moved to +3.5 after the Detroit loss (SI Betting, Dec 7); DraftKings had CLE -4.5 Monday (Heavy) and Dimers showed CLE -5.5 early Tuesday. Total 36.5 (Dawgs By Nature via Yahoo, Dimers). Atlanta is 3-9 with five straight losses.",
 };
 
 // =========================================
@@ -2483,17 +2509,17 @@ export const NFC_SOUTH_STANDINGS_2026 = [
 // NEWS DIGEST — refreshed daily by scheduled task
 // =========================================
 export const NEWS_DIGEST = {
-  generatedAt: "2026-12-12T11:00:00Z",
+  generatedAt: "2026-12-13T10:00:00Z",
   cover: {
-    kicker: "Cleveland week, Saturday: Bowman, Collins and London ruled out; Pitts, Dexter, Sydney Brown, Cameron Williams and Ebukam questionable; Judkins won't play for the Browns; Daniel Jones elevation deadline today",
-    headLine1: "Three out, five",
-    headEm: "on the fence.",
-    headLine3: "Pitts practices again and is questionable; Judkins sits for Cleveland.",
-    deck: "Saturday (Dec 12): Atlanta's final report for Cleveland rules out DB Billy Bowman Jr. (hamstring), WR Beaux Collins (concussion) and DL LaCale London (hip) (Falcons Wire via Yahoo). TE Kyle Pitts (foot) returned to a limited practice Friday after Thursday's DNP and is questionable, as are DL Gervon Dexter (knee, limited), S Sydney Brown (calf, DNP), OT Cameron Williams (illness, DNP) and DE Samson Ebukam (hamstring), who practiced fully but must be activated from injured reserve to play. Jahan Dotson and Zachariah Branch were full and carry no designation (BVM Sports). In Cleveland, RB Quinshon Judkins (concussion) won't play, per the Akron Beacon Journal's Chris Easterling, so Dylan Sampson and Raheim Sanders take the backfield; Harold Fannin Jr., Denzel Boston, KC Concepcion and Jerry Jeudy carry no designation (Fantasy Footballers, citing Mary Kay Cabot). Daniel Jones, named Andy Dalton's backup, is still on the practice squad; Atlanta has until 4 PM ET today to elevate him (Atlanta Falcons On SI). Predictem had CLE -4 with a 36 total Friday. In the locker room, Drake London said Monday: 'Being kind of frank, I'm tired,' and 'I know we can turn it around and that's what we have to do' (AJC). Earlier this week: Penix went to injured reserve (left shoulder, no surgery, Week 18 the earliest return), Stefanski said 'Andy is the starter,' Atlanta signed LBs Brian Asamoah and Jamal Hill to the 53 and gave S Sydney Brown a two-year extension worth up to $10.15 million. All 14 national experts on the team site pick Cleveland. Sunday 1 PM ET on CBS.",
+    kicker: "Game day at Cleveland: Ebukam activated off IR, Daniel Jones and Zacch Pickens elevated; Dalton starts, Stefanski returns to Cleveland; CLE -3 to -3.5, total 35.5; rain and wind in the forecast",
+    headLine1: "Dalton starts, Jones",
+    headEm: "dresses at last.",
+    headLine3: "Ebukam is back off IR as Stefanski returns to Cleveland in the rain.",
+    deck: "Sunday (Dec 13): Atlanta (3-9) visits Cleveland (7-5) at 1 PM ET on CBS with Andy Dalton making his 170th career start. Saturday's moves (atlantafalcons.com, Pro Football Rumors, AP via Atlanta News First): DE Samson Ebukam was activated off injured reserve with no corresponding move, filling the 53, and QB Daniel Jones and DT Zacch Pickens got standard practice-squad elevations. Jones is Dalton's backup in his first elevation; because he comes off the practice squad, rookie Jack Strand cannot serve as the emergency third quarterback. Already ruled out: DB Billy Bowman Jr., WR Beaux Collins and DL LaCale London. Questionable: TE Kyle Pitts (foot), DL Gervon Dexter, S Sydney Brown and OT Cameron Williams; inactives land at 11:30 AM ET. Cleveland is without RB Quinshon Judkins (concussion). DraftKings Network had the Browns -3 with a 35.5 total Saturday, and Kalshi prices via Covers give Cleveland about a 61% chance to win; Athlon's Arnab Mondal calls a 16-13 Atlanta win. Forecast: low 40s, 90% chance of rain, gusts in the low 20s (DK Network). Also Saturday: the NFL fined RT Jawaan Taylor $15,138 for a fourth-quarter horse-collar tackle on Detroit's Kerby Joseph (Heavy), and DE Charles Snowden is back on the practice squad after his Tuesday release (The Athletic via NFLTradeRumors). Penix, on IR with a throwing-shoulder sprain, told the AJC he may start throwing next week and wants to play the Week 18 finale (BloggingDirty).",
     byline: "The Tracker Desk",
     filedFrom: "Flowery Branch",
-    photoId: "pitts",
-    stampLabel: "Sat Dec 12 · OUT: Bowman, Collins, London · Q: Pitts, Dexter, S. Brown, C. Williams, Ebukam · CLE: Judkins out · Jones elevation due 4 PM · CLE -4, O/U 36 · Sun 1 PM ET, CBS",
+    photoId: "andy-dalton",
+    stampLabel: "Sun Dec 13 · GAME DAY at CLE · Ebukam off IR · Jones (QB2) and Pickens elevated · OUT: Bowman, Collins, London · Q: Pitts, Dexter, S. Brown, C. Williams · CLE -3, O/U 35.5 · Rain, low 40s · 1 PM ET, CBS",
     // Custom cover photo. If the file at coverImageUrl 404s, the MagazineView
     // CoverImage component gracefully falls back to the photoId headshot.
     // STATUS (2026-07-20 scheduled run): cover request QUEUED, ending the two-cycle skip streak.
@@ -3246,9 +3272,13 @@ export const NEWS_DIGEST = {
     // Dexter DNP, Sydney Brown extension, experts 14-0 CLE); fallback photoId kept at andy-dalton. Pointer unchanged.
     // STATUS (2026-12-12 cloud run): image request SKIPPED (cloud run). Kicker and deck rotated onto Cleveland week Saturday (final report:
     // Bowman, Collins, London out; Pitts and four others questionable; Judkins out for CLE; Jones elevation deadline); fallback photoId moved to pitts. Pointer unchanged.
+    // STATUS (2026-12-13 cloud run): image request SKIPPED (cloud run). Kicker and deck rotated onto game day at Cleveland (Ebukam
+    // activated off IR; Jones and Pickens elevated; Dalton start No. 170; rain forecast); fallback photoId moved back to andy-dalton. Pointer unchanged.
     coverImageUrl: "/falcons-tracker/assets/cover/2026-09-25-penix-lambeau-return.jpg",
   },
   sources: [
+    "atlantafalcons.com transactions (Dec 12)", "Pro Football Rumors (Dec 12)", "AP (Atlanta News First, Dec 12)", "RotoWire (Dec 12)", "Heavy (Dec 12)",
+    "NFLTradeRumors (Yardbarker, Dec 10)", "BloggingDirty (Dec 12)", "DraftKings Network (Dec 12)", "Covers / Kalshi (Dec 13)", "Athlon Sports (Yahoo, Dec 11)", "ESPN roster API (Dec 13)",
     "Falcons Wire (Yahoo, Dec 11)", "BVM Sports (Dec 11)", "Fantasy Footballers (Dec 11)", "Predictem (Dec 11)", "FanDuel Research (Dec 8)", "AJC Dirty Birds Dispatch (Dec 10)", "Atlanta Falcons On SI (Dec 9)", "AP (La Nacion, Dec 10)",
     "Falcons Wire (Yahoo, Dec 10)", "Atlanta Falcons On SI (Dec 10)", "ClutchPoints (Yahoo, Dec 11)", "Athlon Sports (Yardbarker, Dec 11)", "Athlon Sports (Dec 10)",
     "atlantafalcons.com expert picks (Dec 10)", "Dimers (Dec 10)", "Field Level Media (Dec 9)", "TSN (Dec 9)", "NBC Sports Philadelphia (Dec 9)",
@@ -3366,6 +3396,48 @@ export const NEWS_DIGEST = {
   ],
   topics: [
     {
+      title: "Ebukam activated off injured reserve",
+      detail: "atlantafalcons.com and Pro Football Rumors (Saturday, Dec 12): Atlanta activated DE Samson Ebukam (hamstring) off IR for Cleveland with no corresponding move, filling the 53rd spot after the team entered the weekend at 52. He had been out since re-aggravating the hamstring at Tampa Bay on Nov 1 and practiced fully Friday.",
+      category: "injuries",
+      sourceUrl: "https://www.atlantafalcons.com/news/falcons-activate-de-samson-ebukam-off-ir-use-practice-squad-elevation-on-qb-daniel-jones",
+      sourceLabel: "atlantafalcons.com",
+    },
+    {
+      title: "Daniel Jones and Zacch Pickens elevated",
+      detail: "atlantafalcons.com and AP via Atlanta News First (Saturday, Dec 12): Atlanta used standard practice-squad elevations on QB Daniel Jones, who backs up Andy Dalton, and DT Zacch Pickens, with LaCale London out and Gervon Dexter questionable. It is Jones's first of three allowed elevations; with a practice-squad QB as the No. 2, Jack Strand cannot be the emergency third quarterback.",
+      category: "general",
+      sourceUrl: "https://www.atlantanewsfirst.com/2026/12/12/falcons-elevate-daniel-jones-back-up-andy-dalton-against-browns/",
+      sourceLabel: "Atlanta News First (AP)",
+    },
+    {
+      title: "Game day: Browns -3, rain in Cleveland",
+      detail: "DraftKings Network (Saturday, Dec 12): Cleveland -3 with a 35.5 total and Atlanta +147, with a forecast in the low 40s, a 90% chance of rain and gusts in the low 20s. Kalshi prices via Covers have the Browns about 61% to win. Athlon's Arnab Mondal predicts a 16-13 Falcons win that snaps the five-game skid. Kickoff 1 PM ET on CBS; inactives at 11:30 AM.",
+      category: "games",
+      sourceUrl: "https://dknetwork.draftkings.com/2026/12/12/atlanta-falcons-vs-cleveland-browns-prediction-pick-for-nfl-week-14-on-sunday-12-13-26/",
+      sourceLabel: "DraftKings Network",
+    },
+    {
+      title: "Jawaan Taylor fined $15,138",
+      detail: "Heavy (Saturday, Dec 12): the NFL fined RT Jawaan Taylor $15,138 for unnecessary roughness on a horse-collar tackle of Lions S Kerby Joseph after Joseph's fourth-quarter interception of Dalton in the Week 13 loss. The play was not flagged on the field; no other Falcons or Lions player was fined for that game.",
+      category: "general",
+      sourceUrl: "https://heavy.com/sports/nfl/detroit-lions/kerby-joseph-jawaan-taylor-falcons-punishment-nfl-news/",
+      sourceLabel: "Heavy",
+    },
+    {
+      title: "Penix aims for the finale",
+      detail: "BloggingDirty (Saturday, Dec 12): Penix, on IR with a sprained AC joint in his throwing shoulder, told the AJC's Daniel Flick he may be able to start throwing next week and wants to play in the Week 18 finale at Carolina. Stefanski said Wednesday: 'But he'll be ready to roll for the last week of the season.'",
+      category: "injuries",
+      sourceUrl: "https://bloggingdirty.com/falcons-news-roundup-penix-might-return-tommy-rees-new-opportunity-and-more-01m9gkrhnmnb",
+      sourceLabel: "BloggingDirty",
+    },
+    {
+      title: "Snowden back on the practice squad",
+      detail: "NFLTradeRumors via Yardbarker (Thursday, Dec 10): two days after releasing him from the 53, Atlanta re-signed DE Charles Snowden to the practice squad, per The Athletic's Josh Kendall. He played six games with 12 tackles after arriving off Washington's practice squad in October.",
+      category: "general",
+      sourceUrl: "https://www.yardbarker.com/nfl/articles/falcons_re_signing_de_charles_snowden/s1_17039_44692950",
+      sourceLabel: "NFLTradeRumors (Yardbarker)",
+    },
+    {
       title: "Final report: Bowman, Collins, London out",
       detail: "Falcons Wire via Yahoo (Friday, Dec 11): Atlanta ruled out DB Billy Bowman Jr. (hamstring), WR Beaux Collins (concussion) and DL LaCale London (hip) for Cleveland. Questionable: TE Kyle Pitts (foot), DL Gervon Dexter (knee), S Sydney Brown (calf), OT Cameron Williams (illness) and DE Samson Ebukam (hamstring). Nobody is listed doubtful.",
       category: "injuries",
@@ -3380,32 +3452,11 @@ export const NEWS_DIGEST = {
       sourceLabel: "BVM Sports",
     },
     {
-      title: "Dotson and Branch clear; Ebukam needs activation",
-      detail: "Falcons Wire via Yahoo (Friday, Dec 11): WRs Jahan Dotson and Zachariah Branch (both hamstring) practiced fully and carry no designation. DE Samson Ebukam was full too and is listed questionable, but he is still on injured reserve, so Atlanta must activate him to play. Sydney Brown (calf) and Cameron Williams (illness) did not practice Friday.",
-      category: "injuries",
-      sourceUrl: "https://sports.yahoo.com/nfl/articles/falcons-week-14-injury-report-183918508.html",
-      sourceLabel: "Falcons Wire (Yahoo)",
-    },
-    {
       title: "Browns: Judkins won't play",
       detail: "Fantasy Footballers (Friday, Dec 11), citing the Akron Beacon Journal's Chris Easterling: RB Quinshon Judkins (concussion) is out after missing every practice, with Dylan Sampson and Raheim Sanders getting the work. Per the Plain Dealer's Mary Kay Cabot, TE Harold Fannin Jr. and WRs Denzel Boston, KC Concepcion and Jerry Jeudy carry no designation.",
       category: "games",
       sourceUrl: "https://www.thefantasyfootballers.com/news/652442/quinshon-judkins-misses-out-on-another-practice/",
       sourceLabel: "Fantasy Footballers",
-    },
-    {
-      title: "Daniel Jones: elevation deadline today",
-      detail: "Atlanta Falcons On SI (Dec 9): Stefanski named practice-squad QB Daniel Jones the backup, but Jones must be elevated (due to the league by 4 PM ET Saturday) or signed to the 53 to dress. No move had been announced as of Saturday morning. Stefanski: 'Knows enough to be the backup and get ready to play.'",
-      category: "general",
-      sourceUrl: "https://www.si.com/nfl/falcons/onsi/how-daniel-jones-could-play-in-falcons-vs-browns-game-on-sunday",
-      sourceLabel: "Atlanta Falcons On SI",
-    },
-    {
-      title: "Line drifts to Browns -4",
-      detail: "Predictem (updated Friday, Dec 11): Cleveland -4 with a 36 total at most books after opening near a pick'em. FanDuel Research (Dec 8) had CLE -3.5, a 35.5 total and Atlanta +160 on the moneyline, with numberFire giving the Browns a 64% win probability. Atlanta is 3-9 against the spread, Cleveland 8-4.",
-      category: "games",
-      sourceUrl: "https://predictem.com/nfl/falcons-at-browns-odds-prediction-nfl-week-14-sunday-pick",
-      sourceLabel: "Predictem",
     },
     {
       title: "London: 'Being kind of frank, I'm tired'",
@@ -3415,25 +3466,11 @@ export const NEWS_DIGEST = {
       sourceLabel: "AJC",
     },
     {
-      title: "Stefanski: 'we'll just keep rolling'",
-      detail: "AP (Dec 10): told he has now coached 16 different starting quarterbacks, Stefanski said, 'I didn't know that was the number,' and 'It's just football. There's injuries. There's things that happen. So, we'll just keep rolling.' On Shedeur Sanders: 'He continues to get better and better.'",
-      category: "coaching",
-      sourceUrl: "https://www.lanacion.com.ar/usa/stefanski-returns-with-falcons-to-face-browns-and-sanders-for-first-time-with-familiar-qb-issues-nid10122026/",
-      sourceLabel: "AP (La Nacion)",
-    },
-    {
       title: "Sydney Brown signs two-year extension",
       detail: "Field Level Media and TSN (Wednesday, Dec 9): Atlanta signed S Sydney Brown to a two-year extension worth up to $10.15 million, per NFL Network's Ian Rapoport and ESPN's Adam Schefter. Acquired from Philadelphia in a March pick swap, he has 35 tackles and a forced fumble in 12 games (six starts) and plays 62% of special teams snaps. Guarantees were not published.",
       category: "contracts",
       sourceUrl: "https://fieldlevelmedia.com/news/falcons-sign-s-sydney-brown-to-two-year-extension/",
       sourceLabel: "Field Level Media",
-    },
-    {
-      title: "Experts 14-0 Cleveland; line settles at 3.5",
-      detail: "atlantafalcons.com (Thursday, Dec 10): all 14 national experts on the team site's picks board (ESPN, NFL.com, CBS, SI) take the Browns. Dimers (Dec 10) had CLE -3.5 with a 36.5 total and a 59.2% Browns win probability, while its model leans Atlanta to cover. SI's Iain MacMillan, taking Atlanta +4.5 on Dec 8: 'I don't know if they can win this game, but they can certainly cover this spread.'",
-      category: "games",
-      sourceUrl: "https://www.atlantafalcons.com/news/nfl-expert-picks-week-14-falcons-browns",
-      sourceLabel: "atlantafalcons.com",
     },
     {
       title: "Penix to injured reserve; no surgery needed",
@@ -3448,13 +3485,6 @@ export const NEWS_DIGEST = {
       category: "coaching",
       sourceUrl: "https://www.atlantafalcons.com/news/falcons-announce-daniel-jones-back-up-andy-dalton-browns",
       sourceLabel: "atlantafalcons.com",
-    },
-    {
-      title: "Asamoah and Jamal Hill signed to the 53",
-      detail: "NBC Sports / PFT (Wednesday, Dec 9): Atlanta signed LB Brian Asamoah from its practice squad (five tackles in three elevations this season) and LB Jamal Hill off Jacksonville's practice squad. Hill, a 2024 sixth-round pick of the Texans out of Oregon, had four tackles in five games for Houston this season. The moves backfill Divine Deablo's IR spot; with Penix on IR, the 53 stands at 52.",
-      category: "general",
-      sourceUrl: "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-sign-lbs-brian-asamoah-jamal-hill-to-active-roster",
-      sourceLabel: "NBC Sports / PFT",
     },
     {
       title: "Stefanski's homecoming: 'a lot of familiar faces'",
