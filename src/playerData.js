@@ -48,7 +48,7 @@ export const PLAYERS = [
     stats: {},
     form: 0,
     status: "active",
-    injuryNote: "Signed Monday (Oct 19), the day after the Bears loss, as Cooper Rush was released. Philadelphia had released him Oct 9 after he won the Eagles' backup job. Expected to compete with Tua Tagovailoa for the QB2 job behind Michael Penix Jr. (The Athletic's Jonathan Jones), though Tua likely stays No. 2 against the 49ers (AP). Stefanski: 'I think at this point we're just trying to get Andy up to speed.' 84-83-2 as a starter over 16 seasons, with 254 career TD passes. Contract terms not published. Saturday (Nov 28): Tua Tagovailoa was waived, leaving Penix, Dalton and rookie Jack Strand as the three quarterbacks on the 53 (Falcons Wire roster, NBC Sports / PFT). Friday (Dec 4): took all of the first-team reps with Penix (back) held out; Stefanski said Dalton starts if Penix cannot play, with Jack Strand as his backup: 'He's ready to roll if called upon' (Falcons Wire, atlantafalcons.com). Dalton: 'And if I get a chance to play, I'll be really excited about it' (ESPN). It would be his first start since Week 8 of 2025 (Athlon). Sunday (Dec 6): replaced Penix (left shoulder) after the opening series and went 23-of-40 for 253 yards, a touchdown to Drake London and two interceptions in the 20-12 loss to Detroit, his Falcons debut (ESPN, NFL.com). Stefanski: 'Not surprised that [Dalton] was able to operate at a high level' (ESPN). Stefanski said Dalton starts at Cleveland (Dec 13) if Penix is out, with Jack Strand as backup (ESPN, Heavy). Monday (Dec 7): with Penix ruled out, Dalton is in line for his 170th career start (NFL.com). Stefanski called it 'too early for me to say on a lot of the roster stuff' when asked about the order behind him, leaving the door open for Daniel Jones to be promoted from the practice squad (AJC). Wednesday (Dec 9): with Penix on IR, Stefanski made it official: 'Andy is the starter' (atlantafalcons.com). UPI has him on track to start the next four games. Dalton: 'If you would have told me seven weeks ago that I'd be starting for the Atlanta Falcons, I'd laugh at you' (Atlanta News First). depthRank moved to 1. Sunday (Dec 13): 23-of-41 for 250 yards, two TDs (16 yards to Drake London, 1 yard to Bijan Robinson) and no interceptions in the 27-13 loss at Cleveland, his first Falcons start; sacked once (ESPN's Marc Raimondi via TSN; clevelandbrowns.com). Stefanski said afterward that Dalton is expected to start again at Washington: 'Andy, like all of our guys, was prepared,' and 'Ultimately, we've got to find a way to score more points is the bottom line' (TSN, Athlon).",
+    injuryNote: "Signed Monday (Oct 19), the day after the Bears loss, as Cooper Rush was released. Philadelphia had released him Oct 9 after he won the Eagles' backup job. Expected to compete with Tua Tagovailoa for the QB2 job behind Michael Penix Jr. (The Athletic's Jonathan Jones), though Tua likely stays No. 2 against the 49ers (AP). Stefanski: 'I think at this point we're just trying to get Andy up to speed.' 84-83-2 as a starter over 16 seasons, with 254 career TD passes. Contract terms not published. Saturday (Nov 28): Tua Tagovailoa was waived, leaving Penix, Dalton and rookie Jack Strand as the three quarterbacks on the 53 (Falcons Wire roster, NBC Sports / PFT). Friday (Dec 4): took all of the first-team reps with Penix (back) held out; Stefanski said Dalton starts if Penix cannot play, with Jack Strand as his backup: 'He's ready to roll if called upon' (Falcons Wire, atlantafalcons.com). Dalton: 'And if I get a chance to play, I'll be really excited about it' (ESPN). It would be his first start since Week 8 of 2025 (Athlon). Sunday (Dec 6): replaced Penix (left shoulder) after the opening series and went 23-of-40 for 253 yards, a touchdown to Drake London and two interceptions in the 20-12 loss to Detroit, his Falcons debut (ESPN, NFL.com). Stefanski: 'Not surprised that [Dalton] was able to operate at a high level' (ESPN). Stefanski said Dalton starts at Cleveland (Dec 13) if Penix is out, with Jack Strand as backup (ESPN, Heavy). Monday (Dec 7): with Penix ruled out, Dalton is in line for his 170th career start (NFL.com). Stefanski called it 'too early for me to say on a lot of the roster stuff' when asked about the order behind him, leaving the door open for Daniel Jones to be promoted from the practice squad (AJC). Wednesday (Dec 9): with Penix on IR, Stefanski made it official: 'Andy is the starter' (atlantafalcons.com). UPI has him on track to start the next four games. Dalton: 'If you would have told me seven weeks ago that I'd be starting for the Atlanta Falcons, I'd laugh at you' (Atlanta News First). depthRank moved to 1. Sunday (Dec 13): 23-of-41 for 250 yards, two TDs (16 yards to Drake London, 1 yard to Bijan Robinson) and no interceptions in the 27-13 loss at Cleveland, his first Falcons start; sacked once (ESPN's Marc Raimondi via TSN; clevelandbrowns.com). Stefanski said afterward that Dalton is expected to start again at Washington: 'Andy, like all of our guys, was prepared,' and 'Ultimately, we've got to find a way to score more points is the bottom line' (TSN, Athlon). Monday (Dec 14): Stefanski confirmed Dalton starts at Washington, adding: 'I'd say Andy was inconsistent, just like our football team was inconsistent (Sunday).' 145 of his 250 yards at Cleveland came in the fourth quarter (AJC).",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/14012.png",
     career: [
       { years: "2026–", team: "Atlanta Falcons", type: "NFL" },
@@ -117,7 +117,7 @@ export const PLAYERS = [
     stats: { rushYds: 499, rushTDs: 4, rushAttempts: 125 },
     form: 7.4,
     status: "ir",
-    injuryNote: "Hamstring. Limited on the first Week 7 injury report (Wednesday, Oct 21, atlantafalcons.com). Did not practice Thursday (Oct 22), a downgrade from limited (49ers Webzone, official report). Friday (Oct 23), final Week 7 report (atlantafalcons.com): did not practice and ruled OUT vs. San Francisco; Khalil Herbert elevated from the practice squad as the backup back. Status kept at questionable because the tracker schema has no single-game 'out' value. Wednesday (Oct 28), first Week 8 report (buccaneers.com, Falcons Wire): did not practice (hamstring). Thursday (Oct 29, atlantafalcons.com): did not practice (hamstring), his second straight missed practice; the team said it puts his availability for Sunday in question. Friday (Oct 30), final Week 8 report (atlantafalcons.com): did not practice for a third straight day and ruled OUT vs. Tampa Bay (hamstring), his second straight missed game. Wednesday (Nov 4), estimated Week 9 report after a walkthrough on arrival in Madrid (atlantafalcons.com): limited (hamstring). Thursday (Nov 5), first full practice in Madrid (atlantafalcons.com official report): limited (hamstring) again; no game designation until Friday's final report. Friday (Nov 6), final Week 9 report (atlantafalcons.com): limited (hamstring) for a third straight day and ruled OUT vs. Cincinnati, a downgrade that means he misses a third straight game (atlantafalcons.com, ClutchPoints and Falcons Wire via Yahoo). Falcons Wire expects Khalil Herbert to be elevated again; not confirmed at publish. Saturday (Nov 7): placed on injured reserve with the hamstring injury after being ruled out of the Madrid game, so he must miss at least four games; Khalil Herbert was signed from the practice squad to replace him on the 53 (atlantafalcons.com, NFL Trade Rumors, Atlanta Falcons On SI via Yahoo, Nov 7).",
+    injuryNote: "Hamstring. Limited on the first Week 7 injury report (Wednesday, Oct 21, atlantafalcons.com). Did not practice Thursday (Oct 22), a downgrade from limited (49ers Webzone, official report). Friday (Oct 23), final Week 7 report (atlantafalcons.com): did not practice and ruled OUT vs. San Francisco; Khalil Herbert elevated from the practice squad as the backup back. Status kept at questionable because the tracker schema has no single-game 'out' value. Wednesday (Oct 28), first Week 8 report (buccaneers.com, Falcons Wire): did not practice (hamstring). Thursday (Oct 29, atlantafalcons.com): did not practice (hamstring), his second straight missed practice; the team said it puts his availability for Sunday in question. Friday (Oct 30), final Week 8 report (atlantafalcons.com): did not practice for a third straight day and ruled OUT vs. Tampa Bay (hamstring), his second straight missed game. Wednesday (Nov 4), estimated Week 9 report after a walkthrough on arrival in Madrid (atlantafalcons.com): limited (hamstring). Thursday (Nov 5), first full practice in Madrid (atlantafalcons.com official report): limited (hamstring) again; no game designation until Friday's final report. Friday (Nov 6), final Week 9 report (atlantafalcons.com): limited (hamstring) for a third straight day and ruled OUT vs. Cincinnati, a downgrade that means he misses a third straight game (atlantafalcons.com, ClutchPoints and Falcons Wire via Yahoo). Falcons Wire expects Khalil Herbert to be elevated again; not confirmed at publish. Saturday (Nov 7): placed on injured reserve with the hamstring injury after being ruled out of the Madrid game, so he must miss at least four games; Khalil Herbert was signed from the practice squad to replace him on the 53 (atlantafalcons.com, NFL Trade Rumors, Atlanta Falcons On SI via Yahoo, Nov 7). Monday (Dec 14): still on injured reserve after being held out when first eligible to return; Stefanski expects him back this season (AP via TSN).",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/4241474.png",
     contract: { years: 1, total: 2500000, guaranteed: 1500000, apy: 2500000, throughYear: 2026, cap2026: 2500000 },
     career: [
@@ -2120,7 +2120,7 @@ export const NEXT_GAME = {
   date: "2026-12-20",
   kickoff: "1:00 PM ET",
   tv: "FOX",
-  note: "Week 15 road game at Washington. Atlanta (3-10) was mathematically eliminated Sunday, its ninth straight season without the playoffs (atlantafalcons.com). QUARTERBACK: Stefanski said after the Cleveland loss that he expects Andy Dalton to start again (AJC's Daniel Flick via Athlon; Heavy; ESPN's Marc Raimondi via TSN). Dalton went 23-of-41 for 250 yards, 2 TD and 0 INT at Cleveland. Michael Penix Jr. is on IR (left shoulder AC sprain), first eligible Week 18; Daniel Jones reverts to the practice squad and has two elevations left. WASHINGTON (6-6-1) is back at .500 after a 22-19 overtime win over Houston on Sunday: Jayden Daniels 12-of-17 for 79 yards and a TD, Jacory Croskey-Merritt 130 rushing yards as Washington ran for 252 (theScore, commanders.com). LINE: Commanders -5.5, total 40.5, WAS -260 / ATL +210 (bet365 via FOX Sports, as of Dec 13); Dimers (Dec 13, 8:39 PM ET) has WAS -5.5, total 40.5, ATL +232, and its model gives Washington 70.8% with a 23-17 projection. First Week 15 injury report expected Wednesday (Dec 16).",
+  note: "Week 15 road game at Washington. Atlanta (3-10) is eliminated and has lost six straight; Stefanski on Monday (Dec 14), asked about tanking: 'We are not' (Falcons Wire via Yahoo). QUARTERBACK: Andy Dalton starts again, Stefanski confirmed, and Tommy Rees keeps calling plays (AJC). Michael Penix Jr. is on IR (left shoulder AC sprain), first eligible Week 18. WASHINGTON (6-6-1) is one game behind the Giants in the NFC East with four to play and holds the tiebreaker (FOX 5 DC). Commanders health: WR Dyami Brown has a sprained knee and is likely to miss the rest of the regular season (NFL Network's Ian Rapoport via Commanders On SI); RG Sam Cosmi had an MRI on his left ankle and is expected to be limited to start the week (The Washington Post's Tashan Reed via CBS Sports); no debut date for WR Brandon Aiyuk. LINE: Commanders -5.5 at FanDuel with a 40.5 total, WAS -255 / ATL +210 (SB Nation via Yahoo, Dec 14); DraftKings was at -6 and 40.5 (CBS Sports, Dec 14). Dimers (Dec 15, 12:39 AM ET) shows -5.5 with the total up at 42.5, and its model gives Washington 68.5%. First Week 15 injury report expected Wednesday (Dec 16).",
 };
 
 // =========================================
@@ -2382,10 +2382,10 @@ export const SCHEDULE_2026 = [
     opponentName: "Tampa Bay Buccaneers",
     side: "home",
     date: "2026-12-27",
-    kickoffET: "TBD",
-    tv: "TBD",
+    kickoffET: "1:00 PM ET",
+    tv: "CBS",
     venue: "Mercedes-Benz Stadium, Atlanta",
-    note: "Flex-eligible · NFC South rematch, date/time set by NFL.",
+    note: "NFC South rematch · set for Sunday at 1 PM ET on CBS (announced Dec 14).",
   },
   {
     week: 17,
@@ -2510,17 +2510,17 @@ export const NFC_SOUTH_STANDINGS_2026 = [
 // NEWS DIGEST — refreshed daily by scheduled task
 // =========================================
 export const NEWS_DIGEST = {
-  generatedAt: "2026-12-14T10:00:00Z",
+  generatedAt: "2026-12-15T09:45:00Z",
   cover: {
-    kicker: "Browns 27, Falcons 13: Atlanta eliminated for a ninth straight season; Shedeur Sanders 30-of-33; Dalton 250 yards, 2 TD and stays the starter; London passes 5,000 career yards; Washington next, WAS -5.5",
-    headLine1: "Nine straight years,",
-    headEm: "and it's not good enough.",
-    headLine3: "Cleveland sends Stefanski home eliminated; Dalton keeps the job for Washington.",
-    deck: "Sunday (Dec 13): Cleveland 27, Atlanta 13 in Kevin Stefanski's return, and with Carolina beating New Orleans the Falcons (3-10) were mathematically eliminated, their ninth straight season without the playoffs (atlantafalcons.com, panthers.com). The Browns led 17-6 at the half and 24-6 after three; Atlanta had 96 total yards to Cleveland's 255 and held the ball for 7:40 (atlantafalcons.com game breakdown). Shedeur Sanders went 30-of-33 for 235 yards and a TD, a 90.9% completion rate second only to Vinny Testaverde's 91.3% in Browns history (Athlon via Yahoo), and Raheim Sanders ran for 107 yards and two scores (clevelandbrowns.com). Andy Dalton, in his first Falcons start, went 23-of-41 for 250 yards and touchdowns to Drake London (16 yards, his 5,000th career receiving yard) and Bijan Robinson (1 yard) with no interceptions (TSN, atlantafalcons.com). Stefanski: 'Ultimately, we've got to find a way to score more points is the bottom line,' and he expects Dalton to start again at Washington (TSN, Athlon). Chris Lindstrom: 'It's been nine years, and that's not good enough' (atlantafalcons.com). Next: at Washington (6-6-1, 22-19 OT winners over Houston) on Sunday, 1 PM ET on FOX; bet365 via FOX Sports has the Commanders -5.5 with a 40.5 total.",
+    kicker: "Stefanski: 'We are not' tanking at 3-10; Dalton starts at Washington, Rees keeps calling plays; Bijan Robinson 'never' numb to losing; Week 16 vs. Tampa Bay set for Sunday 1 PM on CBS; Atlanta slots fifth in the draft order",
+    headLine1: "Three and ten,",
+    headEm: "and not tanking.",
+    headLine3: "Stefanski keeps Dalton and his play-caller for Washington; Bijan vows he won't go numb.",
+    deck: "Monday (Dec 14): a day after the 27-13 loss at Cleveland eliminated Atlanta (3-10), Kevin Stefanski was asked point blank about tanking. 'We are not,' he said, adding: 'We are not doing our job enough on Sunday to win games' (Falcons Wire via Yahoo). Andy Dalton starts again at Washington, though Stefanski called him 'inconsistent, just like our football team was inconsistent,' and there will be no change of play-caller (AJC). Bijan Robinson had eight carries for 31 yards on Sunday; Stefanski said 'the plan is to run it more than that,' and Robinson said of the losing: 'Never, I never grow numb to losing' (AP via TSN). The Falcons have not topped 17 points in any game of the six-game skid (AP) and would pick fifth if the season ended now (Falcons Wire, before Monday's game). The league set the Week 16 home game with Tampa Bay for Sunday, Dec 27 at 1 PM ET on CBS (atlantafalcons.com). Next: at Washington (6-6-1), one game back in the NFC East, Sunday at 1 PM ET on FOX. The Commanders opened -5.5 with a 40.5 total at FanDuel, and WR Dyami Brown (knee) is likely out for the rest of the regular season (Commanders On SI).",
     byline: "The Tracker Desk",
     filedFrom: "Flowery Branch",
-    photoId: "drake-london",
-    stampLabel: "Mon Dec 14 · FINAL: CLE 27, ATL 13 · ATL 3-10, eliminated (9th straight year) · Dalton 23/41, 250, 2 TD · London 8-126-1 · Next: at WAS (6-6-1), Sun 1 PM ET, FOX · WAS -5.5, O/U 40.5",
+    photoId: "bijan",
+    stampLabel: "Tue Dec 15 · Washington week · ATL 3-10, six straight losses · Stefanski on tanking: 'We are not' · Dalton starts, Rees calls plays · Next: at WAS (6-6-1), Sun 1 PM ET, FOX · WAS -5.5",
     // Custom cover photo. If the file at coverImageUrl 404s, the MagazineView
     // CoverImage component gracefully falls back to the photoId headshot.
     // STATUS (2026-07-20 scheduled run): cover request QUEUED, ending the two-cycle skip streak.
@@ -3277,9 +3277,13 @@ export const NEWS_DIGEST = {
     // activated off IR; Jones and Pickens elevated; Dalton start No. 170; rain forecast); fallback photoId moved back to andy-dalton. Pointer unchanged.
     // STATUS (2026-12-14 cloud run): image request SKIPPED (cloud run). Kicker and deck rotated onto the 27-13 loss at Cleveland
     // (elimination, Sanders 30-of-33, Dalton stays QB1, London 5,000 career yards, WAS -5.5); fallback photoId moved to drake-london. Pointer unchanged.
+    // STATUS (2026-12-15 cloud run): image request SKIPPED (cloud run). Kicker and deck rotated onto Washington week Tuesday (Stefanski
+    // 'we are not' tanking, Dalton starts, Rees keeps play-calling, Week 16 time set); fallback photoId moved to bijan. Pointer unchanged.
     coverImageUrl: "/falcons-tracker/assets/cover/2026-09-25-penix-lambeau-return.jpg",
   },
   sources: [
+    "Falcons Wire (Yahoo, Dec 14)", "AJC (Dec 14)", "AP (TSN, Dec 14)", "Heavy (Yahoo, Dec 14)", "FOX 5 Atlanta (Yahoo, Dec 14)", "Yardbarker (Dec 14)", "atlantafalcons.com (Dec 14)", "buccaneers.com (Dec 14)",
+    "FOX 5 DC (Dec 14)", "Commanders On SI (Dec 14)", "CBS Sports / RotoWire (Dec 14)", "Commanders Wire (Yahoo, Dec 14)", "SB Nation (Yahoo, Dec 14)", "CBS Sports (Dec 14)", "BloggingDirty (Dec 14)", "Dimers (Dec 15)", "atlantafalcons.com roster and transactions (Dec 15)", "ESPN roster API (Dec 15)",
     "atlantafalcons.com game breakdown (Dec 13)", "atlantafalcons.com (Dec 13)", "clevelandbrowns.com (Dec 13)", "ESPN / TSN (Dec 13)", "Athlon Sports (Dec 13-14)", "Heavy (Dec 13)",
     "Atlanta Falcons On SI (Yahoo, Dec 13)", "Falcons Wire (Yahoo, Dec 13)", "panthers.com (Dec 13)", "FanSided (Yahoo, Dec 13)", "theScore (Dec 13)", "FOX Sports odds (Dec 14)", "Dimers (Dec 13)",
     "atlantafalcons.com (Dec 11)", "atlantafalcons.com transactions (Dec 14)", "atlantafalcons.com roster (Dec 14)", "ESPN roster API (Dec 14)",
@@ -3402,6 +3406,69 @@ export const NEWS_DIGEST = {
   ],
   topics: [
     {
+      title: "Stefanski on tanking: 'We are not'",
+      detail: "Falcons Wire via Yahoo (Monday, Dec 14): asked point blank whether the 3-10 Falcons are tanking, Stefanski said 'We are not,' and 'We are not doing our job enough on Sunday to win games.' On the team's vision: 'When you fall short, it's real easy to say that there's not a vision. I get that part, but we're going to be resolute about this.' FOX 5 Atlanta (via Yahoo) reports Drake London called the tanking talk insulting.",
+      category: "coaching",
+      sourceUrl: "https://sports.yahoo.com/nfl/articles/kevin-stefanski-says-3-10-185630684.html",
+      sourceLabel: "Falcons Wire (Yahoo)",
+    },
+    {
+      title: "Dalton starts, Rees keeps the play sheet",
+      detail: "AJC (Monday, Dec 14): Stefanski confirmed Andy Dalton starts at Washington and said there will be no play-calling change, so Tommy Rees stays in the role. 'I'd say Andy was inconsistent, just like our football team was inconsistent,' he said; 145 of Dalton's 250 yards came in the fourth quarter. Atlanta has not scored on an opening drive since Week 9. Robinson on Rees: 'I think Tommy does a great job.'",
+      category: "coaching",
+      sourceUrl: "https://www.ajc.com/sports/2026/12/falcons-browns-takeaways/",
+      sourceLabel: "AJC",
+    },
+    {
+      title: "Bijan: 'I never grow numb to losing'",
+      detail: "AP via TSN (Monday, Dec 14): after eight carries for 31 yards at Cleveland, Bijan Robinson said of the losing: 'Never, I never grow numb to losing. Can't do it. I just won't let it happen.' Stefanski on the light workload: 'I think definitely the plan is to run it more than that,' noting a 17-0 second-quarter deficit changed the script. Atlanta has not topped 17 points in any game of its six-game losing streak.",
+      category: "general",
+      sourceUrl: "https://www.tsn.ca/nfl/article/robinson-vows-he-will-never-grow-numb-to-losing-but-thats-a-big-challenge-for-falcons-fans/",
+      sourceLabel: "TSN (AP)",
+    },
+    {
+      title: "Week 16 vs. Tampa Bay: Sunday, 1 PM, CBS",
+      detail: "atlantafalcons.com (Monday, Dec 14): the league set the Falcons-Buccaneers game for Sunday, Dec 27 at 1 PM ET at Mercedes-Benz Stadium on CBS. It had been listed as TBD and was one of four candidates for a Saturday, Dec 26 slot (buccaneers.com).",
+      category: "games",
+      sourceUrl: "https://www.atlantafalcons.com/news/league-updates-falcons-buccaneers-week-16-game-time-and-date",
+      sourceLabel: "atlantafalcons.com",
+    },
+    {
+      title: "Commanders lose Dyami Brown; Cosmi has MRI",
+      detail: "Commanders On SI (Monday, Dec 14): WR Dyami Brown sprained his knee against Houston and is likely to miss the rest of the regular season, per NFL Network's Ian Rapoport. RG Sam Cosmi had an MRI on his left ankle and is expected to be limited to start the week (The Washington Post's Tashan Reed via CBS Sports). Dan Quinn said Brandon Aiyuk is 'a lot closer than we were three weeks ago' but gave no debut date.",
+      category: "injuries",
+      sourceUrl: "https://www.si.com/nfl/commanders/onsi/commanders-dyami-brown-injury-week-15",
+      sourceLabel: "Commanders On SI",
+    },
+    {
+      title: "Washington has plenty to play for",
+      detail: "FOX 5 DC (Monday, Dec 14): the Commanders (6-6-1) are one game behind the Giants in the NFC East with four to play and hold the tiebreaker. Quinn: 'Our backs are against the wall.' In Sunday's 22-19 overtime win over Houston, Jayden Daniels went 12-of-17 for 79 yards and a TD and ran for 75 more (Commanders Wire via Yahoo).",
+      category: "games",
+      sourceUrl: "https://www.fox5dc.com/news/washington-commanders-keep-playoff-hopes-alive-overtime-win-focus-shifts-atlanta-falcons",
+      sourceLabel: "FOX 5 DC",
+    },
+    {
+      title: "The line: Commanders -5.5, total moving",
+      detail: "SB Nation via Yahoo (Monday, Dec 14): FanDuel opened Washington -5.5 with a 40.5 total, Commanders -255 and Falcons +210; CBS Sports had DraftKings at -6. By early Tuesday Dimers listed -5.5 with the total at 42.5, and its model gives Washington 68.5%.",
+      category: "games",
+      sourceUrl: "https://sports.yahoo.com/betting/articles/commanders-vs-falcons-odds-opening-110000944.html",
+      sourceLabel: "SB Nation (Yahoo)",
+    },
+    {
+      title: "Atlanta sits fifth in the 2027 draft order",
+      detail: "Falcons Wire via Yahoo (Monday, Dec 14, before the Monday night game): the Falcons would pick No. 5 if the season ended now, behind Miami (1-12), the Chargers and Titans (both 2-11) and New Orleans (3-10). They moved up from sixth over the weekend (BloggingDirty).",
+      category: "draft",
+      sourceUrl: "https://sports.yahoo.com/nfl/articles/where-falcons-pick-2027-nfl-113049916.html",
+      sourceLabel: "Falcons Wire (Yahoo)",
+    },
+    {
+      title: "Brian Robinson Jr. expected back this season",
+      detail: "AP via TSN (Monday, Dec 14): RB Brian Robinson Jr., on injured reserve since Nov 7 with a hamstring injury, was held out when first eligible to return, but Stefanski expects him back this season. Khalil Herbert and Jam Miller are the backs behind Bijan Robinson for now.",
+      category: "injuries",
+      sourceUrl: "https://www.tsn.ca/nfl/article/robinson-vows-he-will-never-grow-numb-to-losing-but-thats-a-big-challenge-for-falcons-fans/",
+      sourceLabel: "TSN (AP)",
+    },
+    {
       title: "Browns 27, Falcons 13",
       detail: "AP / ESPN via TSN and clevelandbrowns.com (Sunday, Dec 13): Cleveland scored on Raheim Sanders runs of 33 and 3 yards, led 17-6 at the half and 24-6 after three. Atlanta finished with 96 total yards and 7:40 of possession to the Browns' 255 yards (atlantafalcons.com). The Falcons' scores came on Drake London's 16-yard catch (PAT blocked) and a 1-yard catch by Bijan Robinson with 1:57 left. Atlanta has lost six straight.",
       category: "games",
@@ -3416,34 +3483,6 @@ export const NEWS_DIGEST = {
       sourceLabel: "atlantafalcons.com",
     },
     {
-      title: "Dalton stays the starter for Washington",
-      detail: "ESPN's Marc Raimondi via TSN and the AJC's Daniel Flick via Athlon (Sunday, Dec 13): Stefanski said he expects Andy Dalton to start again in Week 15 after a 23-of-41, 250-yard, two-TD, no-interception day. Stefanski: 'Andy, like all of our guys, was prepared,' and 'Ultimately, we've got to find a way to score more points is the bottom line.' Daniel Jones, elevated as the backup, returns to the practice squad.",
-      category: "coaching",
-      sourceUrl: "https://www.tsn.ca/nfl/article/dalton-to-remain-falcons-starter-despite-loss-another-playoff-less-year-n1-50774125/",
-      sourceLabel: "TSN (ESPN)",
-    },
-    {
-      title: "Shedeur Sanders: 30 of 33",
-      detail: "Athlon via Yahoo (Monday, Dec 14): Shedeur Sanders completed 30 of 33 for 235 yards and a TD with no interceptions, a 90.9% rate second in Browns history only to Vinny Testaverde's 91.3% in 1993. He was 21-of-23 at halftime (atlantafalcons.com). Raheim Sanders added 24 carries for 107 yards and two TDs, and Cleveland outrushed Atlanta 175-31 (Atlanta Falcons On SI via Yahoo). Stefanski: 'I thought he was in control' (Athlon).",
-      category: "games",
-      sourceUrl: "https://sports.yahoo.com/nfl/articles/cleveland-browns-stop-atlanta-falcons-052113642.html",
-      sourceLabel: "Athlon Sports (Yahoo)",
-    },
-    {
-      title: "London reaches 5,000; Bijan's streak",
-      detail: "atlantafalcons.com (Sunday, Dec 13): Drake London passed 5,000 career receiving yards and 1,000 this season on his 16-yard TD and finished with 8 catches for 126 yards (Athlon). Bijan Robinson reached 1,500 scrimmage yards for a third straight season, the longest such streak in franchise history, despite 31 rushing yards on 8 carries. C.J. Henderson forced Atlanta's only takeaway, and A.J. Terrell passed Ray Buchanan for the most tackles by a Falcons DB in 30 years.",
-      category: "general",
-      sourceUrl: "https://www.atlantafalcons.com/news/game-breakdown-falcons-browns-score-takeaways-analysis",
-      sourceLabel: "atlantafalcons.com",
-    },
-    {
-      title: "Next: at Washington, Commanders -5.5",
-      detail: "FOX Sports (Monday, Dec 14, bet365 lines as of Dec 13): Washington -5.5, total 40.5, Commanders -260 and Falcons +210 for Sunday's 1 PM ET game on FOX. Dimers' model gives Washington 70.8% and projects 23-17. The Commanders (6-6-1) beat Houston 22-19 in overtime Sunday, running for 252 yards with Jacory Croskey-Merritt's 130 (theScore).",
-      category: "games",
-      sourceUrl: "https://www.foxsports.com/stories/nfl/2026-27-nfl-odds-week-15-lines-spreads-results-all-16-games",
-      sourceLabel: "FOX Sports",
-    },
-    {
       title: "Panthers 52, Saints 35; Bucs win at the gun",
       detail: "panthers.com and FanSided via Yahoo (Sunday, Dec 13): Carolina (7-6) beat New Orleans 52-35 to stay atop the NFC South, and Tampa Bay (5-8) won 33-32 at Baltimore on a last-second touchdown, keeping the gap at two games with four to play. New Orleans (3-10) was also eliminated. Atlanta and New Orleans share last place at 3-10.",
       category: "games",
@@ -3452,16 +3491,9 @@ export const NEWS_DIGEST = {
     },
     {
       title: "Jake Moody signs two-year extension",
-      detail: "atlantafalcons.com (Friday, Dec 11): Atlanta signed K Jake Moody to a two-year contract extension. Signed off Baltimore's practice squad in November after Nick Folk's release, he was 3-of-3 on field goals and 4-of-4 on extra points in three games at the time. Terms were not published.",
+      detail: "atlantafalcons.com (Friday, Dec 11): Atlanta signed K Jake Moody to a two-year contract extension. Signed off Baltimore's practice squad in November after Nick Folk's release, he was 3-of-3 on field goals and 4-of-4 on extra points in three games at the time. Terms were not published. Two days later at Cleveland he had an extra point blocked and missed from 33 yards (AP).",
       category: "contracts",
       sourceUrl: "https://www.atlantafalcons.com/news/falcons-sign-k-jake-moody-to-2-year-contract-extension",
-      sourceLabel: "atlantafalcons.com",
-    },
-    {
-      title: "Ebukam activated off injured reserve",
-      detail: "atlantafalcons.com and Pro Football Rumors (Saturday, Dec 12): Atlanta activated DE Samson Ebukam (hamstring) off IR for Cleveland with no corresponding move, filling the 53rd spot after the team entered the weekend at 52. He had been out since re-aggravating the hamstring at Tampa Bay on Nov 1 and practiced fully Friday.",
-      category: "injuries",
-      sourceUrl: "https://www.atlantafalcons.com/news/falcons-activate-de-samson-ebukam-off-ir-use-practice-squad-elevation-on-qb-daniel-jones",
       sourceLabel: "atlantafalcons.com",
     },
     {
@@ -3471,34 +3503,32 @@ export const NEWS_DIGEST = {
       sourceUrl: "https://bloggingdirty.com/falcons-news-roundup-penix-might-return-tommy-rees-new-opportunity-and-more-01m9gkrhnmnb",
       sourceLabel: "BloggingDirty",
     },
-    {
-      title: "Jawaan Taylor fined $15,138",
-      detail: "Heavy (Saturday, Dec 12): the NFL fined RT Jawaan Taylor $15,138 for unnecessary roughness on a horse-collar tackle of Lions S Kerby Joseph after Joseph's fourth-quarter interception of Dalton in the Week 13 loss. The play was not flagged on the field; no other Falcons or Lions player was fined for that game.",
-      category: "general",
-      sourceUrl: "https://heavy.com/sports/nfl/detroit-lions/kerby-joseph-jawaan-taylor-falcons-punishment-nfl-news/",
-      sourceLabel: "Heavy",
-    },
-    {
-      title: "Sydney Brown signs two-year extension",
-      detail: "Field Level Media and TSN (Wednesday, Dec 9): Atlanta signed S Sydney Brown to a two-year extension worth up to $10.15 million, per NFL Network's Ian Rapoport and ESPN's Adam Schefter. Acquired from Philadelphia in a March pick swap, he has 35 tackles and a forced fumble in 12 games (six starts) and plays 62% of special teams snaps. Guarantees were not published.",
-      category: "contracts",
-      sourceUrl: "https://fieldlevelmedia.com/news/falcons-sign-s-sydney-brown-to-two-year-extension/",
-      sourceLabel: "Field Level Media",
-    },
-    {
-      title: "Penix to injured reserve; no surgery needed",
-      detail: "atlantafalcons.com and Atlanta News First (Wednesday, Dec 9): Atlanta placed Michael Penix Jr. on IR with the left shoulder injury from the first series vs. Detroit, so Week 18 vs. Carolina is the earliest he can return. Stefanski: 'It does not require surgery,' and 'With this IR, it's four games, then we'll see.' ESPN (via TSN) reported the season could well be over because the team does not want to risk a reinjury. He finishes the stretch at 1,905 yards, 10 TD and 10 INT.",
-      category: "injuries",
-      sourceUrl: "https://www.atlantanewsfirst.com/2026/12/09/michael-penix-jr-placed-injured-reserve-falcons-face-more-questions-quarterback/",
-      sourceLabel: "Atlanta News First",
-    },
   ],
 };
 
 export const INTERVIEWS = {
-  generatedAt: "2026-12-14T10:00:00Z",
-  windowLabel: "Cleveland Week + Washington Week · Dec 7 → Dec 20",
+  generatedAt: "2026-12-15T09:45:00Z",
+  windowLabel: "Washington Week · Dec 14 → Dec 20",
   sessions: [
+    {
+      id: "stefanski-2026-12-14",
+      speaker: "Kevin Stefanski & Bijan Robinson",
+      role: "Head Coach & Running Back",
+      date: "2026-12-14",
+      venue: "IBM Performance Field · Flowery Branch",
+      session: "Week 15 at Washington · Monday Availabilities",
+      sourceUrl: "https://sports.yahoo.com/nfl/articles/kevin-stefanski-says-3-10-185630684.html",
+      summary: "A day after elimination, Stefanski rejected any suggestion that the 3-10 Falcons are tanking, kept Andy Dalton as the starter and said there will be no change of play-caller. Bijan Robinson backed coordinator Tommy Rees and said the losing has not dulled him. Quotes via Falcons Wire (Yahoo), the AJC and AP (TSN).",
+      pullQuote: "We are not doing our job enough on Sunday to win games.",
+      bullets: [
+        "Stefanski, asked whether the team is tanking: 'We are not' (Falcons Wire)",
+        "Stefanski on the team's direction: 'When you fall short, it's real easy to say that there's not a vision,' adding 'we're going to be resolute about this' (Falcons Wire)",
+        "Stefanski on Dalton, who starts at Washington: 'I'd say Andy was inconsistent, just like our football team was inconsistent' (AJC)",
+        "Stefanski on Robinson's eight carries: 'I think definitely the plan is to run it more than that' (AP)",
+        "Robinson: 'Never, I never grow numb to losing,' and on Rees: 'I think Tommy does a great job' (AP, AJC)",
+      ],
+      topics: ["commanders-week", "week-15", "tanking", "dalton", "play-calling", "bijan"],
+    },
     {
       id: "stefanski-2026-12-13",
       speaker: "Kevin Stefanski, Chris Lindstrom & A.J. Terrell",
@@ -3591,24 +3621,6 @@ export const INTERVIEWS = {
         "Dalton: 'For me, I'm just preparing like I've done every week going into this. And if I get a chance to play, I'll be really excited about it' (ESPN)",
       ],
       topics: ["lions-week", "week-13", "penix", "back-injury", "dalton", "qb"],
-    },
-    {
-      id: "ulbrich-2026-12-03",
-      speaker: "Jeff Ulbrich & Kevin Stefanski",
-      role: "Defensive Coordinator & Head Coach",
-      date: "2026-12-03",
-      venue: "IBM Performance Field · Flowery Branch",
-      session: "Week 13 vs. Detroit · Midweek Availabilities",
-      sourceUrl: "https://wire.report/article/falcons-coordinator-ulbrich-warns-against-assuming-gibbs-is-tackled-2026-12-03",
-      summary: "With the NFL's leading rusher coming to town, Ulbrich made tackling through the whistle the defensive theme of the week, while Stefanski praised Jared Goff and kept the turnover message on learning from each mistake. Quotes via Wire Report (citing ESPN's Marc Raimondi) and detroitlions.com.",
-      pullQuote: "To make an assumption he is tackled is a poor assumption.",
-      bullets: [
-        "Ulbrich, on Jahmyr Gibbs, stressed finishing tackles and said Atlanta played improved football at Minnesota, progress he wants carried forward (Wire Report)",
-        "Stefanski on Goff: 'Very, very physically gifted player,' citing 'the way he thinks the game and the way he makes great decisions' (detroitlions.com)",
-        "Stefanski on interceptions: 'You want to learn from every single one' (detroitlions.com)",
-        "Stefanski on Penix: 'Those are tough days for any quarterback. I get that part' (detroitlions.com)",
-      ],
-      topics: ["lions-week", "week-13", "ulbrich", "gibbs", "tackling", "goff"],
     },
   ],
 };
