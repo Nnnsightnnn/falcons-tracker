@@ -1052,7 +1052,7 @@ export const PLAYERS = [
     injuryNote: "Acquired Mar 20 from Philly in pick swap. Sunday (Dec 6): hurt his calf in the 20-12 loss to Detroit (AP via News4JAX); no update on his availability for Cleveland yet. Wednesday (Dec 9), first Week 14 report (atlantafalcons.com, Falcons Wire): limited (calf), back on the field four days after the injury. Thursday (Dec 10), second Week 14 report (Falcons Wire, Atlanta Falcons On SI): limited (calf) again. Wednesday (Dec 9): signed a two-year contract extension worth up to $10.15 million (NFL Network's Ian Rapoport via Field Level Media; ESPN's Adam Schefter via TSN); guaranteed money not published. Friday (Dec 11), final Week 14 report (Falcons Wire via Yahoo, BVM Sports): did not practice (calf); listed QUESTIONABLE.",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/4360386.png",
     // Extension signed Dec 9, 2026: two years, up to $10.15M (Rapoport via FLM; Schefter via TSN). Guarantees and yearly split not published;
-    // throughYear 2028 inferred from a two-year add-on to a deal expiring after 2026. 2026 cap hit unchanged.
+    // value confirmed by his agent and throughYear 2028 confirmed by the AJC (Dec 9). 2026 cap hit unchanged.
     contract: { years: 2, total: 10150000, guaranteed: null, apy: 5075000, throughYear: 2028, cap2026: 1400000 },
     career: [
       { years: "2026–", team: "Atlanta Falcons", type: "NFL" },
@@ -1238,7 +1238,7 @@ export const PLAYERS = [
     stats: {},
     form: 0,
     status: "active",
-    injuryNote: "Signed to the 53 off Baltimore's practice squad on Tuesday (Nov 10), replacing the released Nick Folk (ESPN, NBC Sports / PFT, Pro Football Rumors). Kicked a 53-yard field goal in a downpour for the Ravens vs. Jacksonville on Thursday (Nov 6), his only 2026 game; per PFR he has missed one of 15 field-goal tries since leaving San Francisco. The Athletic's Jeff Zrebiec reported he chose Atlanta over a Ravens active-roster spot, and ESPN noted the draw of kicking mostly indoors. Jersey number per the ESPN roster; the team has not announced it. Wednesday (Nov 11): listed as the starting kicker on the unofficial Week 10 depth chart (atlantafalcons.com). Stefanski on the switch: 'Nick Folk is an outstanding human being,' but releasing him was 'the best thing for our football team in this moment' (Falcons Wire). Sunday (Nov 15): Falcons debut vs. Kansas City, 2-of-2 on field goals (28 and 38 yards); Chris Blair recovered his fourth-quarter onside kick (AP via WYFF, Atlanta Falcons On SI). Friday (Dec 11): signed a two-year contract extension (atlantafalcons.com); value and guarantees not published. He wears No. 39 per the official roster page and the ESPN roster API (Dec 14).",
+    injuryNote: "Signed to the 53 off Baltimore's practice squad on Tuesday (Nov 10), replacing the released Nick Folk (ESPN, NBC Sports / PFT, Pro Football Rumors). Kicked a 53-yard field goal in a downpour for the Ravens vs. Jacksonville on Thursday (Nov 6), his only 2026 game; per PFR he has missed one of 15 field-goal tries since leaving San Francisco. The Athletic's Jeff Zrebiec reported he chose Atlanta over a Ravens active-roster spot, and ESPN noted the draw of kicking mostly indoors. Jersey number per the ESPN roster; the team has not announced it. Wednesday (Nov 11): listed as the starting kicker on the unofficial Week 10 depth chart (atlantafalcons.com). Stefanski on the switch: 'Nick Folk is an outstanding human being,' but releasing him was 'the best thing for our football team in this moment' (Falcons Wire). Sunday (Nov 15): Falcons debut vs. Kansas City, 2-of-2 on field goals (28 and 38 yards); Chris Blair recovered his fourth-quarter onside kick (AP via WYFF, Atlanta Falcons On SI). Friday (Dec 11): signed a two-year, $6 million contract extension (atlantafalcons.com; value per NFL Network's Mike Garafolo via Heavy); guarantees not published. He wears No. 39 per the official roster page and the ESPN roster API (Dec 14).",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/4372066.png",
     career: [
       { years: "2026–", team: "Atlanta Falcons", type: "NFL · signed off BAL practice squad (Nov 10)" },
@@ -2120,7 +2120,7 @@ export const NEXT_GAME = {
   date: "2026-12-20",
   kickoff: "1:00 PM ET",
   tv: "FOX",
-  note: "Week 15 road game at Washington. Atlanta (3-10) is eliminated and has lost six straight; Stefanski on Monday (Dec 14), asked about tanking: 'We are not' (Falcons Wire via Yahoo). QUARTERBACK: Andy Dalton starts again, Stefanski confirmed, and Tommy Rees keeps calling plays (AJC). Michael Penix Jr. is on IR (left shoulder AC sprain), first eligible Week 18. WASHINGTON (6-6-1) is one game behind the Giants in the NFC East with four to play and holds the tiebreaker (FOX 5 DC). Commanders health: WR Dyami Brown has a sprained knee and is likely to miss the rest of the regular season (NFL Network's Ian Rapoport via Commanders On SI); RG Sam Cosmi had an MRI on his left ankle and is expected to be limited to start the week (The Washington Post's Tashan Reed via CBS Sports); no debut date for WR Brandon Aiyuk. LINE: Commanders -5.5 at FanDuel with a 40.5 total, WAS -255 / ATL +210 (SB Nation via Yahoo, Dec 14); DraftKings was at -6 and 40.5 (CBS Sports, Dec 14). Dimers (Dec 15, 12:39 AM ET) shows -5.5 with the total up at 42.5, and its model gives Washington 68.5%. First Week 15 injury report expected Wednesday (Dec 16).",
+  note: "Week 15 road game at Washington. Atlanta (3-10) is eliminated and has lost six straight. QUARTERBACK: Andy Dalton starts again, with Jack Strand the only other quarterback on Tuesday's unofficial depth chart (atlantafalcons.com); Daniel Jones is back on the practice squad and would need another elevation to dress (Falcons Wire via Yahoo). Tommy Rees keeps calling plays (AJC). Michael Penix Jr. is on IR (left shoulder AC sprain), first eligible Week 18. WASHINGTON (6-6-1) is one game behind the Giants in the NFC East with the head-to-head tiebreaker in hand, and its division odds by DVOA jumped from 20.4% to 43.6% in Week 14 (Yahoo Sports, Dec 15). Commanders health: WR Dyami Brown (knee) is likely to miss the rest of the regular season (NFL Network's Ian Rapoport via Commanders On SI); WR Luke McCaffrey went on IR on Saturday (The Sporting News via Yahoo); WR Brandon Aiyuk is 'right on the cusp' of his debut, Dan Quinn said Monday, but his Week 15 status is uncertain (Fantasy Guru); RG Sam Cosmi had an MRI on his left ankle and is expected to be limited to start the week (The Washington Post's Tashan Reed via CBS Sports). LINE: Commanders -5.5 with the total at 42.5 at Dimers (Dec 15, 7:57 PM ET), whose model gives Washington 69.2%; StatChasers lists -5.5 and 41.5, after openers of -3.5 and 46.5 (Dec 16). First Week 15 injury report expected Wednesday (Dec 16).",
 };
 
 // =========================================
@@ -2510,17 +2510,17 @@ export const NFC_SOUTH_STANDINGS_2026 = [
 // NEWS DIGEST — refreshed daily by scheduled task
 // =========================================
 export const NEWS_DIGEST = {
-  generatedAt: "2026-12-15T09:45:00Z",
+  generatedAt: "2026-12-16T09:30:00Z",
   cover: {
-    kicker: "Stefanski: 'We are not' tanking at 3-10; Dalton starts at Washington, Rees keeps calling plays; Bijan Robinson 'never' numb to losing; Week 16 vs. Tampa Bay set for Sunday 1 PM on CBS; Atlanta slots fifth in the draft order",
-    headLine1: "Three and ten,",
-    headEm: "and not tanking.",
-    headLine3: "Stefanski keeps Dalton and his play-caller for Washington; Bijan vows he won't go numb.",
-    deck: "Monday (Dec 14): a day after the 27-13 loss at Cleveland eliminated Atlanta (3-10), Kevin Stefanski was asked point blank about tanking. 'We are not,' he said, adding: 'We are not doing our job enough on Sunday to win games' (Falcons Wire via Yahoo). Andy Dalton starts again at Washington, though Stefanski called him 'inconsistent, just like our football team was inconsistent,' and there will be no change of play-caller (AJC). Bijan Robinson had eight carries for 31 yards on Sunday; Stefanski said 'the plan is to run it more than that,' and Robinson said of the losing: 'Never, I never grow numb to losing' (AP via TSN). The Falcons have not topped 17 points in any game of the six-game skid (AP) and would pick fifth if the season ended now (Falcons Wire, before Monday's game). The league set the Week 16 home game with Tampa Bay for Sunday, Dec 27 at 1 PM ET on CBS (atlantafalcons.com). Next: at Washington (6-6-1), one game back in the NFC East, Sunday at 1 PM ET on FOX. The Commanders opened -5.5 with a 40.5 total at FanDuel, and WR Dyami Brown (knee) is likely out for the rest of the regular season (Commanders On SI).",
+    kicker: "Drake London sits at 1,123 yards, 148 from his career high, with four games left; Dalton and Strand are the only quarterbacks on the Week 15 depth chart; the No. 5 slot in the 2027 draft holds after Monday night; Aiyuk 'right on the cusp' for Washington",
+    headLine1: "Four games left,",
+    headEm: "148 yards to go.",
+    headLine3: "Drake London chases a career year while the rest of Atlanta looks toward 2027.",
+    deck: "Tuesday (Dec 15): the season is gone, but Drake London still has something to chase. After eight catches for 126 yards at Cleveland he has 72 for 1,123 and three touchdowns, 148 yards short of his 2024 career high of 1,271 (Athlon Sports). The week's unofficial depth chart has Andy Dalton first and Jack Strand second at quarterback, with Daniel Jones back on the practice squad (atlantafalcons.com, Falcons Wire via Yahoo). Monday night's result left Atlanta (3-10) fifth in the 2027 draft order (Draft Wire via Yahoo), and the week's power rankings have the Falcons between 25th and 28th (atlantafalcons.com). Next: at Washington (6-6-1), Sunday at 1 PM ET on FOX. The Commanders are 5.5-point favorites (Dimers) and may finally unveil WR Brandon Aiyuk, whom Dan Quinn called 'right on the cusp' of a return on Monday (Fantasy Guru). The first injury report of the week is expected Wednesday.",
     byline: "The Tracker Desk",
     filedFrom: "Flowery Branch",
-    photoId: "bijan",
-    stampLabel: "Tue Dec 15 · Washington week · ATL 3-10, six straight losses · Stefanski on tanking: 'We are not' · Dalton starts, Rees calls plays · Next: at WAS (6-6-1), Sun 1 PM ET, FOX · WAS -5.5",
+    photoId: "drake-london",
+    stampLabel: "Wed Dec 16 · Washington week · ATL 3-10, six straight losses · London 148 yards from a career high · Dalton QB1, Strand QB2 on the depth chart · No. 5 in the draft order · Next: at WAS (6-6-1), Sun 1 PM ET, FOX · WAS -5.5",
     // Custom cover photo. If the file at coverImageUrl 404s, the MagazineView
     // CoverImage component gracefully falls back to the photoId headshot.
     // STATUS (2026-07-20 scheduled run): cover request QUEUED, ending the two-cycle skip streak.
@@ -3279,9 +3279,13 @@ export const NEWS_DIGEST = {
     // (elimination, Sanders 30-of-33, Dalton stays QB1, London 5,000 career yards, WAS -5.5); fallback photoId moved to drake-london. Pointer unchanged.
     // STATUS (2026-12-15 cloud run): image request SKIPPED (cloud run). Kicker and deck rotated onto Washington week Tuesday (Stefanski
     // 'we are not' tanking, Dalton starts, Rees keeps play-calling, Week 16 time set); fallback photoId moved to bijan. Pointer unchanged.
+    // STATUS (2026-12-16 cloud run): image request SKIPPED (cloud run). Kicker and deck rotated onto Washington week Wednesday (London's chase of
+    // his career high, depth chart, draft order after Monday night, Aiyuk); fallback photoId moved to drake-london. Pointer unchanged.
     coverImageUrl: "/falcons-tracker/assets/cover/2026-09-25-penix-lambeau-return.jpg",
   },
   sources: [
+    "atlantafalcons.com (Dec 15)", "Falcons Wire (Yahoo, Dec 15)", "Athlon Sports (Dec 15)", "Draft Wire (Yahoo, Dec 15)", "Fantasy Guru (Dec 15)", "Yahoo Sports power rankings (Dec 15)", "Gameday Atlanta (Yahoo, Dec 15)", "StatChasers (Dec 16)",
+    "RotoBaller (Dec 12)", "ClutchPoints (Yahoo, Dec 13)", "Heavy (Dec 11)", "The Sporting News (Yahoo, Dec 12)", "AJC (Dec 9)", "ESPN roster API (Dec 16)",
     "Falcons Wire (Yahoo, Dec 14)", "AJC (Dec 14)", "AP (TSN, Dec 14)", "Heavy (Yahoo, Dec 14)", "FOX 5 Atlanta (Yahoo, Dec 14)", "Yardbarker (Dec 14)", "atlantafalcons.com (Dec 14)", "buccaneers.com (Dec 14)",
     "FOX 5 DC (Dec 14)", "Commanders On SI (Dec 14)", "CBS Sports / RotoWire (Dec 14)", "Commanders Wire (Yahoo, Dec 14)", "SB Nation (Yahoo, Dec 14)", "CBS Sports (Dec 14)", "BloggingDirty (Dec 14)", "Dimers (Dec 15)", "atlantafalcons.com roster and transactions (Dec 15)", "ESPN roster API (Dec 15)",
     "atlantafalcons.com game breakdown (Dec 13)", "atlantafalcons.com (Dec 13)", "clevelandbrowns.com (Dec 13)", "ESPN / TSN (Dec 13)", "Athlon Sports (Dec 13-14)", "Heavy (Dec 13)",
@@ -3406,99 +3410,99 @@ export const NEWS_DIGEST = {
   ],
   topics: [
     {
+      title: "Drake London is 148 yards from a career high",
+      detail: "Athlon Sports (Tuesday, Dec 15): after eight catches for 126 yards at Cleveland, London has 72 catches for 1,123 yards and three touchdowns, 148 short of his 2024 career best of 1,271 with four games left. Sunday also made him the youngest Falcons receiver to reach 5,000 career yards. Washington ranks 31st in passing yards allowed and ninth against the run.",
+      category: "general",
+      sourceUrl: "https://athlonsports.com/nfl/falcons-truths-week-15-commanders",
+      sourceLabel: "Athlon Sports",
+    },
+    {
+      title: "Depth chart: Dalton, Strand, no Daniel Jones",
+      detail: "atlantafalcons.com (Tuesday, Dec 15): the unofficial Week 15 chart lists Andy Dalton first and undrafted rookie Jack Strand second at quarterback. Daniel Jones, elevated to back up Dalton at Cleveland, went back to the practice squad after the game (Falcons Wire via Yahoo) and would need another elevation to dress. Samson Ebukam is listed behind Brandon Dorlus at end after coming off injured reserve Saturday.",
+      category: "games",
+      sourceUrl: "https://www.atlantafalcons.com/news/atlanta-falcons-week-15-depth-chart-vs-washington-commanders",
+      sourceLabel: "atlantafalcons.com",
+    },
+    {
+      title: "Still fifth in the draft order after Monday night",
+      detail: "Draft Wire via Yahoo (Tuesday, Dec 15): with Week 14 complete, Atlanta (3-10) holds the No. 5 pick behind Miami (1-12), Tennessee and the Chargers (both 2-11) and New Orleans (3-10). The Falcons also own Jacksonville's second-round pick from the Jessie Bates III trade (ClutchPoints via Yahoo).",
+      category: "draft",
+      sourceUrl: "https://sports.yahoo.com/nfl/articles/2027-nfl-draft-order-week-161013567.html",
+      sourceLabel: "Draft Wire (Yahoo)",
+    },
+    {
+      title: "Aiyuk 'right on the cusp' for Washington",
+      detail: "Fantasy Guru (Tuesday, Dec 15): Dan Quinn said Monday that WR Brandon Aiyuk is 'right on the cusp' of returning, though it is uncertain whether he debuts Sunday, and he will be on a pitch count when he does. He has not played since October 2024. The need is real: Dyami Brown (knee) is likely out for the regular season (Commanders On SI) and Luke McCaffrey went on injured reserve Saturday (The Sporting News via Yahoo).",
+      category: "injuries",
+      sourceUrl: "https://www.fantasyguru.com/commanders-brandon-aiyuk-right-on-the-cusp-of-commanders-debut-week-15-status-uncertain",
+      sourceLabel: "Fantasy Guru",
+    },
+    {
+      title: "Power rankings: 25th to 28th",
+      detail: "atlantafalcons.com roundup (Tuesday, Dec 15): Atlanta sits 25th at ESPN, 26th at FOX Sports and 28th at both The Athletic and Bleacher Report. ESPN's note: 'But the Falcons have been one of the worst offensive teams in the NFL.'",
+      category: "general",
+      sourceUrl: "https://www.atlantafalcons.com/news/week-15-nfl-power-rankings-roundup-bengals-back-on-track",
+      sourceLabel: "atlantafalcons.com",
+    },
+    {
+      title: "Commanders' division odds double",
+      detail: "Yahoo Sports (Tuesday, Dec 15): Washington (6-6-1) saw its NFC East title chances by DVOA climb from 20.4% to 43.6% in Week 14, and it has clinched the head-to-head tiebreaker over the first-place Giants. The Commanders ran for 252 yards in Sunday's 22-19 overtime win over Houston and lead the NFL in turnover margin at plus 12 (Athlon Sports).",
+      category: "games",
+      sourceUrl: "https://sports.yahoo.com/nfl/article/nfl-power-rankings-entering-week-15-nfc-north-might-be-historically-strong-but-who-wins-it-042317163.html",
+      sourceLabel: "Yahoo Sports",
+    },
+    {
+      title: "The line holds: Commanders -5.5",
+      detail: "Dimers (Tuesday, Dec 15, 7:57 PM ET): Washington remains -5.5 with the total at 42.5, and the site's model gives the Commanders 69.2%. StatChasers (Dec 16) also has -5.5, with a 41.5 total, and lists openers of -3.5 and 46.5.",
+      category: "games",
+      sourceUrl: "https://www.dimers.com/nfl/news/atlanta-falcons-vs-washington-commanders-early-prediction-nfl-week-15-2026-ac",
+      sourceLabel: "Dimers",
+    },
+    {
+      title: "Run game stalls, and it tracks with the losing",
+      detail: "Athlon Sports (Tuesday, Dec 15): Bijan Robinson has 49 yards on 23 carries over the last two games and 1,151 on the season. He has averaged 22.7 carries in Atlanta's three wins and 16.7 in its 10 losses. Stefanski on Sunday's eight-carry day: 'I think definitely the plan is to run it more than that' (AP via TSN, Dec 14). On defense, Atlanta has allowed 1,563 rushing yards and 15 rushing touchdowns.",
+      category: "general",
+      sourceUrl: "https://athlonsports.com/nfl/falcons-truths-week-15-commanders",
+      sourceLabel: "Athlon Sports",
+    },
+    {
       title: "Stefanski on tanking: 'We are not'",
-      detail: "Falcons Wire via Yahoo (Monday, Dec 14): asked point blank whether the 3-10 Falcons are tanking, Stefanski said 'We are not,' and 'We are not doing our job enough on Sunday to win games.' On the team's vision: 'When you fall short, it's real easy to say that there's not a vision. I get that part, but we're going to be resolute about this.' FOX 5 Atlanta (via Yahoo) reports Drake London called the tanking talk insulting.",
+      detail: "Falcons Wire via Yahoo (Monday, Dec 14): asked point blank whether the 3-10 Falcons are tanking, Stefanski said 'We are not,' and 'We are not doing our job enough on Sunday to win games.' Drake London called the tanking talk insulting from a competitor's point of view (FOX 5 Atlanta, paraphrased). Dalton stays the starter and Tommy Rees keeps calling plays (AJC).",
       category: "coaching",
       sourceUrl: "https://sports.yahoo.com/nfl/articles/kevin-stefanski-says-3-10-185630684.html",
       sourceLabel: "Falcons Wire (Yahoo)",
     },
     {
-      title: "Dalton starts, Rees keeps the play sheet",
-      detail: "AJC (Monday, Dec 14): Stefanski confirmed Andy Dalton starts at Washington and said there will be no play-calling change, so Tommy Rees stays in the role. 'I'd say Andy was inconsistent, just like our football team was inconsistent,' he said; 145 of Dalton's 250 yards came in the fourth quarter. Atlanta has not scored on an opening drive since Week 9. Robinson on Rees: 'I think Tommy does a great job.'",
-      category: "coaching",
-      sourceUrl: "https://www.ajc.com/sports/2026/12/falcons-browns-takeaways/",
-      sourceLabel: "AJC",
-    },
-    {
-      title: "Bijan: 'I never grow numb to losing'",
-      detail: "AP via TSN (Monday, Dec 14): after eight carries for 31 yards at Cleveland, Bijan Robinson said of the losing: 'Never, I never grow numb to losing. Can't do it. I just won't let it happen.' Stefanski on the light workload: 'I think definitely the plan is to run it more than that,' noting a 17-0 second-quarter deficit changed the script. Atlanta has not topped 17 points in any game of its six-game losing streak.",
-      category: "general",
-      sourceUrl: "https://www.tsn.ca/nfl/article/robinson-vows-he-will-never-grow-numb-to-losing-but-thats-a-big-challenge-for-falcons-fans/",
-      sourceLabel: "TSN (AP)",
-    },
-    {
       title: "Week 16 vs. Tampa Bay: Sunday, 1 PM, CBS",
-      detail: "atlantafalcons.com (Monday, Dec 14): the league set the Falcons-Buccaneers game for Sunday, Dec 27 at 1 PM ET at Mercedes-Benz Stadium on CBS. It had been listed as TBD and was one of four candidates for a Saturday, Dec 26 slot (buccaneers.com).",
+      detail: "atlantafalcons.com (Monday, Dec 14): the league set the Falcons-Buccaneers game for Sunday, Dec 27 at 1 PM ET at Mercedes-Benz Stadium on CBS. It had been a candidate for a Saturday, Dec 26 slot (buccaneers.com). Tampa Bay (5-8) trails Carolina (7-6) by two games.",
       category: "games",
       sourceUrl: "https://www.atlantafalcons.com/news/league-updates-falcons-buccaneers-week-16-game-time-and-date",
       sourceLabel: "atlantafalcons.com",
     },
     {
-      title: "Commanders lose Dyami Brown; Cosmi has MRI",
-      detail: "Commanders On SI (Monday, Dec 14): WR Dyami Brown sprained his knee against Houston and is likely to miss the rest of the regular season, per NFL Network's Ian Rapoport. RG Sam Cosmi had an MRI on his left ankle and is expected to be limited to start the week (The Washington Post's Tashan Reed via CBS Sports). Dan Quinn said Brandon Aiyuk is 'a lot closer than we were three weeks ago' but gave no debut date.",
-      category: "injuries",
-      sourceUrl: "https://www.si.com/nfl/commanders/onsi/commanders-dyami-brown-injury-week-15",
-      sourceLabel: "Commanders On SI",
-    },
-    {
-      title: "Washington has plenty to play for",
-      detail: "FOX 5 DC (Monday, Dec 14): the Commanders (6-6-1) are one game behind the Giants in the NFC East with four to play and hold the tiebreaker. Quinn: 'Our backs are against the wall.' In Sunday's 22-19 overtime win over Houston, Jayden Daniels went 12-of-17 for 79 yards and a TD and ran for 75 more (Commanders Wire via Yahoo).",
-      category: "games",
-      sourceUrl: "https://www.fox5dc.com/news/washington-commanders-keep-playoff-hopes-alive-overtime-win-focus-shifts-atlanta-falcons",
-      sourceLabel: "FOX 5 DC",
-    },
-    {
-      title: "The line: Commanders -5.5, total moving",
-      detail: "SB Nation via Yahoo (Monday, Dec 14): FanDuel opened Washington -5.5 with a 40.5 total, Commanders -255 and Falcons +210; CBS Sports had DraftKings at -6. By early Tuesday Dimers listed -5.5 with the total at 42.5, and its model gives Washington 68.5%.",
-      category: "games",
-      sourceUrl: "https://sports.yahoo.com/betting/articles/commanders-vs-falcons-odds-opening-110000944.html",
-      sourceLabel: "SB Nation (Yahoo)",
-    },
-    {
-      title: "Atlanta sits fifth in the 2027 draft order",
-      detail: "Falcons Wire via Yahoo (Monday, Dec 14, before the Monday night game): the Falcons would pick No. 5 if the season ended now, behind Miami (1-12), the Chargers and Titans (both 2-11) and New Orleans (3-10). They moved up from sixth over the weekend (BloggingDirty).",
-      category: "draft",
-      sourceUrl: "https://sports.yahoo.com/nfl/articles/where-falcons-pick-2027-nfl-113049916.html",
-      sourceLabel: "Falcons Wire (Yahoo)",
-    },
-    {
-      title: "Brian Robinson Jr. expected back this season",
-      detail: "AP via TSN (Monday, Dec 14): RB Brian Robinson Jr., on injured reserve since Nov 7 with a hamstring injury, was held out when first eligible to return, but Stefanski expects him back this season. Khalil Herbert and Jam Miller are the backs behind Bijan Robinson for now.",
-      category: "injuries",
-      sourceUrl: "https://www.tsn.ca/nfl/article/robinson-vows-he-will-never-grow-numb-to-losing-but-thats-a-big-challenge-for-falcons-fans/",
-      sourceLabel: "TSN (AP)",
-    },
-    {
-      title: "Browns 27, Falcons 13",
-      detail: "AP / ESPN via TSN and clevelandbrowns.com (Sunday, Dec 13): Cleveland scored on Raheim Sanders runs of 33 and 3 yards, led 17-6 at the half and 24-6 after three. Atlanta finished with 96 total yards and 7:40 of possession to the Browns' 255 yards (atlantafalcons.com). The Falcons' scores came on Drake London's 16-yard catch (PAT blocked) and a 1-yard catch by Bijan Robinson with 1:57 left. Atlanta has lost six straight.",
+      title: "Browns 27, Falcons 13, and eliminated",
+      detail: "atlantafalcons.com and AP (Sunday, Dec 13): the loss at Cleveland, with Carolina's win over New Orleans, made it nine straight seasons without the playoffs. The Browns out-gained Atlanta 255-96 by halftime and held the ball for 41:58 in all. Shedeur Sanders went 30-of-33 for 235 yards, and Raheim Sanders ran for 107 yards and two scores (Gameday Atlanta via Yahoo, Athlon). Chris Lindstrom: 'It's been nine years, and that's not good enough.'",
       category: "games",
       sourceUrl: "https://www.atlantafalcons.com/news/game-breakdown-falcons-browns-score-takeaways-analysis",
       sourceLabel: "atlantafalcons.com",
     },
     {
-      title: "Eliminated: 'It's not good enough'",
-      detail: "atlantafalcons.com (Sunday, Dec 13): the loss, with Carolina's win over New Orleans, mathematically eliminated Atlanta, its ninth straight season without the playoffs. Chris Lindstrom: 'It's been nine years, and that's not good enough.' A.J. Terrell: 'This city deserves championships. Super Bowls.' Per ESPN (via TSN), only the Jets have a longer active drought (15 seasons).",
-      category: "general",
-      sourceUrl: "https://www.atlantafalcons.com/news/not-good-enough-falcons-mathematically-eliminated-from-playoff-contention",
-      sourceLabel: "atlantafalcons.com",
-    },
-    {
-      title: "Panthers 52, Saints 35; Bucs win at the gun",
-      detail: "panthers.com and FanSided via Yahoo (Sunday, Dec 13): Carolina (7-6) beat New Orleans 52-35 to stay atop the NFC South, and Tampa Bay (5-8) won 33-32 at Baltimore on a last-second touchdown, keeping the gap at two games with four to play. New Orleans (3-10) was also eliminated. Atlanta and New Orleans share last place at 3-10.",
-      category: "games",
-      sourceUrl: "https://www.panthers.com/news/rapid-reactions-panthers-hold-off-saints-to-pad-division-lead-chuba-hubbard-jonathon-brooks-tommy-tremble-nfc-south",
-      sourceLabel: "panthers.com",
-    },
-    {
-      title: "Jake Moody signs two-year extension",
-      detail: "atlantafalcons.com (Friday, Dec 11): Atlanta signed K Jake Moody to a two-year contract extension. Signed off Baltimore's practice squad in November after Nick Folk's release, he was 3-of-3 on field goals and 4-of-4 on extra points in three games at the time. Terms were not published. Two days later at Cleveland he had an extra point blocked and missed from 33 yards (AP).",
+      title: "Pelissero: 'All QB options' open for 2027",
+      detail: "RotoBaller, citing Tom Pelissero (Saturday, Dec 12): the Falcons have made no decision on Michael Penix Jr.'s future, and 'all QB options are on the table as Atlanta's new regime moves to the next stage of its rebuild.' The deadline on Penix's fifth-year option is in early May (Pelissero via ClutchPoints). In 10 appearances this season Penix has 1,905 yards, 10 touchdowns and 10 interceptions.",
       category: "contracts",
-      sourceUrl: "https://www.atlantafalcons.com/news/falcons-sign-k-jake-moody-to-2-year-contract-extension",
-      sourceLabel: "atlantafalcons.com",
+      sourceUrl: "https://www.rotoballer.com/player-news/the-falcons-havent-made-any-decisions-about-michael-penix-jr-s-future-but-all-options-are/2019473",
+      sourceLabel: "RotoBaller",
     },
     {
-      title: "Penix aims for the finale",
-      detail: "BloggingDirty (Saturday, Dec 12): Penix, on IR with a sprained AC joint in his throwing shoulder, told the AJC's Daniel Flick he may be able to start throwing next week and wants to play in the Week 18 finale at Carolina. Stefanski said Wednesday: 'But he'll be ready to roll for the last week of the season.'",
+      title: "Moody's extension: two years, $6 million",
+      detail: "NFL Network's Mike Garafolo via Heavy (Friday, Dec 11): K Jake Moody's two-year extension is worth $6 million; guarantees were not reported. He was 3-of-3 on field goals and 4-of-4 on extra points in three games when he signed (atlantafalcons.com), then had an extra point blocked and missed from 33 yards at Cleveland (AP).",
+      category: "contracts",
+      sourceUrl: "https://heavy.com/sports/nfl/baltimore-ravens/former-kicker-jake-moody-new-contract/",
+      sourceLabel: "Heavy",
+    },
+    {
+      title: "On the mend: Penix and Brian Robinson Jr.",
+      detail: "BloggingDirty (Saturday, Dec 12): Penix, on IR with a sprained AC joint in his throwing shoulder, told the AJC's Daniel Flick he wants to play in the Jan 10 finale at Carolina and may be able to start throwing this week. Stefanski also expects RB Brian Robinson Jr. (hamstring, on IR since Nov 7) back this season (AP via TSN, Dec 14).",
       category: "injuries",
       sourceUrl: "https://bloggingdirty.com/falcons-news-roundup-penix-might-return-tommy-rees-new-opportunity-and-more-01m9gkrhnmnb",
       sourceLabel: "BloggingDirty",
@@ -3507,7 +3511,7 @@ export const NEWS_DIGEST = {
 };
 
 export const INTERVIEWS = {
-  generatedAt: "2026-12-15T09:45:00Z",
+  generatedAt: "2026-12-16T09:30:00Z",
   windowLabel: "Washington Week · Dec 14 → Dec 20",
   sessions: [
     {
