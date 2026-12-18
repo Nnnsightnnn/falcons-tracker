@@ -489,7 +489,7 @@ export const PLAYERS = [
     stats: { tackles: 52, solo: 28, tfl: 9, sacks: 8.5, qb_hits: 14 },
     form: 8.4,
     status: "questionable",
-    injuryNote: "Breakout 2025 · 8.5 sacks. Wednesday (Dec 16), first Week 15 report (atlantafalcons.com): did not practice (illness).",
+    injuryNote: "Breakout 2025 · 8.5 sacks. Wednesday (Dec 16), first Week 15 report (atlantafalcons.com): did not practice (illness). Thursday (Dec 17): limited, one of 13 Falcons listed as limited (atlantafalcons.com).",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/4427090.png",
     contract: { years: 4, total: 4800000, guaranteed: 1900000, apy: 1200000, throughYear: 2027, cap2026: 1100000 },
     career: [{ years: "2024–", team: "Atlanta Falcons", type: "NFL" }],
@@ -2120,7 +2120,7 @@ export const NEXT_GAME = {
   date: "2026-12-20",
   kickoff: "1:00 PM ET",
   tv: "FOX",
-  note: "Week 15 road game at Washington. Atlanta (3-10) is eliminated and has lost six straight. QUARTERBACK: Andy Dalton starts and Daniel Jones is the backup, Kevin Stefanski said Wednesday (Falcons Wire via Yahoo); Jones is on the practice squad, so he must be elevated or signed to dress. FALCONS REPORT (Wednesday, Dec 16, atlantafalcons.com): did not practice, DB Billy Bowman Jr. (hamstring), DL Brandon Dorlus (illness) and DE Za'Darius Smith (rest); limited, TE Kyle Pitts (foot), DL Gervon Dexter (knee), CB C.J. Henderson (knee), DL LaCale London (hip), WR Beaux Collins (concussion) and RB Brian Robinson Jr. (hamstring), whose 21-day return window from IR opened Wednesday. Michael Penix Jr. is on IR (left shoulder), first eligible Week 18. WASHINGTON (6-6-1) had 13 players on its Wednesday list (Commanders On SI): QB Jayden Daniels (left elbow) was full; WR Antonio Williams (knee) was limited 15 days after meniscus surgery; RG Sam Cosmi (ankle, knee), DE Charles Omenihu (calf) and RB Rachaad White (illness) were among those who sat. WR Dyami Brown (knee) is ruled out. Dan Quinn expects to have a good sense on Williams and WR Brandon Aiyuk by Friday (Athlon Sports). LINE: Commanders -5.5 with the total at 40.5 at FanDuel (SI Betting, Dec 15). Final injury reports are due Friday (Dec 18).",
+  note: "Week 15 road game at Washington. Atlanta (3-10) is eliminated and has lost six straight. QUARTERBACK: Andy Dalton starts and Daniel Jones is the backup, Kevin Stefanski said Wednesday (Falcons Wire via Yahoo); Jones is on the practice squad, so he must be elevated or signed to dress. FALCONS REPORT (Wednesday, Dec 16, atlantafalcons.com): did not practice, DB Billy Bowman Jr. (hamstring), DL Brandon Dorlus (illness) and DE Za'Darius Smith (rest); limited, TE Kyle Pitts (foot), DL Gervon Dexter (knee), CB C.J. Henderson (knee), DL LaCale London (hip), WR Beaux Collins (concussion) and RB Brian Robinson Jr. (hamstring), whose 21-day return window from IR opened Wednesday. THURSDAY (Dec 17, atlantafalcons.com): 13 Falcons were limited, including four defensive linemen, Gervon Dexter, Brandon Dorlus (back from Wednesday's DNP), Zach Harrison and LaCale London. Michael Penix Jr. is on IR (left shoulder), first eligible Week 18. WASHINGTON (6-6-1): QB Jayden Daniels (left elbow) and RB Rachaad White were full; WR Antonio Williams (knee) had a planned day off Thursday after a limited Wednesday; RG Sam Cosmi (ankle, knee), DE Charles Omenihu (calf) and WR Dyami Brown (knee) did not practice; WR Brandon Aiyuk did some individual drills and could debut (ClutchPoints via Yahoo, Dec 18). LINE: Commanders -5.5, moneyline -260 / +215, total 41.5 at FanDuel (FanDuel Research, as of Dec 17). Final injury reports are due Friday (Dec 18).",
 };
 
 // =========================================
@@ -2510,17 +2510,17 @@ export const NFC_SOUTH_STANDINGS_2026 = [
 // NEWS DIGEST — refreshed daily by scheduled task
 // =========================================
 export const NEWS_DIGEST = {
-  generatedAt: "2026-12-17T09:31:07Z",
+  generatedAt: "2026-12-18T09:45:00Z",
   cover: {
-    kicker: "Brian Robinson Jr. returns to practice as Atlanta prepares to face Washington, his former team; Stefanski: 'I would say Daniel is the backup'; Pitts, Dexter and Henderson limited; Washington's Antonio Williams back on the field",
-    headLine1: "Robinson returns,",
-    headEm: "and Washington is next.",
-    headLine3: "The Falcons open a 21-day window for Brian Robinson Jr. in the week they visit his old team.",
-    deck: "Wednesday (Dec 16): the Falcons designated RB Brian Robinson Jr. (hamstring) to return from injured reserve, and he was limited in his first practice since early November (atlantafalcons.com). Whether he is activated in time for Sunday is not known. Kevin Stefanski kept Andy Dalton as the starter, named Daniel Jones the backup and said of a quarterback competition, 'I don't think it's fair to speculate' (Falcons Wire via Yahoo). Billy Bowman Jr. (hamstring) and Brandon Dorlus (illness) did not practice; Kyle Pitts (foot), Gervon Dexter (knee) and C.J. Henderson (knee) were limited. Washington got WR Antonio Williams back on a limited basis 15 days after knee surgery and had Jayden Daniels as a full participant (Commanders On SI). Next: at Washington (6-6-1), Sunday at 1 PM ET on FOX, with the Commanders favored by 5.5 (SI Betting).",
+    kicker: "Tommy Rees on Michael Penix Jr.: 'It's my job to get that out of him'; 13 Falcons limited Thursday, Dorlus back on the field; Antonio Williams sits for Washington and Brandon Aiyuk nears a debut; total up to 41.5",
+    headLine1: "Rees takes it on himself,",
+    headEm: "three days from Washington.",
+    headLine3: "The offensive coordinator says getting Penix's best is his job, as the Falcons finish their Thursday work for the Commanders.",
+    deck: "Thursday (Dec 17): at the coordinators' weekly availability, Tommy Rees said Michael Penix Jr. has 'played at a high level, so you know it's in him,' adding, 'It's my job to get that out of him,' and that the offense 'starts with me and ends with me' (ESPN's Marc Raimondi on X, via Wire Report). He called Corey Levin's three false starts at Cleveland frustrating. Atlanta listed 13 players as limited, among them defensive linemen Gervon Dexter, Brandon Dorlus, Zach Harrison and LaCale London (atlantafalcons.com); Dorlus had missed Wednesday with an illness. Washington held WR Antonio Williams out in a planned rest day, kept Sam Cosmi and Charles Omenihu out of practice and had Brandon Aiyuk in individual drills (ClutchPoints via Yahoo). Next: at Washington (6-6-1), Sunday at 1 PM ET on FOX; Commanders -5.5, total 41.5 (FanDuel Research). Final reports come Friday.",
     byline: "The Tracker Desk",
     filedFrom: "Flowery Branch",
-    photoId: "brian-robinson",
-    stampLabel: "Thu Dec 17 · Washington week · ATL 3-10, six straight losses · Brian Robinson Jr.'s return window open · Dalton QB1, Jones the backup · Pitts, Dexter, Henderson limited · Next: at WAS (6-6-1), Sun 1 PM ET, FOX · WAS -5.5",
+    photoId: "andy-dalton",
+    stampLabel: "Fri Dec 18 · Washington week · ATL 3-10, six straight losses · Rees: 'It's my job' on Penix · 13 limited Thursday · Dalton QB1, Jones the backup · Next: at WAS (6-6-1), Sun 1 PM ET, FOX · WAS -5.5, total 41.5",
     // Custom cover photo. If the file at coverImageUrl 404s, the MagazineView
     // CoverImage component gracefully falls back to the photoId headshot.
     // STATUS (2026-07-20 scheduled run): cover request QUEUED, ending the two-cycle skip streak.
@@ -3283,9 +3283,12 @@ export const NEWS_DIGEST = {
     // his career high, depth chart, draft order after Monday night, Aiyuk); fallback photoId moved to drake-london. Pointer unchanged.
     // STATUS (2026-12-17 cloud run): image request SKIPPED (cloud run). Kicker and deck rotated onto Washington week Thursday (Brian Robinson Jr.
     // designated to return, Jones named backup, first Week 15 report); fallback photoId moved to brian-robinson. Pointer unchanged.
+    // STATUS (2026-12-18 cloud run): image request SKIPPED (cloud run). Kicker and deck rotated onto Washington week Friday (Rees on Penix,
+    // Thursday report, Washington's Williams and Aiyuk, total 41.5); fallback photoId moved to andy-dalton. Pointer unchanged.
     coverImageUrl: "/falcons-tracker/assets/cover/2026-09-25-penix-lambeau-return.jpg",
   },
   sources: [
+    "atlantafalcons.com (Dec 17)", "Wire Report / Marc Raimondi on X (Dec 17)", "ClutchPoints (Yahoo, Dec 18)", "FanDuel Research (Dec 15-17)", "Doc's Sports (Dec 15)",
     "atlantafalcons.com (Dec 16)", "Falcons Wire (Yahoo, Dec 16)", "Commanders On SI (Dec 16)", "Athlon Sports (Dec 16)", "Pro Football Rumors (Dec 16)", "ClutchPoints (Dec 16)", "Heavy (Dec 16)", "SI Betting (Dec 15)", "Yardbarker (Dec 15)", "ESPN roster API (Dec 17)",
     "atlantafalcons.com (Dec 15)", "Falcons Wire (Yahoo, Dec 15)", "Athlon Sports (Dec 15)", "Draft Wire (Yahoo, Dec 15)", "Fantasy Guru (Dec 15)", "Yahoo Sports power rankings (Dec 15)", "Gameday Atlanta (Yahoo, Dec 15)", "StatChasers (Dec 16)",
     "RotoBaller (Dec 12)", "ClutchPoints (Yahoo, Dec 13)", "Heavy (Dec 11)", "The Sporting News (Yahoo, Dec 12)", "AJC (Dec 9)", "ESPN roster API (Dec 16)",
@@ -3413,6 +3416,34 @@ export const NEWS_DIGEST = {
   ],
   topics: [
     {
+      title: "Rees on Penix: 'It's my job to get that out of him'",
+      detail: "Thursday (Dec 17), coordinators' availability: Tommy Rees said Michael Penix Jr. has 'played at a high level, so you know it's in him,' and put the onus on himself: 'It's my job to get that out of him.' He also said the offense 'starts with me and ends with me' (ESPN's Marc Raimondi on X, via Wire Report). Penix is on IR with a left shoulder injury and first eligible for the Jan 10 finale.",
+      category: "coaching",
+      sourceUrl: "https://wire.report/article/falcons-oc-tommy-rees-says-it-is-his-job-to-get-high-level-p-2026-12-17",
+      sourceLabel: "Wire Report",
+    },
+    {
+      title: "Thursday report: 13 limited, Dorlus back",
+      detail: "atlantafalcons.com (Thursday, Dec 17): 13 Falcons were limited in practice, including four defensive linemen, Gervon Dexter, Brandon Dorlus, Zach Harrison and LaCale London. Dorlus had missed Wednesday with an illness. Final game designations come Friday.",
+      category: "injuries",
+      sourceUrl: "https://www.atlantafalcons.com/news/falcons-injury-report-13-players-limited-defensive-line-week-15-commanders",
+      sourceLabel: "atlantafalcons.com",
+    },
+    {
+      title: "Washington: Williams rests, Aiyuk edges toward a debut",
+      detail: "ClutchPoints via Yahoo (Friday, Dec 18): WR Antonio Williams (knee) had a planned day off Thursday after a limited Wednesday, and WR Brandon Aiyuk, signed after the 49ers released him Nov. 23, worked in individual drills and could make his Commanders debut. RG Sam Cosmi, DE Charles Omenihu and WR Dyami Brown did not practice; Jayden Daniels and Rachaad White were full.",
+      category: "injuries",
+      sourceUrl: "https://sports.yahoo.com/nfl/articles/commanders-antonio-williams-downgraded-injury-040930261.html",
+      sourceLabel: "ClutchPoints (Yahoo)",
+    },
+    {
+      title: "Rees on Levin's false starts: 'frustrating'",
+      detail: "Thursday (Dec 17): Rees called Corey Levin's three false starts at Cleveland frustrating and noted they came on 'critical downs' (Raimondi on X, via Wire Report). Levin said officials had warned him about his head movement before the snap.",
+      category: "general",
+      sourceUrl: "https://wire.report/article/falcons-oc-tommy-rees-calls-levin-false-starts-frustrating-2026-12-17",
+      sourceLabel: "Wire Report",
+    },
+    {
       title: "Brian Robinson Jr.'s window opens, with Washington next",
       detail: "atlantafalcons.com (Wednesday, Dec 16): the Falcons designated RB Brian Robinson Jr. (hamstring) to return from injured reserve, and he was limited in practice. He has missed the last seven games (Pro Football Rumors). Atlanta has 21 days to activate him or his season is over, and it is unclear whether he can play Sunday against the Commanders, his former team. He has 211 rushing yards on 53 carries this season (Heavy).",
       category: "injuries",
@@ -3427,32 +3458,11 @@ export const NEWS_DIGEST = {
       sourceLabel: "Falcons Wire (Yahoo)",
     },
     {
-      title: "First injury report: Bowman and Dorlus sit",
-      detail: "atlantafalcons.com (Wednesday, Dec 16): DB Billy Bowman Jr. (hamstring), DL Brandon Dorlus (illness) and DE Za'Darius Smith (rest) did not practice. TE Kyle Pitts (foot), DL Gervon Dexter (knee), CB C.J. Henderson (knee), DL LaCale London (hip) and WR Beaux Collins (concussion) were limited. London and Collins both missed the Cleveland game. Sydney Brown and Cameron Williams are off the report.",
-      category: "injuries",
-      sourceUrl: "https://www.atlantafalcons.com/news/falcons-injury-report-brian-robinson-jr-kyle-pitts",
-      sourceLabel: "atlantafalcons.com",
-    },
-    {
-      title: "Washington's side: Williams back, Cosmi out of practice",
-      detail: "Commanders On SI (Wednesday, Dec 16): WR Antonio Williams (knee) was limited 15 days after meniscus surgery, and Jayden Daniels (left elbow) was the only full participant on a 13-man list. RG Sam Cosmi (ankle, knee) and DE Charles Omenihu (calf) did not practice; Dan Quinn called Omenihu 'a long shot' for Sunday. WR Dyami Brown (knee) is out. Quinn expects clarity on Williams and Brandon Aiyuk by Friday (Athlon Sports).",
-      category: "injuries",
-      sourceUrl: "https://www.si.com/nfl/commanders/onsi/commanders-falcons-wednesday-injury-report-week-15",
-      sourceLabel: "Commanders On SI",
-    },
-    {
       title: "Insiders split on Stefanski's job security",
       detail: "ClutchPoints (Wednesday, Dec 16): ESPN's Jeremy Fowler listed Atlanta among the teams drawing talk around the league, but said, 'I'd be surprised if Kevin Stefanski was a one-and-done.' Josina Anderson was less sure, writing that his long-term picture is 'not currently safe' (Heavy, Dec 16). No outlet has reported that the Falcons are planning a change.",
       category: "coaching",
       sourceUrl: "https://clutchpoints.com/nfl/atlanta-falcons/falcons-rumors-nfl-insiders-are-just-asking-questions-about-kevin-stefanski-being-1-and-done-after-disastrous-season",
       sourceLabel: "ClutchPoints",
-    },
-    {
-      title: "Near the bottom of two more rankings",
-      detail: "Falcons Wire via Yahoo (Wednesday, Dec 16): CBS Sports ranks Andy Dalton ahead of only Miami's Kyle McCord among starting quarterbacks, and NFL.com's power rankings have Atlanta second to last, above only the Eagles. Other outlets were kinder on Tuesday, placing the Falcons between 25th and 28th (atlantafalcons.com).",
-      category: "general",
-      sourceUrl: "https://sports.yahoo.com/nfl/articles/falcons-veteran-andy-dalton-near-233026513.html",
-      sourceLabel: "Falcons Wire (Yahoo)",
     },
     {
       title: "Bijan Robinson wants the ball more",
@@ -3462,11 +3472,11 @@ export const NEWS_DIGEST = {
       sourceLabel: "Yardbarker",
     },
     {
-      title: "The line: Commanders -5.5, total down to 40.5",
-      detail: "SI Betting (Tuesday, Dec 15): FanDuel has Washington -5.5 and -255 on the moneyline, Atlanta +210, with the total at 40.5. SI's pick is the Commanders to cover. The Falcons are 0-6 against the spread in their last six games.",
+      title: "The line: Commanders -5.5, total back up to 41.5",
+      detail: "FanDuel Research (odds as of Thursday, Dec 17): Washington -5.5, -260 on the moneyline, Atlanta +215, total 41.5, up from 40.5 earlier in the week (SI Betting). numberFire gives the Commanders a 67.4% chance to win; Atlanta is 3-10 against the spread. Doc's Sports is on the other side: 'Take the Falcons +5.5.'",
       category: "games",
-      sourceUrl: "https://www.si.com/betting/falcons-vs-commanders-prediction-odds-spread-injuries-trends-for-nfl-week-15-01m9ts6fmt3m",
-      sourceLabel: "SI Betting",
+      sourceUrl: "https://fanduel.com/research/commanders-vs-falcons-predictions-odds-picks-best-bets-for-nfl-week-15-2026",
+      sourceLabel: "FanDuel Research",
     },
     {
       title: "Drake London is 148 yards from a career high",
@@ -3483,13 +3493,6 @@ export const NEWS_DIGEST = {
       sourceLabel: "Draft Wire (Yahoo)",
     },
     {
-      title: "Commanders' division odds double",
-      detail: "Yahoo Sports (Tuesday, Dec 15): Washington (6-6-1) saw its NFC East title chances by DVOA climb from 20.4% to 43.6% in Week 14, and it has clinched the head-to-head tiebreaker over the first-place Giants. The Commanders ran for 252 yards in Sunday's 22-19 overtime win over Houston and lead the NFL in turnover margin at plus 12 (Athlon Sports).",
-      category: "games",
-      sourceUrl: "https://sports.yahoo.com/nfl/article/nfl-power-rankings-entering-week-15-nfc-north-might-be-historically-strong-but-who-wins-it-042317163.html",
-      sourceLabel: "Yahoo Sports",
-    },
-    {
       title: "Week 16 vs. Tampa Bay: Sunday, 1 PM, CBS",
       detail: "atlantafalcons.com (Monday, Dec 14): the league set the Falcons-Buccaneers game for Sunday, Dec 27 at 1 PM ET at Mercedes-Benz Stadium on CBS. It had been a candidate for a Saturday, Dec 26 slot (buccaneers.com). Tampa Bay (5-8) trails Carolina (7-6) by two games.",
       category: "games",
@@ -3504,7 +3507,7 @@ export const NEWS_DIGEST = {
       sourceLabel: "atlantafalcons.com",
     },
     {
-      title: "Pelissero: 'All QB options' open for 2027",
+      title: "Pelissero: 'All QB options' open for 2027 (Dec 12)",
       detail: "RotoBaller, citing Tom Pelissero (Saturday, Dec 12): the Falcons have made no decision on Michael Penix Jr.'s future, and 'all QB options are on the table as Atlanta's new regime moves to the next stage of its rebuild.' The deadline on Penix's fifth-year option is in early May (Pelissero via ClutchPoints). Penix told the AJC's Daniel Flick he hopes to play in the Jan 10 finale at Carolina (BloggingDirty). In 10 appearances this season Penix has 1,905 yards, 10 touchdowns and 10 interceptions.",
       category: "contracts",
       sourceUrl: "https://www.rotoballer.com/player-news/the-falcons-havent-made-any-decisions-about-michael-penix-jr-s-future-but-all-options-are/2019473",
@@ -3514,9 +3517,27 @@ export const NEWS_DIGEST = {
 };
 
 export const INTERVIEWS = {
-  generatedAt: "2026-12-17T09:31:07Z",
+  generatedAt: "2026-12-18T09:45:00Z",
   windowLabel: "Washington Week · Dec 14 → Dec 20",
   sessions: [
+    {
+      id: "rees-2026-12-17",
+      speaker: "Tommy Rees",
+      role: "Offensive Coordinator",
+      date: "2026-12-17",
+      venue: "IBM Performance Field · Flowery Branch",
+      session: "Week 15 at Washington · Coordinators' Availability",
+      sourceUrl: "https://wire.report/article/falcons-oc-tommy-rees-says-it-is-his-job-to-get-high-level-p-2026-12-17",
+      summary: "At the coordinators' Thursday availability, Rees took ownership of the offense's struggles and of Michael Penix Jr.'s development, saying the talent is there and drawing it out is on him. He also addressed the false starts that hurt Atlanta at Cleveland. Quotes via ESPN's Marc Raimondi on X, as compiled by Wire Report.",
+      pullQuote: "It's my job to get that out of him.",
+      bullets: [
+        "On Penix: he has 'played at a high level, so you know it's in him'",
+        "On developing Penix: 'I would just fall back on, it's our job to get that out of him'",
+        "On the offense's play: it 'starts with me and ends with me'",
+        "Called Corey Levin's three false starts at Cleveland frustrating, noting they came on 'critical downs'",
+      ],
+      topics: ["commanders-week", "week-15", "penix", "rees", "levin", "false-starts"],
+    },
     {
       id: "stefanski-2026-12-16",
       speaker: "Kevin Stefanski",
@@ -3611,24 +3632,6 @@ export const INTERVIEWS = {
         "On scheme familiarity: 'there's inside knowledge on both sides,' adding, 'I don't think it factors into the game plan, that type of thing' (The Spun via PFT)",
       ],
       topics: ["browns-week", "week-14", "penix", "shoulder", "dalton", "daniel-jones", "cleveland"],
-    },
-    {
-      id: "stefanski-2026-12-06",
-      speaker: "Kevin Stefanski",
-      role: "Head Coach",
-      date: "2026-12-06",
-      venue: "Mercedes-Benz Stadium · Atlanta",
-      session: "Week 13 vs. Detroit · Postgame Press Conference",
-      sourceUrl: "https://www.espn.com/nfl/story/_/id/50704717/falcons-quarterback-michael-penix-suffers-shoulder-injury",
-      summary: "After a 20-12 loss that sealed a ninth straight losing season, Stefanski said Michael Penix Jr. needs an MRI on his throwing shoulder and would not guess at a timeline. He credited Andy Dalton's relief work and said Dalton starts at Cleveland if Penix is out. Quotes via ESPN and Newsweek (AOL).",
-      pullQuote: "We'll get an MRI on that, and I'll know more once we have those results.",
-      bullets: [
-        "On Penix: 'I don't have many more details other than throwing shoulder, but you've got to get imaging on that' (ESPN)",
-        "Said it would be unfair to speculate how long Penix might be out (ESPN)",
-        "On Dalton, 23-of-40 for 253 yards in relief: 'Not surprised that [Dalton] was able to operate at a high level' (ESPN)",
-        "Said Dalton starts at Cleveland if Penix cannot play, with Jack Strand as the backup (ESPN, Heavy)",
-      ],
-      topics: ["lions", "week-13", "postgame", "penix", "shoulder", "dalton"],
     },
   ],
 };
