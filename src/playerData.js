@@ -116,8 +116,8 @@ export const PLAYERS = [
     acquired: "fa-2026-1yr",
     stats: { rushYds: 499, rushTDs: 4, rushAttempts: 125 },
     form: 7.4,
-    status: "ir",
-    injuryNote: "Hamstring. Limited on the first Week 7 injury report (Wednesday, Oct 21, atlantafalcons.com). Did not practice Thursday (Oct 22), a downgrade from limited (49ers Webzone, official report). Friday (Oct 23), final Week 7 report (atlantafalcons.com): did not practice and ruled OUT vs. San Francisco; Khalil Herbert elevated from the practice squad as the backup back. Status kept at questionable because the tracker schema has no single-game 'out' value. Wednesday (Oct 28), first Week 8 report (buccaneers.com, Falcons Wire): did not practice (hamstring). Thursday (Oct 29, atlantafalcons.com): did not practice (hamstring), his second straight missed practice; the team said it puts his availability for Sunday in question. Friday (Oct 30), final Week 8 report (atlantafalcons.com): did not practice for a third straight day and ruled OUT vs. Tampa Bay (hamstring), his second straight missed game. Wednesday (Nov 4), estimated Week 9 report after a walkthrough on arrival in Madrid (atlantafalcons.com): limited (hamstring). Thursday (Nov 5), first full practice in Madrid (atlantafalcons.com official report): limited (hamstring) again; no game designation until Friday's final report. Friday (Nov 6), final Week 9 report (atlantafalcons.com): limited (hamstring) for a third straight day and ruled OUT vs. Cincinnati, a downgrade that means he misses a third straight game (atlantafalcons.com, ClutchPoints and Falcons Wire via Yahoo). Falcons Wire expects Khalil Herbert to be elevated again; not confirmed at publish. Saturday (Nov 7): placed on injured reserve with the hamstring injury after being ruled out of the Madrid game, so he must miss at least four games; Khalil Herbert was signed from the practice squad to replace him on the 53 (atlantafalcons.com, NFL Trade Rumors, Atlanta Falcons On SI via Yahoo, Nov 7). Monday (Dec 14): still on injured reserve after being held out when first eligible to return; Stefanski expects him back this season (AP via TSN). Wednesday (Dec 16), first Week 15 report (atlantafalcons.com): DESIGNATED TO RETURN from injured reserve, opening his 21-day practice window, and limited (hamstring) in his first practice since November. The team must activate him before the window closes or his season is over; no activation date has been given. Next up is Washington, his former team. Friday (Dec 18), final Week 15 report (Falcons Wire via Yahoo; Atlanta Falcons On SI): limited (hamstring) and listed QUESTIONABLE, though he is still on injured reserve and must be activated by Saturday afternoon to play (Athlon Sports). Stefanski: 'I know he wants to go, but we will see how the weekend goes before making a final decision,' and 'So good to see him practice this week. Like any injury, you want to see how he responds' (Athlon Sports; Atlanta Falcons On SI).",
+    status: "active",
+    injuryNote: "Activated from injured reserve Saturday (Dec 19) and carries no game designation for Washington, his former team (atlantafalcons.com; Falcons Wire via Yahoo). ESPN's Marc Raimondi noted Atlanta averaged 149.5 rushing yards per game over the first six games with a healthy Robinson and 99.3 since (Heavy, Dec 19). HISTORY: Hamstring. Limited on the first Week 7 injury report (Wednesday, Oct 21, atlantafalcons.com). Did not practice Thursday (Oct 22), a downgrade from limited (49ers Webzone, official report). Friday (Oct 23), final Week 7 report (atlantafalcons.com): did not practice and ruled OUT vs. San Francisco; Khalil Herbert elevated from the practice squad as the backup back. Status kept at questionable because the tracker schema has no single-game 'out' value. Wednesday (Oct 28), first Week 8 report (buccaneers.com, Falcons Wire): did not practice (hamstring). Thursday (Oct 29, atlantafalcons.com): did not practice (hamstring), his second straight missed practice; the team said it puts his availability for Sunday in question. Friday (Oct 30), final Week 8 report (atlantafalcons.com): did not practice for a third straight day and ruled OUT vs. Tampa Bay (hamstring), his second straight missed game. Wednesday (Nov 4), estimated Week 9 report after a walkthrough on arrival in Madrid (atlantafalcons.com): limited (hamstring). Thursday (Nov 5), first full practice in Madrid (atlantafalcons.com official report): limited (hamstring) again; no game designation until Friday's final report. Friday (Nov 6), final Week 9 report (atlantafalcons.com): limited (hamstring) for a third straight day and ruled OUT vs. Cincinnati, a downgrade that means he misses a third straight game (atlantafalcons.com, ClutchPoints and Falcons Wire via Yahoo). Falcons Wire expects Khalil Herbert to be elevated again; not confirmed at publish. Saturday (Nov 7): placed on injured reserve with the hamstring injury after being ruled out of the Madrid game, so he must miss at least four games; Khalil Herbert was signed from the practice squad to replace him on the 53 (atlantafalcons.com, NFL Trade Rumors, Atlanta Falcons On SI via Yahoo, Nov 7). Monday (Dec 14): still on injured reserve after being held out when first eligible to return; Stefanski expects him back this season (AP via TSN). Wednesday (Dec 16), first Week 15 report (atlantafalcons.com): DESIGNATED TO RETURN from injured reserve, opening his 21-day practice window, and limited (hamstring) in his first practice since November. The team must activate him before the window closes or his season is over; no activation date has been given. Next up is Washington, his former team. Friday (Dec 18), final Week 15 report (Falcons Wire via Yahoo; Atlanta Falcons On SI): limited (hamstring) and listed QUESTIONABLE, though he is still on injured reserve and must be activated by Saturday afternoon to play (Athlon Sports). Stefanski: 'I know he wants to go, but we will see how the weekend goes before making a final decision,' and 'So good to see him practice this week. Like any injury, you want to see how he responds' (Athlon Sports; Atlanta Falcons On SI).",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/4241474.png",
     contract: { years: 1, total: 2500000, guaranteed: 1500000, apy: 2500000, throughYear: 2026, cap2026: 2500000 },
     career: [
@@ -1338,31 +1338,6 @@ export const PLAYERS = [
     ],
   },
   {
-    id: "beaux-collins",
-    name: "Beaux Collins",
-    number: 88,
-    position: "WR",
-    positionGroup: "offense",
-    depthRank: 5,
-    height: 75,
-    weight: 206,
-    age: 23,
-    experience: 2,
-    college: "Notre Dame",
-    acquired: "fa-2026",
-    stats: {},
-    form: 0,
-    status: "active",
-    injuryNote: "Hip. Signed Aug 17 after the Giants released him with an injury settlement, then placed on injured reserve with a return designation on Aug 31 (CBS Sports / RotoWire). Designated to return on Oct 22, opening his 21-day practice window, and practiced on a limited basis; downgraded to OUT for the Week 7 game vs. San Francisco (atlantafalcons.com). Listed as Reserve/Injured, designated for return, on the team roster. Wednesday (Oct 28), first Week 8 report (buccaneers.com, Falcons Wire): full participant (hip) while on IR, designated to return. Friday (Oct 30), final Week 8 report (atlantafalcons.com): full participant (hip) for a third straight day and listed QUESTIONABLE vs. Tampa Bay; he would need to be activated from Reserve/Injured to play. Saturday (Oct 31): not activated; ruled OUT vs. Tampa Bay and remains on Reserve/Injured despite three full practices (atlantafalcons.com, CBS Sports / RotoWire). Next chance: Week 9 vs. Cincinnati in Madrid (Nov 8). Wednesday (Nov 4), estimated Week 9 report after a walkthrough on arrival in Madrid (atlantafalcons.com): full (hip); still on Reserve/Injured with his return window open. Thursday (Nov 5), first full practice in Madrid (atlantafalcons.com official report): full (hip); still on Reserve/Injured with his return window open. Friday (Nov 6), final Week 9 report (atlantafalcons.com): full (hip) for a third straight day and listed QUESTIONABLE; still on Reserve/Injured, so he must be activated to play. Saturday (Nov 7): activated from injured reserve ahead of Week 9 vs. Cincinnati in Madrid after full practices all week; questionable on the final report (atlantafalcons.com, NFL Trade Rumors, Atlanta Falcons On SI via Yahoo, Nov 7). Sunday (Dec 6): evaluated for a possible concussion after a hard landing on a diving catch attempt vs. Detroit (AP via News4JAX); no result reported yet. Wednesday (Dec 9), first Week 14 report (atlantafalcons.com, Falcons Wire): did not practice (concussion), in the protocol after the hard landing vs. Detroit. Thursday (Dec 10), second Week 14 report (Falcons Wire, Atlanta Falcons On SI): did not practice (concussion), still in the protocol. Friday (Dec 11), final Week 14 report (Falcons Wire via Yahoo, BVM Sports): did not practice (concussion); ruled OUT at Cleveland. Wednesday (Dec 16), first Week 15 report (atlantafalcons.com): limited (concussion), back on the practice field while still working through the league protocol. Friday (Dec 18), final Week 15 report (Falcons Wire via Yahoo): full participant (concussion) with no game designation. Status moved to active.",
-    image: "https://a.espncdn.com/i/headshots/nfl/players/full/4431210.png",
-    career: [
-      { years: "2026–", team: "Atlanta Falcons", type: "NFL" },
-      { years: "2025–2026", team: "New York Giants", type: "NFL" },
-      { years: "2024", team: "Notre Dame", type: "College" },
-      { years: "2021–2023", team: "Clemson", type: "College" },
-    ],
-  },
-  {
     id: "trey-sermon",
     name: "Trey Sermon",
     number: 44,
@@ -1553,8 +1528,8 @@ export const PLAYERS = [
     stats: {},
     form: 0,
     status: "practice-squad",
-    injuryNote: "Tuesday (Dec 1): signing made official on the practice squad (atlantafalcons.com; NBC Sports / PFT). SI's Albert Breer reported he is in line to remain on the practice squad through the rest of the season, with an injury needed for a promotion (Pro Football Rumors). He is not on the Week 13 depth chart, which lists Penix, Andy Dalton and Jack Strand (atlantafalcons.com). Career: 94 games over eight seasons, 96 TD passes, 68 INT (atlantafalcons.com). Earlier: agreed to sign Monday (Nov 30), two days after Tua Tagovailoa's release, per ESPN's Adam Schefter and NFL Network's Ian Rapoport (ESPN; NFL.com). He is expected to begin on the practice squad (NFL.com, Athlon Sports via Yahoo), which lets the team elevate him on game days. Released by Indianapolis on Nov 20 and unclaimed on waivers; went 58.4% for 1,974 yards, 7 TD and 13 INT with the Colts this season after returning from the torn Achilles that ended his 2025 (ESPN). Stefanski still expects Michael Penix Jr. to start Sunday vs. Detroit. Contract terms and jersey number not yet published. Bio and ESPN ID per the ESPN roster API (Nov 30). Wednesday (Dec 9): named Andy Dalton's backup for Cleveland. Stefanski: 'Going to make Daniel Jones the backup this week,' and 'He's been here now for a little over a week, so he knows enough to be the backup' (atlantafalcons.com). He must be elevated or signed to the 53 to dress; the team said it will work through the roster mechanics this week (atlantafalcons.com, NBC Sports / PFT). Jones: 'There's so much information and it's really too much to learn right now' (Atlanta News First). Saturday (Dec 12): elevated from the practice squad for Cleveland, his first elevation this season, to back up Dalton (atlantafalcons.com, Atlanta News First / AP). He can be elevated three times before he must be signed to the 53 to keep dressing, and with a practice-squad QB as the backup the emergency third-QB designation no longer applies to Jack Strand (atlantafalcons.com). Wears No. 6 per the ESPN roster API (Dec 13). Sunday (Dec 13): dressed as Dalton's backup at Cleveland (Athlon via Yahoo) and reverts to the practice squad after the game, with one of his three elevations used. Heavy: he will 'have to continue to wait for an opportunity' with Dalton expected to start at Washington. Wednesday (Dec 16): Stefanski said 'I would say Daniel is the backup' behind Andy Dalton for Washington, and would not speculate on a competition for the starting job (Falcons Wire via Yahoo). He is on the practice squad and must be elevated or signed to dress.",
-    psNote: "Signed Dec 1 \u00b7 Elevated Wk 14 (QB2)",
+    injuryNote: "Tuesday (Dec 1): signing made official on the practice squad (atlantafalcons.com; NBC Sports / PFT). SI's Albert Breer reported he is in line to remain on the practice squad through the rest of the season, with an injury needed for a promotion (Pro Football Rumors). He is not on the Week 13 depth chart, which lists Penix, Andy Dalton and Jack Strand (atlantafalcons.com). Career: 94 games over eight seasons, 96 TD passes, 68 INT (atlantafalcons.com). Earlier: agreed to sign Monday (Nov 30), two days after Tua Tagovailoa's release, per ESPN's Adam Schefter and NFL Network's Ian Rapoport (ESPN; NFL.com). He is expected to begin on the practice squad (NFL.com, Athlon Sports via Yahoo), which lets the team elevate him on game days. Released by Indianapolis on Nov 20 and unclaimed on waivers; went 58.4% for 1,974 yards, 7 TD and 13 INT with the Colts this season after returning from the torn Achilles that ended his 2025 (ESPN). Stefanski still expects Michael Penix Jr. to start Sunday vs. Detroit. Contract terms and jersey number not yet published. Bio and ESPN ID per the ESPN roster API (Nov 30). Wednesday (Dec 9): named Andy Dalton's backup for Cleveland. Stefanski: 'Going to make Daniel Jones the backup this week,' and 'He's been here now for a little over a week, so he knows enough to be the backup' (atlantafalcons.com). He must be elevated or signed to the 53 to dress; the team said it will work through the roster mechanics this week (atlantafalcons.com, NBC Sports / PFT). Jones: 'There's so much information and it's really too much to learn right now' (Atlanta News First). Saturday (Dec 12): elevated from the practice squad for Cleveland, his first elevation this season, to back up Dalton (atlantafalcons.com, Atlanta News First / AP). He can be elevated three times before he must be signed to the 53 to keep dressing, and with a practice-squad QB as the backup the emergency third-QB designation no longer applies to Jack Strand (atlantafalcons.com). Wears No. 6 per the ESPN roster API (Dec 13). Sunday (Dec 13): dressed as Dalton's backup at Cleveland (Athlon via Yahoo) and reverts to the practice squad after the game, with one of his three elevations used. Heavy: he will 'have to continue to wait for an opportunity' with Dalton expected to start at Washington. Wednesday (Dec 16): Stefanski said 'I would say Daniel is the backup' behind Andy Dalton for Washington, and would not speculate on a competition for the starting job (Falcons Wire via Yahoo). He is on the practice squad and must be elevated or signed to dress. Saturday (Dec 19): elevated from the practice squad for Washington, his second elevation this season; he can be elevated once more before the team must sign him to the 53 (atlantafalcons.com).",
+    psNote: "Signed Dec 1 \u00b7 Elevated Wk 14, Wk 15 (QB2)",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/3917792.png",
     career: [
       { years: "2026–", team: "Atlanta Falcons", type: "NFL · practice squad" },
@@ -2120,7 +2095,7 @@ export const NEXT_GAME = {
   date: "2026-12-20",
   kickoff: "1:00 PM ET",
   tv: "FOX",
-  note: "Week 15 road game at Washington. Atlanta (3-10) is eliminated and has lost six straight. QUARTERBACK: Andy Dalton starts and Daniel Jones is the backup, Kevin Stefanski said Wednesday (Falcons Wire via Yahoo); Jones is on the practice squad, so he must be elevated or signed to dress, and no elevation had been announced as of Saturday morning. FALCONS FINAL REPORT (Friday, Dec 18, Falcons Wire via Yahoo; Atlanta Falcons On SI): OUT, DB Billy Bowman Jr. (hamstring, DNP); QUESTIONABLE, DL LaCale London (hip, limited), RB Brian Robinson Jr. (hamstring, limited), S DeMarcco Hellams (foot, DNP) and LB Josh Woods (back, limited). Kyle Pitts (foot), Gervon Dexter (knee) and Brandon Dorlus (illness) were limited with no designation; C.J. Henderson (knee), Beaux Collins (concussion) and Zach Harrison (knee) were full. Robinson is still on IR and must be activated by Saturday afternoon to play; Stefanski: 'we will see how the weekend goes before making a final decision' (Athlon Sports). Mike Hughes and Avieon Terrell are expected to cover Bowman's snaps (Falcons Wire). Michael Penix Jr. is on IR (left shoulder), first eligible Week 18. WASHINGTON (6-6-1) FINAL REPORT (commanders.com, Dec 18): OUT, WR Dyami Brown (knee) and DE Charles Omenihu (calf); QUESTIONABLE, RG Sam Cosmi (ankle, knee; limited Friday) and WR Antonio Williams (knee; full Friday). Jayden Daniels (left elbow) was full all week. Dan Quinn on Williams: 'If Antonio's back, obviously that helps a ton.' LINE: Commanders -5.5, moneyline -260 / +215, total 41.5 at FanDuel (FanDuel Research, as of Dec 17). Inactives are due at 11:30 AM ET Sunday.",
+  note: "Week 15 road game at Washington. Atlanta (3-10) is eliminated and has lost six straight. QUARTERBACK: Andy Dalton starts and Daniel Jones is the backup, Kevin Stefanski said Wednesday (Falcons Wire via Yahoo); Jones was elevated from the practice squad Saturday (Dec 19), his second of three allowed elevations (atlantafalcons.com). SATURDAY MOVES (Dec 19, atlantafalcons.com): RB Brian Robinson Jr. activated from injured reserve and carries NO game designation, so he plays against his former team. WR Beaux Collins was released Friday (Dec 18; NFLTradeRumors via Yardbarker). FALCONS FINAL REPORT (Friday, Dec 18, Falcons Wire via Yahoo; Atlanta Falcons On SI): OUT, DB Billy Bowman Jr. (hamstring, DNP); QUESTIONABLE, DL LaCale London (hip, limited), RB Brian Robinson Jr. (hamstring, limited), S DeMarcco Hellams (foot, DNP) and LB Josh Woods (back, limited). Kyle Pitts (foot), Gervon Dexter (knee) and Brandon Dorlus (illness) were limited with no designation; C.J. Henderson (knee), Beaux Collins (concussion) and Zach Harrison (knee) were full. Robinson's questionable tag came off with Saturday's activation. Mike Hughes and Avieon Terrell are expected to cover Bowman's snaps (Falcons Wire). Michael Penix Jr. is on IR (left shoulder), first eligible Week 18. WASHINGTON (6-6-1) FINAL REPORT (commanders.com, Dec 18): OUT, WR Dyami Brown (knee) and DE Charles Omenihu (calf); QUESTIONABLE, RG Sam Cosmi (ankle, knee; limited Friday) and WR Antonio Williams (knee; full Friday). Jayden Daniels (left elbow) was full all week. Dan Quinn on Williams: 'If Antonio's back, obviously that helps a ton.' LINE: Commanders -5.5, moneyline -260 / +215, total 41.5 at FanDuel (FanDuel Research, as of Dec 17). Inactives are due at 11:30 AM ET Sunday. SI Betting's Week 15 preview (Dec 15) notes Atlanta is 0-6 against the spread in its last six games.",
 };
 
 // =========================================
@@ -2510,17 +2485,17 @@ export const NFC_SOUTH_STANDINGS_2026 = [
 // NEWS DIGEST — refreshed daily by scheduled task
 // =========================================
 export const NEWS_DIGEST = {
-  generatedAt: "2026-12-19T14:00:00Z",
+  generatedAt: "2026-12-20T09:45:00Z",
   cover: {
-    kicker: "Final Week 15 report: Billy Bowman Jr. out, four Falcons questionable; Stefanski holds off on Brian Robinson Jr.: 'we will see how the weekend goes'; Cosmi and Antonio Williams questionable for Washington, Omenihu and Dyami Brown out",
-    headLine1: "Robinson's call waits,",
-    headEm: "one day from Washington.",
-    headLine3: "The back is limited and questionable on the final report, still on injured reserve, with an activation deadline Saturday afternoon.",
-    deck: "Friday (Dec 18): Atlanta's final Week 15 report ruled out DB Billy Bowman Jr. (hamstring) and listed four players questionable: DL LaCale London (hip), RB Brian Robinson Jr. (hamstring), S DeMarcco Hellams (foot) and LB Josh Woods (back) (Falcons Wire via Yahoo; Atlanta Falcons On SI). Kyle Pitts, Gervon Dexter and Brandon Dorlus were limited but carry no designation. Robinson, who would face his former team, is still on IR; Stefanski said, 'I know he wants to go, but we will see how the weekend goes before making a final decision' (Athlon Sports). Washington ruled out Dyami Brown and Charles Omenihu and listed Sam Cosmi and Antonio Williams questionable; Dan Quinn: 'If Antonio's back, obviously that helps a ton' (commanders.com). Next: at Washington (6-6-1), Sunday at 1 PM ET on FOX; Commanders -5.5, total 41.5 (FanDuel Research). Inactives at 11:30 AM ET.",
+    kicker: "Game day at Washington: Brian Robinson Jr. activated off IR with no designation and faces his former team; Daniel Jones elevated as Andy Dalton's backup; Beaux Collins released; Bowman out, Hellams, London and Woods questionable",
+    headLine1: "Robinson is back,",
+    headEm: "and it's Washington.",
+    headLine3: "The back returns from injured reserve against the team that drafted him, with no game designation.",
+    deck: "Saturday (Dec 19): the Falcons activated RB Brian Robinson Jr. from injured reserve and elevated QB Daniel Jones from the practice squad, his second of three allowed elevations (atlantafalcons.com). Robinson carries no game designation for Sunday against the Commanders, who drafted him in 2022 (Falcons Wire via Yahoo). ESPN's Marc Raimondi noted Atlanta ran for 149.5 yards a game over the first six weeks with a healthy Robinson and 99.3 since (Heavy). Friday, Atlanta released WR Beaux Collins (NFLTradeRumors via Yardbarker). Still out: DB Billy Bowman Jr.; questionable: LaCale London, DeMarcco Hellams and Josh Woods. Kickoff at Washington (6-6-1) is 1 PM ET on FOX; Commanders -5.5, total 41.5 (FanDuel Research, Dec 17). Inactives at 11:30 AM ET.",
     byline: "The Tracker Desk",
     filedFrom: "Flowery Branch",
     photoId: "brian-robinson",
-    stampLabel: "Sat Dec 19 · Washington week · ATL 3-10, six straight losses · Final report: Bowman out, 4 questionable · B. Robinson Jr. decision pending · Dalton QB1, Jones the backup · Next: at WAS (6-6-1), Sun 1 PM ET, FOX · WAS -5.5, total 41.5",
+    stampLabel: "Sun Dec 20 · Game day at WAS · ATL 3-10, six straight losses · B. Robinson Jr. activated off IR · Jones elevated as QB2 · Collins released · Bowman out, 3 questionable · 1 PM ET, FOX · WAS -5.5, total 41.5",
     // Custom cover photo. If the file at coverImageUrl 404s, the MagazineView
     // CoverImage component gracefully falls back to the photoId headshot.
     // STATUS (2026-07-20 scheduled run): cover request QUEUED, ending the two-cycle skip streak.
@@ -3287,9 +3262,12 @@ export const NEWS_DIGEST = {
     // Thursday report, Washington's Williams and Aiyuk, total 41.5); fallback photoId moved to andy-dalton. Pointer unchanged.
     // STATUS (2026-12-19 cloud run): image request SKIPPED (cloud run). Kicker and deck rotated onto Washington week Saturday (final report:
     // Bowman out, four questionable, Brian Robinson Jr. decision pending, Washington's Cosmi and Williams questionable); fallback photoId moved to brian-robinson. Pointer unchanged.
+    // STATUS (2026-12-20 cloud run): image request SKIPPED (cloud run). Kicker and deck rotated onto game day at Washington (Robinson
+    // activated off IR, Jones elevated, Collins released); fallback photoId kept at brian-robinson. Pointer unchanged.
     coverImageUrl: "/falcons-tracker/assets/cover/2026-09-25-penix-lambeau-return.jpg",
   },
   sources: [
+    "atlantafalcons.com (Dec 19)", "Falcons Wire / SB Nation (Yahoo, Dec 19)", "Heavy (Dec 19)", "NFLTradeRumors (Yardbarker, Dec 18-19)", "Wire Report (Dec 19)", "SI Betting (Dec 15)", "ESPN roster API (Dec 20)",
     "Falcons Wire (Yahoo, Dec 18)", "Atlanta Falcons On SI (Dec 18)", "Athlon Sports (Dec 18)", "BVM Sports (Dec 18)", "commanders.com game status (Dec 18)",
     "atlantafalcons.com (Dec 17)", "Wire Report / Marc Raimondi on X (Dec 17)", "ClutchPoints (Yahoo, Dec 18)", "FanDuel Research (Dec 15-17)", "Doc's Sports (Dec 15)",
     "atlantafalcons.com (Dec 16)", "Falcons Wire (Yahoo, Dec 16)", "Commanders On SI (Dec 16)", "Athlon Sports (Dec 16)", "Pro Football Rumors (Dec 16)", "ClutchPoints (Dec 16)", "Heavy (Dec 16)", "SI Betting (Dec 15)", "Yardbarker (Dec 15)", "ESPN roster API (Dec 17)",
@@ -3419,18 +3397,32 @@ export const NEWS_DIGEST = {
   ],
   topics: [
     {
-      title: "Final report: Bowman out, four questionable",
-      detail: "Friday (Dec 18), final Week 15 report (Falcons Wire via Yahoo; Atlanta Falcons On SI): DB Billy Bowman Jr. (hamstring) did not practice and is OUT at Washington, his fourth straight missed game. Questionable: DL LaCale London (hip), RB Brian Robinson Jr. (hamstring), S DeMarcco Hellams (foot, DNP) and LB Josh Woods (back). Kyle Pitts (foot), Gervon Dexter (knee) and Brandon Dorlus (illness) were limited but carry no designation; Mike Hughes and Avieon Terrell are expected to cover Bowman's snaps.",
+      title: "Brian Robinson Jr. activated, and he plays",
+      detail: "Saturday (Dec 19), about 4 PM ET: the Falcons activated Robinson from injured reserve, and he carries no game designation for Sunday against Washington, the team that drafted him in 2022 (atlantafalcons.com; Falcons Wire via Yahoo). He missed seven games with the hamstring injury. ESPN's Marc Raimondi: Atlanta averaged 149.5 rushing yards a game over the first six weeks with a healthy Robinson, and 'Since then? Atlanta is averaging 99.3 yards per game on the ground' (Heavy).",
+      category: "injuries",
+      sourceUrl: "https://www.atlantafalcons.com/news/falcons-activate-brian-robinson-injured-reserve-daniel-jones",
+      sourceLabel: "atlantafalcons.com",
+    },
+    {
+      title: "Daniel Jones elevated again as QB2",
+      detail: "Saturday (Dec 19): Jones was elevated from the practice squad to back up Andy Dalton at Washington, his second elevation this season. The team noted he can be elevated once more before he must be signed to the 53, and said Stefanski has been pleased with how fast Jones has learned the playbook (atlantafalcons.com).",
+      category: "general",
+      sourceUrl: "https://www.atlantafalcons.com/news/falcons-activate-brian-robinson-injured-reserve-daniel-jones",
+      sourceLabel: "atlantafalcons.com",
+    },
+    {
+      title: "Falcons release WR Beaux Collins",
+      detail: "Friday (Dec 18): Atlanta released Collins, per the team's Tori McElhaney, the same day he practiced fully out of the concussion protocol (NFLTradeRumors via Yardbarker). The Notre Dame product, signed in August after the Giants let him go, had one catch for six yards and four special-teams tackles in four games.",
+      category: "general",
+      sourceUrl: "https://www.yardbarker.com/nfl/articles/falcons_cut_wr_beaux_collins/s1_17039_44732092",
+      sourceLabel: "Yardbarker",
+    },
+    {
+      title: "Bowman out; London, Hellams and Woods questionable",
+      detail: "Friday (Dec 18), final Week 15 report (Falcons Wire via Yahoo; Atlanta Falcons On SI): DB Billy Bowman Jr. (hamstring) did not practice and is OUT at Washington, his fourth straight missed game. Questionable: DL LaCale London (hip), S DeMarcco Hellams (foot, DNP) and LB Josh Woods (back); Brian Robinson Jr.'s tag came off with Saturday's activation. Kyle Pitts (foot), Gervon Dexter (knee) and Brandon Dorlus (illness) were limited but carry no designation; Mike Hughes and Avieon Terrell are expected to cover Bowman's snaps.",
       category: "injuries",
       sourceUrl: "https://sports.yahoo.com/nfl/articles/falcons-commanders-final-injury-report-184616048.html",
       sourceLabel: "Falcons Wire (Yahoo)",
-    },
-    {
-      title: "Stefanski waits on Brian Robinson Jr.",
-      detail: "Friday (Dec 18): Robinson was limited all week and is questionable, but he is still on injured reserve and must be activated by Saturday afternoon to face Washington, his former team (Athlon Sports). Stefanski: 'I know he wants to go, but we will see how the weekend goes before making a final decision,' adding, 'So good to see him practice this week.'",
-      category: "injuries",
-      sourceUrl: "https://athlonsports.com/nfl/brian-robinson-jr-update-falcons-commanders-stefanski",
-      sourceLabel: "Athlon Sports",
     },
     {
       title: "Washington: Cosmi and Antonio Williams questionable",
@@ -3447,25 +3439,11 @@ export const NEWS_DIGEST = {
       sourceLabel: "Wire Report",
     },
     {
-      title: "Rees on Levin's false starts: 'frustrating'",
-      detail: "Thursday (Dec 17): Rees called Corey Levin's three false starts at Cleveland frustrating and noted they came on 'critical downs' (Raimondi on X, via Wire Report). Levin said officials had warned him about his head movement before the snap.",
-      category: "general",
-      sourceUrl: "https://wire.report/article/falcons-oc-tommy-rees-calls-levin-false-starts-frustrating-2026-12-17",
-      sourceLabel: "Wire Report",
-    },
-    {
       title: "Stefanski: 'I would say Daniel is the backup'",
       detail: "Falcons Wire via Yahoo (Wednesday, Dec 16): Andy Dalton starts at Washington and Daniel Jones is the No. 2. Asked whether Jones would compete for the starting job, Stefanski said, 'I don't think it's fair to speculate.' Jones is still on the practice squad, so he needs an elevation or a contract to dress.",
       category: "coaching",
       sourceUrl: "https://sports.yahoo.com/nfl/articles/kevin-stefanski-comments-facing-commanders-173836398.html",
       sourceLabel: "Falcons Wire (Yahoo)",
-    },
-    {
-      title: "Insiders split on Stefanski's job security",
-      detail: "ClutchPoints (Wednesday, Dec 16): ESPN's Jeremy Fowler listed Atlanta among the teams drawing talk around the league, but said, 'I'd be surprised if Kevin Stefanski was a one-and-done.' Josina Anderson was less sure, writing that his long-term picture is 'not currently safe' (Heavy, Dec 16). No outlet has reported that the Falcons are planning a change.",
-      category: "coaching",
-      sourceUrl: "https://clutchpoints.com/nfl/atlanta-falcons/falcons-rumors-nfl-insiders-are-just-asking-questions-about-kevin-stefanski-being-1-and-done-after-disastrous-season",
-      sourceLabel: "ClutchPoints",
     },
     {
       title: "Bijan Robinson wants the ball more",
