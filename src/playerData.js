@@ -2095,7 +2095,7 @@ export const NEXT_GAME = {
   date: "2026-12-27",
   kickoff: "1:00 PM ET",
   tv: "CBS",
-  note: "Week 16 home game vs. Tampa Bay, set for Sunday at 1 PM ET on CBS (atlantafalcons.com, Dec 14). Atlanta (4-10) snapped a six-game losing streak with a 22-21 comeback at Washington on Dec 20 (AP). Tampa Bay (5-9) lost to New Orleans in Week 15, and Carolina clinched the NFC South (panthers.com). HEALTH (Monday, Dec 21): Bijan Robinson's knee is 'stiff, swollen' with no structural damage and he is day-to-day; Drake London is in the concussion protocol (atlantafalcons.com; AJC). The Bucs won the first meeting 16-0 in Tampa on Nov 1.",
+  note: "Week 16 home game vs. Tampa Bay, set for Sunday at 1 PM ET on CBS (atlantafalcons.com, Dec 14). Atlanta (4-10) snapped a six-game losing streak with a 22-21 comeback at Washington on Dec 20 (AP). Tampa Bay (5-9) lost to New Orleans in Week 15, and Carolina clinched the NFC South (panthers.com). HEALTH (Monday, Dec 21): Bijan Robinson's knee is 'stiff, swollen' with no structural damage and he is day-to-day; Drake London is in the concussion protocol (atlantafalcons.com; AJC). TAMPA BAY (Monday): the Bucs are eliminated from playoff contention, and Todd Bowles said WR Kameron Johnson's ankle injury is season-ending (NFLTradeRumors via Yardbarker). The Bucs won the first meeting 16-0 in Tampa on Nov 1.",
 };
 
 // =========================================
@@ -2486,7 +2486,7 @@ export const NFC_SOUTH_STANDINGS_2026 = [
 // NEWS DIGEST — refreshed daily by scheduled task
 // =========================================
 export const NEWS_DIGEST = {
-  generatedAt: "2026-12-21T22:55:00Z",
+  generatedAt: "2026-12-22T04:30:00Z",
   cover: {
     kicker: "Falcons 22, Commanders 21: Andy Dalton's 29-yard fourth-down touchdown to Zachariah Branch and a two-point conversion end a six-game skid; Monday brings a clean MRI for Bijan Robinson's knee and the concussion protocol for Drake London",
     headLine1: "Fourth down, two points,",
@@ -2496,7 +2496,7 @@ export const NEWS_DIGEST = {
     byline: "The Tracker Desk",
     filedFrom: "Flowery Branch",
     photoId: "andy-dalton",
-    stampLabel: "Mon Dec 21 · ATL 22, WAS 21 · Skid over at six · ATL 4-10 · Dalton 29-yd 4th-down TD to Branch + 2-pt · Bijan day-to-day (knee) · London in protocol · CAR clinches South · Next: TB, Sun 1 PM, CBS",
+    stampLabel: "Mon Dec 21 · ATL 22, WAS 21 · Skid over at six · ATL 4-10 · Dalton 29-yd 4th-down TD to Branch + 2-pt · Bijan day-to-day (knee) · London in protocol · CAR clinches South · TB eliminated · Next: TB, Sun 1 PM, CBS",
     // Custom cover photo. If the file at coverImageUrl 404s, the MagazineView
     // CoverImage component gracefully falls back to the photoId headshot.
     // STATUS (2026-07-20 scheduled run): cover request QUEUED, ending the two-cycle skip streak.
@@ -3267,9 +3267,12 @@ export const NEWS_DIGEST = {
     // activated off IR, Jones elevated, Collins released); fallback photoId kept at brian-robinson. Pointer unchanged.
     // STATUS (2026-12-21 cloud run): image request SKIPPED (cloud run). Kicker and deck rotated onto the 22-21 win at Washington
     // (Dalton's fourth-down TD to Branch and two-point conversion; Bijan day-to-day, London in protocol); fallback photoId moved to andy-dalton. Pointer unchanged.
+    // STATUS (2026-12-22 cloud run, Mon night ET): image request SKIPPED (cloud run). Kicker kept on the Washington win; stamp adds Tampa Bay's
+    // elimination. Fallback photoId kept at andy-dalton. Pointer unchanged.
     coverImageUrl: "/falcons-tracker/assets/cover/2026-09-25-penix-lambeau-return.jpg",
   },
   sources: [
+    "NFLTradeRumors (Yardbarker, Dec 21)", "Yahoo Sports (Dec 21)", "NBC Sports (Dec 21)", "TSN (Dec 21)",
     "atlantafalcons.com (Dec 20-21)", "AJC (Dec 21)", "AP (FOX Sports, Dec 20)", "NFL.com (Dec 20)", "Athlon Sports (Dec 20-21)", "NBC Sports / PFT (Dec 20)", "Atlanta Falcons On SI (Dec 20-21)",
     "Yahoo Sports (Dec 20)", "Falcons Wire (Yahoo, Dec 20)", "panthers.com (Dec 20)", "Yahoo NFC South review (Dec 21)", "BloggingDirty (Dec 21)", "101 The Fox (Dec 20)", "ESPN roster API (Dec 21)",
     "atlantafalcons.com (Dec 19)", "Falcons Wire / SB Nation (Yahoo, Dec 19)", "Heavy (Dec 19)", "NFLTradeRumors (Yardbarker, Dec 18-19)", "Wire Report (Dec 19)", "SI Betting (Dec 15)", "ESPN roster API (Dec 20)",
@@ -3423,6 +3426,27 @@ export const NEWS_DIGEST = {
       sourceLabel: "AJC",
     },
     {
+      title: "Bucs officially out; Kameron Johnson done for the year",
+      detail: "Monday (Dec 21): Tampa Bay's Week 15 loss at New Orleans, paired with Carolina's win, eliminated the Buccaneers from playoff contention for a second straight year. Todd Bowles said WR Kameron Johnson's ankle injury is season-ending (Greg Auman), and Baker Mayfield said 'A lot of that falls onto my shoulders, and I can take that' (NFLTradeRumors via Yardbarker).",
+      category: "games",
+      sourceUrl: "https://www.yardbarker.com/nfl/articles/nfc_notes_bijan_robinson_baker_mayfield_andy_dalton_buccaneers_falcons/s1_17039_44745473",
+      sourceLabel: "Yardbarker",
+    },
+    {
+      title: "Stefanski: 'We're a better offense when Jahan's out there'",
+      detail: "Monday (Dec 21): with Drake London hurt, Stefanski credited Jahan Dotson's work away from the ball: 'We are a better team, we're a better offense when Jahan's out there playing and making plays for us.' He called Dalton's winning drive 'very on par for Andy, the veteran' and gave him the game ball (NFLTradeRumors via Yardbarker).",
+      category: "coaching",
+      sourceUrl: "https://www.yardbarker.com/nfl/articles/nfc_notes_bijan_robinson_baker_mayfield_andy_dalton_buccaneers_falcons/s1_17039_44745473",
+      sourceLabel: "Yardbarker",
+    },
+    {
+      title: "Branch's first career TD: 'a memorable one'",
+      detail: "Zachariah Branch caught the 29-yard fourth-down touchdown at Washington on Sunday (Dec 20), his first career receiving score, with London out of the game. 'But it's definitely going to be a memorable one, for sure,' Branch said (atlantafalcons.com via NFLTradeRumors). Also reported Monday: TE Charlie Woerner was fined $12,537 for unnecessary roughness.",
+      category: "games",
+      sourceUrl: "https://www.yardbarker.com/nfl/articles/nfc_notes_bijan_robinson_baker_mayfield_andy_dalton_buccaneers_falcons/s1_17039_44745473",
+      sourceLabel: "Yardbarker",
+    },
+    {
       title: "Dalton: 'This is why I'm still doing this'",
       detail: "atlantafalcons.com (Sunday, Dec 20): the 39-year-old said he is still chasing two-minute moments and the thrill of last-second wins after leading the comeback. Yahoo Sports noted the afternoon also moved Dalton past Joe Montana in the NFL record book.",
       category: "general",
@@ -3478,34 +3502,49 @@ export const NEWS_DIGEST = {
       sourceUrl: "https://www.atlantafalcons.com/news/falcons-activate-brian-robinson-injured-reserve-daniel-jones",
       sourceLabel: "atlantafalcons.com",
     },
-    {
-      title: "Falcons release WR Beaux Collins",
-      detail: "Friday (Dec 18): Atlanta released Collins, per the team's Tori McElhaney, the same day he practiced fully out of the concussion protocol (NFLTradeRumors via Yardbarker). The Notre Dame product, signed in August after the Giants let him go, had one catch for six yards and four special-teams tackles in four games.",
-      category: "general",
-      sourceUrl: "https://www.yardbarker.com/nfl/articles/falcons_cut_wr_beaux_collins/s1_17039_44732092",
-      sourceLabel: "Yardbarker",
-    },
-    {
-      title: "Rees on Penix: 'It's my job to get that out of him'",
-      detail: "Thursday (Dec 17), coordinators' availability: Tommy Rees said Michael Penix Jr. has 'played at a high level, so you know it's in him,' and put the onus on himself: 'It's my job to get that out of him.' He also said the offense 'starts with me and ends with me' (ESPN's Marc Raimondi on X, via Wire Report). Penix is on IR with a left shoulder injury and first eligible for the Jan 10 finale.",
-      category: "coaching",
-      sourceUrl: "https://wire.report/article/falcons-oc-tommy-rees-says-it-is-his-job-to-get-high-level-p-2026-12-17",
-      sourceLabel: "Wire Report",
-    },
-    {
-      title: "Pelissero: 'All QB options' open for 2027 (Dec 12)",
-      detail: "RotoBaller, citing Tom Pelissero (Saturday, Dec 12): the Falcons have made no decision on Michael Penix Jr.'s future, and 'all QB options are on the table as Atlanta's new regime moves to the next stage of its rebuild.' The deadline on Penix's fifth-year option is in early May (Pelissero via ClutchPoints). Penix told the AJC's Daniel Flick he hopes to play in the Jan 10 finale at Carolina (BloggingDirty). In 10 appearances this season Penix has 1,905 yards, 10 touchdowns and 10 interceptions.",
-      category: "contracts",
-      sourceUrl: "https://www.rotoballer.com/player-news/the-falcons-havent-made-any-decisions-about-michael-penix-jr-s-future-but-all-options-are/2019473",
-      sourceLabel: "RotoBaller",
-    },
   ],
 };
 
 export const INTERVIEWS = {
-  generatedAt: "2026-12-19T14:00:00Z",
-  windowLabel: "Washington Week · Dec 14 → Dec 20",
+  generatedAt: "2026-12-22T04:30:00Z",
+  windowLabel: "Tampa Bay Week · Dec 21 → Dec 27",
   sessions: [
+    {
+      id: "stefanski-2026-12-21",
+      speaker: "Kevin Stefanski",
+      role: "Head Coach",
+      date: "2026-12-21",
+      venue: "IBM Performance Field · Flowery Branch",
+      session: "Week 16 vs. Tampa Bay · Monday Press Conference",
+      sourceUrl: "https://www.atlantafalcons.com/news/kevin-stefanski-bijan-robinson-knee-stiff-swollen-no-structural-damage",
+      summary: "The day after the 22-21 win at Washington, Stefanski delivered the injury news: Bijan Robinson's knee is stiff and swollen but structurally sound, and Drake London is in the concussion protocol. Quotes via atlantafalcons.com.",
+      pullQuote: "If you know him, he'll do anything in his power to get back as soon as possible.",
+      bullets: [
+        "Robinson's knee knocked with another player's on one of his final carries Sunday",
+        "Monday's testing 'didn't reveal any structural damage' and no ligament tears were found; Stefanski described the knee as stiff and swollen, and Robinson is day-to-day",
+        "Robinson 'felt well enough to go back in' Sunday, but Stefanski held him out 'out of an abundance of caution'",
+        "Drake London 'is in concussion protocol' after also leaving the game at Washington",
+      ],
+      topics: ["buccaneers-week", "week-16", "bijan", "drake-london", "concussion", "injury-update"],
+    },
+    {
+      id: "dalton-2026-12-20",
+      speaker: "Andy Dalton",
+      role: "Quarterback",
+      date: "2026-12-20",
+      venue: "Northwest Stadium · Landover, Md.",
+      session: "Week 15 at Washington · Postgame",
+      sourceUrl: "https://www.atlantafalcons.com/news/andy-dalton-falcons-commanders-win-game-ball",
+      summary: "After leading the late comeback that won it 22-21, Dalton was handed the game ball by Stefanski and said moments like this are why he is still playing at 39. Quotes via atlantafalcons.com, as compiled by NFLTradeRumors (Yardbarker).",
+      pullQuote: "This is why I'm still doing this. It's for moments like this.",
+      bullets: [
+        "Said he was 'so proud of this team and this group' after the six-game skid ended",
+        "Threw a 29-yard fourth-down touchdown to Zachariah Branch to make it 21-20, then Atlanta converted the two-point try (NFL.com; AP)",
+        "Stefanski gave him the game ball and called the drive 'very on par for Andy, the veteran'",
+        "Branch, on his first career touchdown: 'But it's definitely going to be a memorable one, for sure'",
+      ],
+      topics: ["commanders", "week-15", "postgame", "dalton", "branch", "game-ball"],
+    },
     {
       id: "stefanski-2026-12-18",
       speaker: "Kevin Stefanski",
@@ -3579,44 +3618,6 @@ export const INTERVIEWS = {
         "Robinson: 'Never, I never grow numb to losing,' and on Rees: 'I think Tommy does a great job' (AP, AJC)",
       ],
       topics: ["commanders-week", "week-15", "tanking", "dalton", "play-calling", "bijan"],
-    },
-    {
-      id: "stefanski-2026-12-13",
-      speaker: "Kevin Stefanski, Chris Lindstrom & A.J. Terrell",
-      role: "Head Coach, Right Guard & Cornerback",
-      date: "2026-12-13",
-      venue: "Huntington Bank Field · Cleveland",
-      session: "Week 14 at Cleveland · Postgame",
-      sourceUrl: "https://www.atlantafalcons.com/news/not-good-enough-falcons-mathematically-eliminated-from-playoff-contention",
-      summary: "After a 27-13 loss in his return to Cleveland, Stefanski said the team did not play well enough in any phase and that Andy Dalton is expected to start again at Washington. In a locker room facing a ninth straight season without the playoffs, the veterans were blunt. Quotes via atlantafalcons.com, ESPN (TSN) and Athlon.",
-      pullQuote: "It's been nine years, and that's not good enough.",
-      bullets: [
-        "Stefanski: 'Very disappointed in how the game starts. They were in control,' and 'Obviously, we didn't play well enough in any phase' (Athlon)",
-        "Stefanski on Dalton: 'Andy, like all of our guys, was prepared,' and 'Ultimately, we've got to find a way to score more points is the bottom line'; he expects Dalton to start at Washington (TSN, Athlon)",
-        "Stefanski on Shedeur Sanders: 'I thought he was in control,' and he wanted 'more clarification' on three false starts called on Corey Levin (Athlon)",
-        "Lindstrom: 'We understand that, and we understand the expectation of ourselves and our fan base,' adding guys must 'play their butts off in this last month' (atlantafalcons.com)",
-        "Terrell: 'This city deserves championships. Super Bowls,' and 'It's a problem that we have missed the playoffs nine years in a row' (atlantafalcons.com)",
-      ],
-      topics: ["browns", "week-14", "postgame", "eliminated", "dalton", "stefanski"],
-    },
-    {
-      id: "stefanski-2026-12-09",
-      speaker: "Kevin Stefanski, Andy Dalton & Daniel Jones",
-      role: "Head Coach & Quarterbacks",
-      date: "2026-12-09",
-      venue: "IBM Performance Field · Flowery Branch",
-      session: "Week 14 at Cleveland · Wednesday Availabilities",
-      sourceUrl: "https://www.atlantafalcons.com/news/falcons-qb-michael-penix-jr-injured-reserve",
-      summary: "The day Michael Penix Jr. went to injured reserve, Stefanski said the shoulder does not need surgery, named Andy Dalton the starter and moved Daniel Jones into the backup job. Dalton marveled at the turn his season has taken, and Jones admitted the playbook is still a firehose. Quotes via atlantafalcons.com and Atlanta News First.",
-      pullQuote: "With this IR, it's four games, then we'll see.",
-      bullets: [
-        "On Penix: 'Disappointing for Mike,' adding 'It's the quarterback, and it's his throwing shoulder' and 'It does not require surgery' (atlantafalcons.com, Atlanta News First)",
-        "On the depth chart: 'Andy is the starter,' and 'Going to make Daniel Jones the backup this week' (atlantafalcons.com)",
-        "On Jones: 'He's been here now for a little over a week, so he knows enough to be the backup,' and on anything beyond Sunday: 'The focus is on this one and this one only' (atlantafalcons.com)",
-        "Dalton: 'If you would have told me seven weeks ago that I'd be starting for the Atlanta Falcons, I'd laugh at you' (Atlanta News First)",
-        "Jones on the learning curve: 'There's so much information and it's really too much to learn right now' (Atlanta News First)",
-      ],
-      topics: ["browns-week", "week-14", "penix", "injured-reserve", "dalton", "daniel-jones"],
     },
   ],
 };
