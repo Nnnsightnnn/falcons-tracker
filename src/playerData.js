@@ -2095,7 +2095,7 @@ export const NEXT_GAME = {
   date: "2026-12-27",
   kickoff: "1:00 PM ET",
   tv: "CBS",
-  note: "Week 16 home game vs. Tampa Bay, set for Sunday at 1 PM ET on CBS (atlantafalcons.com, Dec 14). Atlanta (4-10) snapped a six-game losing streak with a 22-21 comeback at Washington on Dec 20 (AP). Tampa Bay (5-9) lost to New Orleans in Week 15, and Carolina clinched the NFC South (panthers.com). HEALTH (Monday, Dec 21): Bijan Robinson's knee is 'stiff, swollen' with no structural damage and he is day-to-day; Drake London is in the concussion protocol (atlantafalcons.com; AJC). TAMPA BAY (Monday): the Bucs are eliminated from playoff contention, and Todd Bowles said WR Kameron Johnson's ankle injury is season-ending (NFLTradeRumors via Yardbarker). The Bucs won the first meeting 16-0 in Tampa on Nov 1.",
+  note: "Week 16 home game vs. Tampa Bay, set for Sunday at 1 PM ET on CBS (atlantafalcons.com, Dec 14). Atlanta (4-10) snapped a six-game losing streak with a 22-21 comeback at Washington on Dec 20 (AP). Tampa Bay (5-9) lost to New Orleans in Week 15, and Carolina clinched the NFC South (panthers.com). HEALTH (Monday, Dec 21): Bijan Robinson's knee is 'stiff, swollen' with no structural damage and he is day-to-day; Drake London is in the concussion protocol (atlantafalcons.com; AJC). TAMPA BAY (Monday): the Bucs are eliminated from playoff contention, and Todd Bowles said WR Kameron Johnson's ankle injury is season-ending (NFLTradeRumors via Yardbarker). The Bucs won the first meeting 16-0 in Tampa on Nov 1. LINE (Dimers, updated Dec 22, bet365 odds): TB -2.5, total 42.5.",
 };
 
 // =========================================
@@ -2486,7 +2486,7 @@ export const NFC_SOUTH_STANDINGS_2026 = [
 // NEWS DIGEST — refreshed daily by scheduled task
 // =========================================
 export const NEWS_DIGEST = {
-  generatedAt: "2026-12-22T04:30:00Z",
+  generatedAt: "2026-12-22T09:30:00Z",
   cover: {
     kicker: "Falcons 22, Commanders 21: Andy Dalton's 29-yard fourth-down touchdown to Zachariah Branch and a two-point conversion end a six-game skid; Monday brings a clean MRI for Bijan Robinson's knee and the concussion protocol for Drake London",
     headLine1: "Fourth down, two points,",
@@ -2496,7 +2496,7 @@ export const NEWS_DIGEST = {
     byline: "The Tracker Desk",
     filedFrom: "Flowery Branch",
     photoId: "andy-dalton",
-    stampLabel: "Mon Dec 21 · ATL 22, WAS 21 · Skid over at six · ATL 4-10 · Dalton 29-yd 4th-down TD to Branch + 2-pt · Bijan day-to-day (knee) · London in protocol · CAR clinches South · TB eliminated · Next: TB, Sun 1 PM, CBS",
+    stampLabel: "Mon Dec 21 · ATL 22, WAS 21 · Skid over at six · ATL 4-10 · Dalton 29-yd 4th-down TD to Branch + 2-pt · Bijan day-to-day (knee) · London in protocol · CAR clinches South · TB eliminated · Next: TB, Sun 1 PM, CBS · TB -2.5, total 42.5",
     // Custom cover photo. If the file at coverImageUrl 404s, the MagazineView
     // CoverImage component gracefully falls back to the photoId headshot.
     // STATUS (2026-07-20 scheduled run): cover request QUEUED, ending the two-cycle skip streak.
@@ -3269,9 +3269,12 @@ export const NEWS_DIGEST = {
     // (Dalton's fourth-down TD to Branch and two-point conversion; Bijan day-to-day, London in protocol); fallback photoId moved to andy-dalton. Pointer unchanged.
     // STATUS (2026-12-22 cloud run, Mon night ET): image request SKIPPED (cloud run). Kicker kept on the Washington win; stamp adds Tampa Bay's
     // elimination. Fallback photoId kept at andy-dalton. Pointer unchanged.
+    // STATUS (2026-12-22 cloud run, Tue early ET): image request SKIPPED (cloud run). Kicker kept on the Washington win; stamp adds the
+    // opening Week 16 line (TB -2.5, total 42.5). Fallback photoId kept at andy-dalton. Pointer unchanged.
     coverImageUrl: "/falcons-tracker/assets/cover/2026-09-25-penix-lambeau-return.jpg",
   },
   sources: [
+    "Dimers / bet365 (Dec 22)",
     "NFLTradeRumors (Yardbarker, Dec 21)", "Yahoo Sports (Dec 21)", "NBC Sports (Dec 21)", "TSN (Dec 21)",
     "atlantafalcons.com (Dec 20-21)", "AJC (Dec 21)", "AP (FOX Sports, Dec 20)", "NFL.com (Dec 20)", "Athlon Sports (Dec 20-21)", "NBC Sports / PFT (Dec 20)", "Atlanta Falcons On SI (Dec 20-21)",
     "Yahoo Sports (Dec 20)", "Falcons Wire (Yahoo, Dec 20)", "panthers.com (Dec 20)", "Yahoo NFC South review (Dec 21)", "BloggingDirty (Dec 21)", "101 The Fox (Dec 20)", "ESPN roster API (Dec 21)",
@@ -3483,7 +3486,7 @@ export const NEWS_DIGEST = {
     },
     {
       title: "Week 16: Tampa Bay at home, Sunday, 1 PM, CBS",
-      detail: "The Buccaneers (5-9) come to Mercedes-Benz Stadium on Sunday, Dec 27 at 1 PM ET on CBS (atlantafalcons.com, Dec 14). Tampa Bay lost to New Orleans in Week 15 and won the first meeting 16-0 on Nov 1.",
+      detail: "The Buccaneers (5-9) come to Mercedes-Benz Stadium on Sunday, Dec 27 at 1 PM ET on CBS (atlantafalcons.com, Dec 14). Tampa Bay lost to New Orleans in Week 15 and won the first meeting 16-0 on Nov 1. Early line (Dimers, updated Dec 22, bet365 odds): Tampa Bay favored by 2.5 on the road, total 42.5, with the Bucs given about a 60% win probability.",
       category: "games",
       sourceUrl: "https://www.atlantafalcons.com/news/league-updates-falcons-buccaneers-week-16-game-time-and-date",
       sourceLabel: "atlantafalcons.com",
