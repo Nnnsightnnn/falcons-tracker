@@ -1238,7 +1238,7 @@ export const PLAYERS = [
     stats: {},
     form: 0,
     status: "active",
-    injuryNote: "Signed to the 53 off Baltimore's practice squad on Tuesday (Nov 10), replacing the released Nick Folk (ESPN, NBC Sports / PFT, Pro Football Rumors). Kicked a 53-yard field goal in a downpour for the Ravens vs. Jacksonville on Thursday (Nov 6), his only 2026 game; per PFR he has missed one of 15 field-goal tries since leaving San Francisco. The Athletic's Jeff Zrebiec reported he chose Atlanta over a Ravens active-roster spot, and ESPN noted the draw of kicking mostly indoors. Jersey number per the ESPN roster; the team has not announced it. Wednesday (Nov 11): listed as the starting kicker on the unofficial Week 10 depth chart (atlantafalcons.com). Stefanski on the switch: 'Nick Folk is an outstanding human being,' but releasing him was 'the best thing for our football team in this moment' (Falcons Wire). Sunday (Nov 15): Falcons debut vs. Kansas City, 2-of-2 on field goals (28 and 38 yards); Chris Blair recovered his fourth-quarter onside kick (AP via WYFF, Atlanta Falcons On SI). Friday (Dec 11): signed a two-year, $6 million contract extension (atlantafalcons.com; value per NFL Network's Mike Garafolo via Heavy); guarantees not published. He wears No. 39 per the official roster page and the ESPN roster API (Dec 14).",
+    injuryNote: "Signed to the 53 off Baltimore's practice squad on Tuesday (Nov 10), replacing the released Nick Folk (ESPN, NBC Sports / PFT, Pro Football Rumors). Kicked a 53-yard field goal in a downpour for the Ravens vs. Jacksonville on Thursday (Nov 6), his only 2026 game; per PFR he has missed one of 15 field-goal tries since leaving San Francisco. The Athletic's Jeff Zrebiec reported he chose Atlanta over a Ravens active-roster spot, and ESPN noted the draw of kicking mostly indoors. Jersey number per the ESPN roster; the team has not announced it. Wednesday (Nov 11): listed as the starting kicker on the unofficial Week 10 depth chart (atlantafalcons.com). Stefanski on the switch: 'Nick Folk is an outstanding human being,' but releasing him was 'the best thing for our football team in this moment' (Falcons Wire). Sunday (Nov 15): Falcons debut vs. Kansas City, 2-of-2 on field goals (28 and 38 yards); Chris Blair recovered his fourth-quarter onside kick (AP via WYFF, Atlanta Falcons On SI). Friday (Dec 11): signed a two-year, $6 million contract extension (atlantafalcons.com; value per NFL Network's Mike Garafolo via Heavy); guarantees not published. He wears No. 39 per the official roster page and the ESPN roster API (Dec 14). Sunday (Dec 27): hit a 64-yard field goal at the end of the first half against Tampa Bay, the longest in Falcons history (the old mark was 59, shared by Matt Bryant and Morten Andersen), the longest of his career, and tied for the NFL's longest this season (atlantafalcons.com game breakdown).",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/4372066.png",
     career: [
       { years: "2026–", team: "Atlanta Falcons", type: "NFL · signed off BAL practice squad (Nov 10)" },
@@ -1454,8 +1454,8 @@ export const PLAYERS = [
     acquired: "ps-2026",
     stats: {},
     form: 0,
-    status: "active",
-    injuryNote: "Signed from the practice squad to the 53-man roster on Monday (Nov 23) as LB Christian Harris was waived (NBC Sports / PFT via Yahoo, Nov 23). He had used all three practice-squad elevations, the last for Week 10 vs. Kansas City. Four games and six tackles this season. Earlier: signed to the 53 on Oct 10, released Oct 15 and re-signed to the practice squad. A 2023 Carolina fifth-round pick. Sunday (Nov 29): intercepted Kirk Cousins in the third quarter at Minnesota, the fifth interception by a Falcons defender this season (atlantafalcons.com).",
+    status: "questionable",
+    injuryNote: "Signed from the practice squad to the 53-man roster on Monday (Nov 23) as LB Christian Harris was waived (NBC Sports / PFT via Yahoo, Nov 23). He had used all three practice-squad elevations, the last for Week 10 vs. Kansas City. Four games and six tackles this season. Earlier: signed to the 53 on Oct 10, released Oct 15 and re-signed to the practice squad. A 2023 Carolina fifth-round pick. Sunday (Nov 29): intercepted Kirk Cousins in the third quarter at Minnesota, the fifth interception by a Falcons defender this season (atlantafalcons.com). Sunday (Dec 27): injured his wrist in the first half against Tampa Bay and was downgraded to out at halftime (atlantafalcons.com game breakdown). No update on his status for Week 17 yet.",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/4430411.png",
     career: [
       { years: "2026–", team: "Atlanta Falcons", type: "NFL" },
@@ -1528,8 +1528,8 @@ export const PLAYERS = [
     stats: {},
     form: 0,
     status: "practice-squad",
-    injuryNote: "Tuesday (Dec 1): signing made official on the practice squad (atlantafalcons.com; NBC Sports / PFT). SI's Albert Breer reported he is in line to remain on the practice squad through the rest of the season, with an injury needed for a promotion (Pro Football Rumors). He is not on the Week 13 depth chart, which lists Penix, Andy Dalton and Jack Strand (atlantafalcons.com). Career: 94 games over eight seasons, 96 TD passes, 68 INT (atlantafalcons.com). Earlier: agreed to sign Monday (Nov 30), two days after Tua Tagovailoa's release, per ESPN's Adam Schefter and NFL Network's Ian Rapoport (ESPN; NFL.com). He is expected to begin on the practice squad (NFL.com, Athlon Sports via Yahoo), which lets the team elevate him on game days. Released by Indianapolis on Nov 20 and unclaimed on waivers; went 58.4% for 1,974 yards, 7 TD and 13 INT with the Colts this season after returning from the torn Achilles that ended his 2025 (ESPN). Stefanski still expects Michael Penix Jr. to start Sunday vs. Detroit. Contract terms and jersey number not yet published. Bio and ESPN ID per the ESPN roster API (Nov 30). Wednesday (Dec 9): named Andy Dalton's backup for Cleveland. Stefanski: 'Going to make Daniel Jones the backup this week,' and 'He's been here now for a little over a week, so he knows enough to be the backup' (atlantafalcons.com). He must be elevated or signed to the 53 to dress; the team said it will work through the roster mechanics this week (atlantafalcons.com, NBC Sports / PFT). Jones: 'There's so much information and it's really too much to learn right now' (Atlanta News First). Saturday (Dec 12): elevated from the practice squad for Cleveland, his first elevation this season, to back up Dalton (atlantafalcons.com, Atlanta News First / AP). He can be elevated three times before he must be signed to the 53 to keep dressing, and with a practice-squad QB as the backup the emergency third-QB designation no longer applies to Jack Strand (atlantafalcons.com). Wears No. 6 per the ESPN roster API (Dec 13). Sunday (Dec 13): dressed as Dalton's backup at Cleveland (Athlon via Yahoo) and reverts to the practice squad after the game, with one of his three elevations used. Heavy: he will 'have to continue to wait for an opportunity' with Dalton expected to start at Washington. Wednesday (Dec 16): Stefanski said 'I would say Daniel is the backup' behind Andy Dalton for Washington, and would not speculate on a competition for the starting job (Falcons Wire via Yahoo). He is on the practice squad and must be elevated or signed to dress. Saturday (Dec 19): elevated from the practice squad for Washington, his second elevation this season; he can be elevated once more before the team must sign him to the 53 (atlantafalcons.com). Tuesday (Dec 22), 3:02 PM: the Falcons named Jones the starting quarterback for Week 16 against Tampa Bay (atlantafalcons.com), ahead of Andy Dalton, who won at Washington; PFT framed it as the team seeing 'what they have in Jones' (NBC Sports / PFT). Jones on the offense: 'I have always had a lot of respect for Coach (Kevin) Stefanski, what he's about and his offensive system' (atlantafalcons.com). As of Tuesday no roster move had been announced: he is still on the practice squad and must use his third and final elevation or be signed to the 53 to play. It would be his first game action for Atlanta. Wednesday (Dec 23): Jones spoke as the starter: 'First and foremost, I want to play well this weekend and win the game and put the team in a position to win.' He said Seattle had called about signing him off the practice squad and he declined: 'I decided to come here because I wanted to be here.' On 2027: 'As far as the future and what it looks like going forward, I'm not entirely sure yet'; he has no contract for next season (ESPN). OC Tommy Rees called him a fast study (Athlon Sports, citing the team's Tori McElhaney). Still on the practice squad as of Wednesday's coverage, with no elevation or signing announced (ESPN; Athlon Sports). Still on the practice squad in Thursday (Dec 24) coverage, with no third elevation or 53-man signing announced (Falcons Wire via Yahoo; buccaneers.com). Friday (Dec 25): the team's final injury report story calls him the new quarterback making his first start for the franchise; no elevation or signing was announced by Friday (atlantafalcons.com). Saturday (Dec 26): elevated from the practice squad for Tampa Bay along with WR Antwane Wells Jr., and will start Sunday (NBC Sports / PFT; ClutchPoints). It is his third and final standard elevation of the season, so he would have to be signed to the 53-man roster to play again in Weeks 17 and 18 (the elevation limit per the team, Dec 19). He reverts to the practice squad after the game.",
-    psNote: "Starts Wk 16 \u00b7 Elevated Wk 14, 15, 16 (all three used)",
+    injuryNote: "Tuesday (Dec 1): signing made official on the practice squad (atlantafalcons.com; NBC Sports / PFT). SI's Albert Breer reported he is in line to remain on the practice squad through the rest of the season, with an injury needed for a promotion (Pro Football Rumors). He is not on the Week 13 depth chart, which lists Penix, Andy Dalton and Jack Strand (atlantafalcons.com). Career: 94 games over eight seasons, 96 TD passes, 68 INT (atlantafalcons.com). Earlier: agreed to sign Monday (Nov 30), two days after Tua Tagovailoa's release, per ESPN's Adam Schefter and NFL Network's Ian Rapoport (ESPN; NFL.com). He is expected to begin on the practice squad (NFL.com, Athlon Sports via Yahoo), which lets the team elevate him on game days. Released by Indianapolis on Nov 20 and unclaimed on waivers; went 58.4% for 1,974 yards, 7 TD and 13 INT with the Colts this season after returning from the torn Achilles that ended his 2025 (ESPN). Stefanski still expects Michael Penix Jr. to start Sunday vs. Detroit. Contract terms and jersey number not yet published. Bio and ESPN ID per the ESPN roster API (Nov 30). Wednesday (Dec 9): named Andy Dalton's backup for Cleveland. Stefanski: 'Going to make Daniel Jones the backup this week,' and 'He's been here now for a little over a week, so he knows enough to be the backup' (atlantafalcons.com). He must be elevated or signed to the 53 to dress; the team said it will work through the roster mechanics this week (atlantafalcons.com, NBC Sports / PFT). Jones: 'There's so much information and it's really too much to learn right now' (Atlanta News First). Saturday (Dec 12): elevated from the practice squad for Cleveland, his first elevation this season, to back up Dalton (atlantafalcons.com, Atlanta News First / AP). He can be elevated three times before he must be signed to the 53 to keep dressing, and with a practice-squad QB as the backup the emergency third-QB designation no longer applies to Jack Strand (atlantafalcons.com). Wears No. 6 per the ESPN roster API (Dec 13). Sunday (Dec 13): dressed as Dalton's backup at Cleveland (Athlon via Yahoo) and reverts to the practice squad after the game, with one of his three elevations used. Heavy: he will 'have to continue to wait for an opportunity' with Dalton expected to start at Washington. Wednesday (Dec 16): Stefanski said 'I would say Daniel is the backup' behind Andy Dalton for Washington, and would not speculate on a competition for the starting job (Falcons Wire via Yahoo). He is on the practice squad and must be elevated or signed to dress. Saturday (Dec 19): elevated from the practice squad for Washington, his second elevation this season; he can be elevated once more before the team must sign him to the 53 (atlantafalcons.com). Tuesday (Dec 22), 3:02 PM: the Falcons named Jones the starting quarterback for Week 16 against Tampa Bay (atlantafalcons.com), ahead of Andy Dalton, who won at Washington; PFT framed it as the team seeing 'what they have in Jones' (NBC Sports / PFT). Jones on the offense: 'I have always had a lot of respect for Coach (Kevin) Stefanski, what he's about and his offensive system' (atlantafalcons.com). As of Tuesday no roster move had been announced: he is still on the practice squad and must use his third and final elevation or be signed to the 53 to play. It would be his first game action for Atlanta. Wednesday (Dec 23): Jones spoke as the starter: 'First and foremost, I want to play well this weekend and win the game and put the team in a position to win.' He said Seattle had called about signing him off the practice squad and he declined: 'I decided to come here because I wanted to be here.' On 2027: 'As far as the future and what it looks like going forward, I'm not entirely sure yet'; he has no contract for next season (ESPN). OC Tommy Rees called him a fast study (Athlon Sports, citing the team's Tori McElhaney). Still on the practice squad as of Wednesday's coverage, with no elevation or signing announced (ESPN; Athlon Sports). Still on the practice squad in Thursday (Dec 24) coverage, with no third elevation or 53-man signing announced (Falcons Wire via Yahoo; buccaneers.com). Friday (Dec 25): the team's final injury report story calls him the new quarterback making his first start for the franchise; no elevation or signing was announced by Friday (atlantafalcons.com). Saturday (Dec 26): elevated from the practice squad for Tampa Bay along with WR Antwane Wells Jr., and will start Sunday (NBC Sports / PFT; ClutchPoints). It is his third and final standard elevation of the season, so he would have to be signed to the 53-man roster to play again in Weeks 17 and 18 (the elevation limit per the team, Dec 19). He reverts to the practice squad after the game. Sunday (Dec 27): in his Falcons debut, a 26-9 loss to Tampa Bay, he went 20 of 31 for 196 yards with no touchdowns and a fourth-quarter interception (atlantafalcons.com game breakdown). Jones: 'Obviously, it was not good enough.' Stefanski: 'I thought (Jones) performed well and operated well,' and confirmed Jones will start the final two games; with his elevations used up, the team will have to sign him to the 53-man roster this week to play New Orleans (atlantafalcons.com). Still listed on the practice squad on the team roster page Monday morning (Dec 28).",
+    psNote: "Started Wk 16 \u00b7 Starting Wks 17-18 \u00b7 All three elevations used, needs 53-man signing",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/3917792.png",
     career: [
       { years: "2026–", team: "Atlanta Falcons", type: "NFL · practice squad" },
@@ -1741,7 +1741,7 @@ export const PLAYERS = [
     stats: {},
     form: 0,
     status: "practice-squad",
-    injuryNote: "Receiver on the practice squad. Saturday (Dec 26): elevated for the Week 16 game against Tampa Bay, alongside QB Daniel Jones (NBC Sports / PFT), with Drake London ruled out (concussion).",
+    injuryNote: "Receiver on the practice squad. Saturday (Dec 26): elevated for the Week 16 game against Tampa Bay, alongside QB Daniel Jones (NBC Sports / PFT), with Drake London ruled out (concussion). Reverts to the practice squad after the game; listed there on the team roster page (Dec 28).",
     psNote: "Elevated Wk 16",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/4696062.png",
     career: [
@@ -1771,26 +1771,28 @@ export const PLAYERS = [
     ],
   },
   {
-    id: "zacch-pickens",
-    name: "Zacch Pickens",
+    id: "eric-johnson",
+    name: "Eric Johnson II",
     number: 93,
     position: "DT",
     positionGroup: "defense",
     depthRank: 9,
     height: 76,
-    weight: 303,
-    age: 26,
-    experience: 3,
-    college: "South Carolina",
+    weight: 299,
+    age: 28,
+    experience: 5,
+    college: "Missouri State",
     acquired: "ps-2026",
     stats: {},
     form: 0,
     status: "practice-squad",
-    injuryNote: "Defensive tackle on the practice squad. Saturday (Dec 12): elevated for Week 14 at Cleveland, his first elevation this season, with DL LaCale London ruled out and Gervon Dexter questionable (atlantafalcons.com). Reverted to the practice squad after the Cleveland game.",
-    psNote: "Elevated Wk 14",
-    image: "https://a.espncdn.com/i/headshots/nfl/players/full/4426332.png",
+    injuryNote: "Signed to the practice squad Wednesday (Dec 23), per The Athletic's Josh Kendall (NFLTradeRumors), taking the defensive tackle spot previously held by Zacch Pickens (Falcons Wire via Yahoo, Dec 23). A 2022 fifth-round pick of the Colts, he has also been with New England and Minnesota; he was one of Atlanta's final cuts in August, then spent time on Cleveland's practice squad until a November release. In 2025 he played 12 games for Indianapolis with six tackles (NFLTradeRumors). Listed as No. 93 on the team roster page (Dec 28); bio and ESPN ID per the ESPN roster API (Dec 28).",
+    psNote: "Signed Dec 23",
+    image: "https://a.espncdn.com/i/headshots/nfl/players/full/4050971.png",
     career: [
-      { years: "2026–", team: "Atlanta Falcons", type: "NFL · practice squad" },
+      { years: "2026–", team: "Atlanta Falcons", type: "NFL · practice squad (Dec 23)" },
+      { years: "2022–2026", team: "Colts · Patriots · Vikings · Browns", type: "NFL · 2022 Round 5" },
+      { years: "College", team: "Missouri State", type: "College" },
     ],
   },
   {
@@ -2088,15 +2090,15 @@ export const RSS_FEEDS = [
 // NEXT GAME (null during offseason)
 // =========================================
 export const NEXT_GAME = {
-  week: 16,
-  opp: "Tampa Bay Buccaneers",
-  oppAbbr: "TB",
+  week: 17,
+  opp: "New Orleans Saints",
+  oppAbbr: "NO",
   home: true,
   venue: "Mercedes-Benz Stadium · Atlanta",
-  date: "2026-12-27",
+  date: "2027-01-03",
   kickoff: "1:00 PM ET",
-  tv: "CBS",
-  note: "Week 16 home game vs. Tampa Bay, Sunday at 1 PM ET on CBS (atlantafalcons.com, Dec 14). GAME DAY (Sunday, Dec 27): ROSTER MOVES (Saturday, Dec 26): Atlanta elevated QB Daniel Jones and WR Antwane Wells Jr. from the practice squad (NBC Sports / PFT; ClutchPoints via Yahoo). It is Jones' third and final standard elevation, and he makes his Falcons debut as the starter, the team's fourth starting quarterback this season after Cooper Rush, Michael Penix Jr. and Andy Dalton (NBC Sports / PFT). LINE: TB -3 (-110), moneyline TB -160 / ATL +135, total 42.5 at BetMGM (SI Betting); SI picks the under, noting both offenses rank in the bottom third in EPA per play, and Atlanta is 2-8 against the spread in its last 10. FINAL REPORT (Friday, Dec 25; atlantafalcons.com; Buccaneers Wire via Yahoo): Falcons: OUT, RB Bijan Robinson (knee), WR Drake London (concussion) and DB Billy Bowman Jr. (hamstring); QUESTIONABLE, CB C.J. Henderson (ankle). Atlanta held no on-field practice on Christmas, so its Friday report was an estimate; Kendal Daniels, Gervon Dexter Jr., Chris Lindstrom, Cameron Thomas and Olamide Zaccheaus were listed full, and Kyle Pitts and DeMarcco Hellams limited with no designation. Brian Robinson Jr. is expected to lead the backfield, and Jahan Dotson, Zachariah Branch and Chris Blair to see more targets (Atlanta Falcons On SI). Buccaneers: OUT, RB Bucky Irving (ankle/personal) and S Antoine Winfield Jr. (ankle, DNP Friday); QUESTIONABLE, LB Alex Anzalone (ankle) and T Justin Skule (calf), both full Friday. Stefanski on Irving: 'I don't know about the situation period, other than to say you prepare for every player on the roster' (ClutchPoints via Yahoo, citing The Athletic's Josh Kendall). Daniel Jones makes his first Falcons start; no elevation or 53-man signing had been announced by Friday. THURSDAY REPORT (Dec 24, buccaneers.com; Falcons Wire via Yahoo): Falcons: Bijan Robinson (knee) did not practice for a second straight day, and CB C.J. Henderson (ankle) was a new DNP; Drake London (concussion), Kyle Pitts (foot), DeMarcco Hellams (foot), Kendal Daniels (Achilles), Cameron Thomas (groin, new) and Jake Matthews (rest) were limited; Chris Lindstrom (knee), Gervon Dexter Jr. (knee) and Olamide Zaccheaus (illness) were upgraded to full, and Billy Bowman Jr. (hamstring) was full again. Buccaneers: unchanged from Wednesday, with Alex Anzalone (ankle) and Bucky Irving (ankle/personal) out of practice and Antoine Winfield Jr. (ankle) and Justin Skule (calf) limited. Daniel Jones was still on the practice squad in Thursday's coverage. Final reports with game designations come Friday. WEDNESDAY REPORT (Dec 23, buccaneers.com): Falcons: Bijan Robinson (knee) and Olamide Zaccheaus (illness) did not practice; Drake London (concussion), Chris Lindstrom (knee), Gervon Dexter Jr. (knee), DeMarcco Hellams (foot) and Kendal Daniels (Achilles) were limited; Billy Bowman Jr. (hamstring) was full. Buccaneers: LB Alex Anzalone (ankle) and RB Bucky Irving (ankle/personal) did not practice; S Antoine Winfield Jr. (ankle) and T Justin Skule (calf) were limited. Tampa Bay also placed T Tristan Wirfs and NT Vita Vea on injured reserve Wednesday (Athlon Sports; buccaneers.com). JONES (Wednesday): 'First and foremost, I want to play well this weekend and win the game' (ESPN); still on the practice squad with no elevation or signing announced. Atlanta (4-10) snapped a six-game losing streak with a 22-21 comeback at Washington on Dec 20 (AP). Tampa Bay (5-9) lost to New Orleans in Week 15, and Carolina clinched the NFC South (panthers.com). QUARTERBACK (Tuesday, Dec 22): the Falcons named Daniel Jones the Week 16 starter over Andy Dalton (atlantafalcons.com; NBC Sports / PFT). Jones is on the practice squad, so he must be elevated for a third time or signed to the 53; no move had been announced as of Tuesday. HEALTH (Monday, Dec 21): Bijan Robinson's knee is 'stiff, swollen' with no structural damage and he is day-to-day; Drake London is in the concussion protocol (atlantafalcons.com; AJC). TAMPA BAY (Monday): the Bucs are eliminated from playoff contention, and Todd Bowles said WR Kameron Johnson's ankle injury is season-ending (NFLTradeRumors via Yardbarker). The Bucs won the first meeting 16-0 in Tampa on Nov 1. LINE: opened TB -2.5 with a 42.5 total (Dimers, bet365 odds) and moved to TB -3 (SI Betting).",
+  tv: "FOX",
+  note: "Week 17 home game vs. New Orleans, Sunday, Jan 3 at 1 PM ET, Atlanta's final home game of 2026 (atlantafalcons.com). QUARTERBACK (Sunday night, Dec 27): Stefanski confirmed Daniel Jones will start the final two games; Jones has used all three practice-squad elevations, so the Falcons must sign him to the 53-man roster this week (atlantafalcons.com). LAST WEEK: Atlanta (4-11) lost 26-9 to Tampa Bay; New Orleans (5-10) beat Arizona 41-16 (neworleanssaints.com), so the Falcons fall to last in the NFC South. HEALTH: S Jammie Robinson hurt his wrist against Tampa Bay and was ruled out at halftime; Bijan Robinson (knee) and Drake London (concussion) missed Week 16 (atlantafalcons.com). The first Week 17 practice report comes Wednesday. LINE: Saints -2.5 with a 44.5 total, bet365 moneyline NO -160 / ATL +135 (Dimers, updated Dec 27, 9:38 PM ET). Atlanta won the first meeting 45-24 in New Orleans on Oct 5.",
 };
 
 // =========================================
@@ -2353,7 +2355,7 @@ export const SCHEDULE_2026 = [
   },
   {
     week: 16,
-    status: "confirmed",
+    status: "final",
     opponent: "TB",
     opponentName: "Tampa Bay Buccaneers",
     side: "home",
@@ -2361,7 +2363,10 @@ export const SCHEDULE_2026 = [
     kickoffET: "1:00 PM ET",
     tv: "CBS",
     venue: "Mercedes-Benz Stadium, Atlanta",
-    note: "NFC South rematch · set for Sunday at 1 PM ET on CBS (announced Dec 14).",
+    result: "L",
+    atlScore: 9,
+    oppScore: 26,
+    note: "Buccaneers 26-9. Tampa Bay scored on its first five full possessions, opening with a 12-play, 72-yard TD drive capped by Baker Mayfield's 4-yard pass to Emeka Egbuka, and Sean Tucker ran for 125 yards and a TD. Daniel Jones (20-of-31, 196, INT) made his Falcons debut without Bijan Robinson and Drake London; Atlanta ran 10 times for 33 yards. Jake Moody hit a franchise-record 64-yard field goal before halftime, and Kyle Pitts passed 4,000 career receiving yards.",
   },
   {
     week: 17,
@@ -2373,7 +2378,7 @@ export const SCHEDULE_2026 = [
     kickoffET: "1:00 PM ET",
     tv: "FOX",
     venue: "Mercedes-Benz Stadium, Atlanta",
-    note: "Saints rematch · second-to-last week, division stakes likely.",
+    note: "Saints rematch · final home game of 2026; both teams eliminated. Daniel Jones to start (Stefanski, Dec 27). Saints -2.5 (Dimers, Dec 27).",
   },
   {
     week: 18,
@@ -2468,36 +2473,36 @@ export const RESULTS_2026 = [
   { date: "2026-12-06", opp: "DET", home: true, atlScore: 12, oppScore: 20, result: "L" },
   { date: "2026-12-13", opp: "CLE", home: false, atlScore: 13, oppScore: 27, result: "L" },
   { date: "2026-12-20", opp: "WAS", home: false, atlScore: 22, oppScore: 21, result: "W" },
+  { date: "2026-12-27", opp: "TB", home: true, atlScore: 9, oppScore: 26, result: "L" },
 ];
 
 // =========================================
-// NFC SOUTH 2026 STANDINGS — live (through Week 15, Sunday Dec 20)
-// Carolina (8-6) beat Cincinnati and clinched a second straight NFC South title; New Orleans (4-10) beat Tampa Bay (5-9)
-// (panthers.com; Yahoo NFC South Week 15 review). Atlanta (4-10) won 22-21 at Washington.
-// Atlanta is listed ahead of New Orleans at 4-10 on head-to-head (ATL won 45-24 at New Orleans on Oct 5; the rematch is Jan 3).
+// NFC SOUTH 2026 STANDINGS — live (through Week 16, Sunday Dec 27)
+// Carolina (9-6) won 16-6 at Pittsburgh (qcnews; steelers.com); Tampa Bay (6-9) won 26-9 at Atlanta (buccaneers.com);
+// New Orleans (5-10) beat Arizona 41-16 (neworleanssaints.com box score). Atlanta (4-11) drops to last; it hosts New Orleans Jan 3.
 // =========================================
 export const NFC_SOUTH_STANDINGS_2026 = [
-  { team: "Carolina Panthers", code: "CAR", wins: 8, losses: 6, pct: 0.571, divisionFinish: 1 },
-  { team: "Tampa Bay Buccaneers", code: "TB", wins: 5, losses: 9, pct: 0.357, divisionFinish: 2 },
-  { team: "Atlanta Falcons", code: "ATL", wins: 4, losses: 10, pct: 0.286, divisionFinish: 3, isFalcons: true },
-  { team: "New Orleans Saints", code: "NO", wins: 4, losses: 10, pct: 0.286, divisionFinish: 4 },
+  { team: "Carolina Panthers", code: "CAR", wins: 9, losses: 6, pct: 0.6, divisionFinish: 1 },
+  { team: "Tampa Bay Buccaneers", code: "TB", wins: 6, losses: 9, pct: 0.4, divisionFinish: 2 },
+  { team: "New Orleans Saints", code: "NO", wins: 5, losses: 10, pct: 0.333, divisionFinish: 3 },
+  { team: "Atlanta Falcons", code: "ATL", wins: 4, losses: 11, pct: 0.267, divisionFinish: 4, isFalcons: true },
 ];
 
 // =========================================
 // NEWS DIGEST — refreshed daily by scheduled task
 // =========================================
 export const NEWS_DIGEST = {
-  generatedAt: "2026-12-27T09:40:00Z",
+  generatedAt: "2026-12-28T09:45:00Z",
   cover: {
-    kicker: "Game day vs. Tampa Bay: Daniel Jones is elevated a third and final time and makes his first Falcons start, Atlanta's fourth starting quarterback of 2026",
-    headLine1: "Elevated. Starting.",
-    headEm: "Jones' debut is today.",
-    headLine3: "Wells Jr. also up. No Bijan, no London. Bucs -3, 1 PM on CBS.",
-    deck: "Saturday (Dec 26): the Falcons elevated QB Daniel Jones and WR Antwane Wells Jr. from the practice squad for Sunday's game against Tampa Bay (NBC Sports / PFT; ClutchPoints via Yahoo). It is the third and final standard elevation for Jones, who signed to the practice squad Dec 1 after the Colts released him and has dressed twice as Andy Dalton's backup without taking a snap. He becomes Atlanta's fourth starting quarterback this season after Cooper Rush, Michael Penix Jr. and Dalton (NBC Sports / PFT). To play again in Weeks 17 and 18 he would need a 53-man contract. He does it without Bijan Robinson (knee) and Drake London (concussion), both ruled out Friday along with Billy Bowman Jr. (hamstring); C.J. Henderson (ankle) is questionable (atlantafalcons.com). Brian Robinson Jr. is expected to lead the backfield, with Jahan Dotson, Zachariah Branch, Chris Blair and now Wells absorbing London's targets. Tampa Bay is without Bucky Irving and Antoine Winfield Jr. (Buccaneers Wire via Yahoo). Atlanta is 4-10, Tampa Bay 5-9 and eliminated; BetMGM has the Bucs -3 with a 42.5 total (SI Betting). Kickoff at 1 PM ET on CBS from Mercedes-Benz Stadium.",
+    kicker: "Buccaneers 26, Falcons 9: Daniel Jones' debut ends in a loss, but Stefanski says Jones starts the last two games",
+    headLine1: "Debut done. Job kept.",
+    headEm: "Jones starts the final two.",
+    headLine3: "Bucs 26-9. Moody's record 64-yarder. Saints next, Jan 3.",
+    deck: "Sunday (Dec 27): Tampa Bay scored on each of its first five full possessions and beat Atlanta 26-9 at Mercedes-Benz Stadium (atlantafalcons.com). Daniel Jones, elevated for a third and final time, went 20 of 31 for 196 yards with a fourth-quarter interception in his Falcons debut, playing without Bijan Robinson and Drake London. The run game managed 33 yards on 10 carries while Sean Tucker ran for 125 for the Bucs (Falcons Wire via Yahoo). Stefanski: 'I thought (Jones) performed well and operated well,' and he confirmed Jones will start the final two games, which means a 53-man contract this week (atlantafalcons.com). The bright spots were Jake Moody's 64-yard field goal, the longest in franchise history, Kyle Pitts passing 4,000 career receiving yards and rookie Kendal Daniels reaching 100 tackles. S Jammie Robinson left with a wrist injury. At 4-11, Atlanta drops to last in the NFC South after New Orleans beat Arizona 41-16; the Saints visit on Jan 3 as 2.5-point favorites (Dimers).",
     byline: "The Tracker Desk",
     filedFrom: "Mercedes-Benz Stadium",
     photoId: "daniel-jones",
-    stampLabel: "Sun Dec 27 · Game day · Jones elevated (3rd and final) and starts · Wells Jr. elevated · Bijan, London, Bowman OUT · Henderson questionable · Bucs: Irving, Winfield OUT · ATL 4-10 vs. TB 5-9 · 1 PM, CBS · TB -3, O/U 42.5",
+    stampLabel: "Mon Dec 28 · FINAL: TB 26, ATL 9 · Jones 20/31, 196, INT · Stefanski: Jones starts Wks 17-18 (needs 53-man deal) · Moody 64-yd FG, franchise record · J. Robinson wrist · ATL 4-11, last in NFC South · Saints next, Jan 3, NO -2.5",
     // Custom cover photo. If the file at coverImageUrl 404s, the MagazineView
     // CoverImage component gracefully falls back to the photoId headshot.
     // STATUS (2026-07-20 scheduled run): cover request QUEUED, ending the two-cycle skip streak.
@@ -3282,9 +3287,13 @@ export const NEWS_DIGEST = {
     // London ruled out, Bowman out, Henderson questionable; Bucs lose Irving and Winfield). Fallback photoId moved to daniel-jones. Pointer unchanged.
     // STATUS (2026-12-27 cloud run, Sun early ET, game day): image request SKIPPED (cloud run). Kicker and deck rotated onto Saturday's elevation of
     // Daniel Jones (third and final) and Antwane Wells Jr. Fallback photoId kept at daniel-jones. Pointer unchanged.
+    // STATUS (2026-12-28 cloud run, Mon early ET): image request SKIPPED (cloud run). Kicker and deck rotated onto the 26-9 loss to Tampa Bay,
+    // Jones' debut and Stefanski confirming him for Weeks 17-18. Fallback photoId kept at daniel-jones. Pointer unchanged.
     coverImageUrl: "/falcons-tracker/assets/cover/2026-09-25-penix-lambeau-return.jpg",
   },
   sources: [
+    "atlantafalcons.com game breakdown (Dec 27)", "atlantafalcons.com (Dec 27)", "Falcons Wire (Yahoo, Dec 27)", "neworleanssaints.com box score (Dec 27)",
+    "QC News (Dec 27)", "Dimers (Dec 27)", "atlantafalcons.com roster (Dec 28)", "ESPN roster API (Dec 28)", "NFLTradeRumors (Dec 23)", "Falcons Wire (Yahoo, Dec 23)",
     "NBC Sports / PFT (Dec 26)", "ClutchPoints (Yahoo, Dec 26)", "SI Betting (Dec 22, BetMGM odds)",
     "atlantafalcons.com final injury report (Dec 25)", "Atlanta Falcons On SI (Dec 25)", "Buccaneers Wire (Yahoo, Dec 25)", "ClutchPoints (Yahoo, Dec 25)", "SI Betting (Dec 22)",
     "buccaneers.com injury report (Dec 24)", "Falcons Wire (Yahoo, Dec 24)",
@@ -3424,67 +3433,74 @@ export const NEWS_DIGEST = {
   ],
   topics: [
     {
-      title: "Jones elevated, starts today",
-      detail: "Saturday (Dec 26): the Falcons elevated QB Daniel Jones from the practice squad, and he starts Sunday against Tampa Bay at 1 PM on CBS (NBC Sports / PFT). He is Atlanta's fourth starting quarterback this season, after Cooper Rush, Michael Penix Jr. and Andy Dalton.",
-      category: "coaching",
-      sourceUrl: "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-elevate-daniel-jones-from-the-practice-squad-and-he-will-start-sunday",
-      sourceLabel: "NBC Sports / PFT",
+      title: "Buccaneers 26, Falcons 9",
+      detail: "Sunday (Dec 27): Tampa Bay scored on each of its first five full possessions and beat Atlanta 26-9 at Mercedes-Benz Stadium (atlantafalcons.com). Sean Tucker ran for 125 yards and a touchdown in place of Bucky Irving, and the Falcons were held to 33 rushing yards on 10 carries (Falcons Wire via Yahoo). Atlanta falls to 4-11.",
+      category: "games",
+      sourceUrl: "https://www.atlantafalcons.com/news/game-breakdown-what-happened-falcons-buccaneers-score-takeaways",
+      sourceLabel: "atlantafalcons.com",
     },
     {
-      title: "That was Jones' last elevation",
-      detail: "Jones had already been elevated for Cleveland (Dec 12) and Washington (Dec 19), so Saturday's move uses his third and final standard elevation (atlantafalcons.com, Dec 19). To dress for the Week 17 trip to New Orleans or the finale, Atlanta would have to sign him to the 53-man roster; he has no contract for 2027 (ESPN, Dec 23).",
+      title: "Jones will start the last two games",
+      detail: "Sunday (Dec 27): Stefanski confirmed Daniel Jones will finish the season as the starter. Jones has used all three practice-squad elevations, so Atlanta must sign him to the 53-man roster this week to play New Orleans (atlantafalcons.com). As of Monday morning he is still listed on the practice squad.",
       category: "contracts",
-      sourceUrl: "https://clutchpoints.com/nfl/atlanta-falcons/falcons-news-officially-elevates-daniel-jones-buccaneers-clash",
-      sourceLabel: "ClutchPoints",
-    },
-    {
-      title: "Antwane Wells Jr. called up with London out",
-      detail: "Saturday (Dec 26): WR Antwane Wells Jr. was also elevated from the practice squad for Sunday (NBC Sports / PFT), adding a receiver with Drake London ruled out in the concussion protocol.",
-      category: "games",
-      sourceUrl: "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-elevate-daniel-jones-from-the-practice-squad-and-he-will-start-sunday",
-      sourceLabel: "NBC Sports / PFT",
-    },
-    {
-      title: "Bijan and London ruled out for Tampa Bay",
-      detail: "Friday (Dec 25): the Falcons ruled out RB Bijan Robinson (knee) and WR Drake London (concussion) for Sunday's game, along with DB Billy Bowman Jr. (hamstring) (atlantafalcons.com). Robinson misses his first game of the season; London was limited all week but never completed the full practice needed to clear the protocol (Atlanta Falcons On SI).",
-      category: "injuries",
-      sourceUrl: "https://www.atlantafalcons.com/news/falcons-injury-report-bijan-robinson-drake-london-out-buccaneers",
+      sourceUrl: "https://www.atlantafalcons.com/news/daniel-jones-to-start-final-two-games-2026-season",
       sourceLabel: "atlantafalcons.com",
     },
     {
-      title: "Henderson questionable; Christmas report was an estimate",
-      detail: "Friday (Dec 25): CB C.J. Henderson (ankle) is the only Falcon listed questionable. Atlanta held no on-field practice on Christmas, so the final report was estimated: Kendal Daniels, Gervon Dexter Jr., Chris Lindstrom, Cameron Thomas and Olamide Zaccheaus full; Kyle Pitts and DeMarcco Hellams limited with no designation (atlantafalcons.com).",
-      category: "injuries",
-      sourceUrl: "https://www.atlantafalcons.com/news/falcons-injury-report-bijan-robinson-drake-london-out-buccaneers",
+      title: "Jones' debut: 20 of 31, 196 yards, one pick",
+      detail: "In his first Falcons start, Jones completed 20 of 31 passes for 196 yards with no touchdowns and a fourth-quarter interception, a back-shoulder throw to Zachariah Branch that CB Ayden Garnes broke on (atlantafalcons.com). Jones: 'Obviously, it was not good enough.'",
+      category: "games",
+      sourceUrl: "https://www.atlantafalcons.com/news/game-breakdown-what-happened-falcons-buccaneers-score-takeaways",
       sourceLabel: "atlantafalcons.com",
     },
     {
-      title: "Brian Robinson Jr. takes the backfield",
-      detail: "With Bijan out, Brian Robinson Jr., back from injured reserve, is expected to handle most of the carries, and Jahan Dotson, Zachariah Branch and Chris Blair should see more targets with London out (Atlanta Falcons On SI, Dec 25). Stefanski: 'He ran very typical to his style. He was downhill. So yeah, he's ready to roll. He's feeling good' (atlantafalcons.com).",
+      title: "Stefanski: 'run the ball better, and more'",
+      detail: "Sunday (Dec 27): 'I thought he performed well and operated well,' Stefanski said of Jones, but 'We have to run the ball better - and more - and then that's friendly to a quarterback.' He also pointed to third downs: 'Obviously, it's difficult to win if you don't possess the ball' (Falcons Wire via Yahoo). Tampa Bay converted 8 of 11 third downs through three quarters (atlantafalcons.com).",
+      category: "coaching",
+      sourceUrl: "https://sports.yahoo.com/nfl/articles/kevin-stefanski-comments-falcons-26-213903370.html",
+      sourceLabel: "Falcons Wire (Yahoo)",
+    },
+    {
+      title: "Moody hits a franchise-record 64-yarder",
+      detail: "Sunday (Dec 27): Jake Moody made a 64-yard field goal at the end of the first half, the longest in Falcons history (the old record, 59, was shared by Matt Bryant and Morten Andersen) and tied for the NFL's longest this season (atlantafalcons.com).",
       category: "games",
-      sourceUrl: "https://www.si.com/nfl/falcons/onsi/falcons-set-game-status-for-bijan-robinson-and-drake-london-for-buccaneers",
-      sourceLabel: "Atlanta Falcons On SI",
+      sourceUrl: "https://www.atlantafalcons.com/news/game-breakdown-what-happened-falcons-buccaneers-score-takeaways",
+      sourceLabel: "atlantafalcons.com",
     },
     {
-      title: "Bucs rule out Irving and Winfield",
-      detail: "Friday (Dec 25): Tampa Bay ruled out RB Bucky Irving (ankle/personal), who missed every practice, and S Antoine Winfield Jr. (ankle), who sat Friday after two limited days. LB Alex Anzalone and T Justin Skule are questionable after full practices Friday; Sean Tucker is expected to lead the Bucs' rushing again (Buccaneers Wire via Yahoo).",
+      title: "Pitts passes 4,000; Daniels hits 100 tackles",
+      detail: "Sunday (Dec 27): Kyle Pitts reached 4,000 career receiving yards, the fourth-youngest Falcon to do it, and rookie LB Kendal Daniels reached 100 tackles, the fourth Falcons rookie in 30 years to get there (atlantafalcons.com).",
+      category: "games",
+      sourceUrl: "https://www.atlantafalcons.com/news/game-breakdown-what-happened-falcons-buccaneers-score-takeaways",
+      sourceLabel: "atlantafalcons.com",
+    },
+    {
+      title: "Jammie Robinson hurts wrist",
+      detail: "Sunday (Dec 27): S Jammie Robinson injured his wrist in the first half and was downgraded to out at halftime. Bijan Robinson (knee) and Drake London (concussion) missed the game, and C.J. Henderson (ankle) did not play (atlantafalcons.com). The first Week 17 practice report comes Wednesday.",
       category: "injuries",
-      sourceUrl: "https://sports.yahoo.com/nfl/articles/buccaneers-vs-falcons-friday-injury-220517083.html",
-      sourceLabel: "Buccaneers Wire (Yahoo)",
+      sourceUrl: "https://www.atlantafalcons.com/news/game-breakdown-what-happened-falcons-buccaneers-score-takeaways",
+      sourceLabel: "atlantafalcons.com",
     },
     {
-      title: "Stefanski on Irving: 'prepare for every player'",
-      detail: "Asked about Bucky Irving's uncertain status, Stefanski said: 'I don't know about the situation period, other than to say you prepare for every player on the roster' (ClutchPoints via Yahoo, Dec 25, citing The Athletic's Josh Kendall).",
-      category: "coaching",
-      sourceUrl: "https://sports.yahoo.com/nfl/articles/falcons-kevin-stefanski-keeps-blunt-082545033.html",
-      sourceLabel: "ClutchPoints (Yahoo)",
+      title: "Falcons drop to last in the NFC South",
+      detail: "Week 16: Carolina (9-6) won 16-6 at Pittsburgh for its first winning record since 2017 (QC News), Tampa Bay moved to 6-9, and New Orleans (5-10) beat Arizona 41-16 (neworleanssaints.com). At 4-11, Atlanta is now fourth in the division.",
+      category: "games",
+      sourceUrl: "https://www.neworleanssaints.com/game-day/2026/reg-week16/cardinals-at-saints/box-score",
+      sourceLabel: "neworleanssaints.com",
     },
     {
-      title: "Jones on choosing Atlanta: 'I wanted to be here'",
-      detail: "Wednesday (Dec 23), in his first availability as the starter: 'First and foremost, I want to play well this weekend and win the game and put the team in a position to win.' Jones said Seattle called about signing him off the practice squad and he turned it down. On 2027, with no contract for next season: 'As far as the future and what it looks like going forward, I'm not entirely sure yet' (ESPN).",
-      category: "coaching",
-      sourceUrl: "https://www.espn.com/nfl/story/_/id/50869082/daniel-jones-takes-falcons-qb1-eye-future",
-      sourceLabel: "ESPN",
+      title: "Week 17: Saints at home, Saints -2.5",
+      detail: "New Orleans visits Mercedes-Benz Stadium on Sunday, Jan 3 at 1 PM ET, Atlanta's final home game of the season (atlantafalcons.com). Early line: Saints -2.5 with a 44.5 total; bet365 moneyline NO -160 / ATL +135 (Dimers, Dec 27). Atlanta won the first meeting 45-24 on Oct 5.",
+      category: "games",
+      sourceUrl: "https://www.dimers.com/nfl/predictions/2026_17_atl_no",
+      sourceLabel: "Dimers",
+    },
+    {
+      title: "DT Eric Johnson II joins the practice squad",
+      detail: "Wednesday (Dec 23): Atlanta signed DT Eric Johnson II to the practice squad (NFLTradeRumors, citing The Athletic's Josh Kendall), filling the spot Zacch Pickens held (Falcons Wire via Yahoo). Johnson, a 2022 Colts fifth-rounder, was one of the Falcons' final cuts in August. He wears No. 93 on the team roster page.",
+      category: "free-agency",
+      sourceUrl: "https://nfltraderumors.co/falcons-sign-dt-eric-johnson-ii-to-practice-squad/",
+      sourceLabel: "NFLTradeRumors",
     },
     {
       title: "Bucs put Wirfs and Vea on IR",
@@ -3494,18 +3510,11 @@ export const NEWS_DIGEST = {
       sourceLabel: "buccaneers.com",
     },
     {
-      title: "Stefanski: 'I know it's unique'",
-      detail: "Tuesday (Dec 22): Stefanski announced the switch himself ('Obviously you guys saw the news; we'll start Daniel Jones') and said 'I have a huge amount of respect for Andy Dalton' after Sunday's win. On Jones: 'Daniel has now been here for a minute, where he's comfortable in what we're doing' (Atlanta Falcons On SI).",
+      title: "Jones on choosing Atlanta: 'I wanted to be here'",
+      detail: "Wednesday (Dec 23), in his first availability as the starter: 'First and foremost, I want to play well this weekend and win the game and put the team in a position to win.' Jones said Seattle called about signing him off the practice squad and he turned it down. On 2027, with no contract for next season: 'As far as the future and what it looks like going forward, I'm not entirely sure yet' (ESPN).",
       category: "coaching",
-      sourceUrl: "https://www.si.com/nfl/falcons/onsi/stefanski-defends-falcons-qb-change-to-daniel-jones-after-andy-daltons-finest-hour",
-      sourceLabel: "Atlanta Falcons On SI",
-    },
-    {
-      title: "Daniel Jones named the Week 16 starter",
-      detail: "Tuesday (Dec 22): the Falcons named Jones the starting quarterback for Sunday's game against Tampa Bay (atlantafalcons.com), two days after Andy Dalton won at Washington. PFT: Dalton 'will head back to the bench in Week 16 as the Falcons see what they have in Jones.' Jones signed to the practice squad Dec 1 and has dressed twice as the backup without taking a snap.",
-      category: "coaching",
-      sourceUrl: "https://www.atlantafalcons.com/news/atlanta-falcons-name-daniel-jones-the-starting-quarterback-for-week-16",
-      sourceLabel: "atlantafalcons.com",
+      sourceUrl: "https://www.espn.com/nfl/story/_/id/50869082/daniel-jones-takes-falcons-qb1-eye-future",
+      sourceLabel: "ESPN",
     },
     {
       title: "Falcons 22, Commanders 21: the skid is over",
@@ -3521,20 +3530,49 @@ export const NEWS_DIGEST = {
       sourceUrl: "https://bloggingdirty.com/falcons-2027-draft-pick-watch-atlanta-blew-up-their-hopes-of-landing-cj-carr-01maanb32a0a",
       sourceLabel: "BloggingDirty",
     },
-    {
-      title: "Week 16: Tampa Bay at home, Sunday, 1 PM, CBS",
-      detail: "The Buccaneers (5-9) come to Mercedes-Benz Stadium on Sunday, Dec 27 at 1 PM ET on CBS (atlantafalcons.com, Dec 14). Tampa Bay lost to New Orleans in Week 15 and won the first meeting 16-0 on Nov 1. The line opened at Tampa Bay -2.5 with a 42.5 total (Dimers, bet365 odds) and has moved to Bucs -3, with the Bucs -160 on the moneyline at BetMGM (SI Betting). Atlanta will be without Bijan Robinson and Drake London; Tampa Bay without Bucky Irving and Antoine Winfield Jr. (final reports, Dec 25).",
-      category: "games",
-      sourceUrl: "https://www.atlantafalcons.com/news/league-updates-falcons-buccaneers-week-16-game-time-and-date",
-      sourceLabel: "atlantafalcons.com",
-    },
   ],
 };
 
 export const INTERVIEWS = {
-  generatedAt: "2026-12-24T09:50:00Z",
-  windowLabel: "Tampa Bay Week · Dec 21 → Dec 27",
+  generatedAt: "2026-12-28T09:45:00Z",
+  windowLabel: "Saints Week · Dec 28 → Jan 3",
   sessions: [
+    {
+      id: "stefanski-2026-12-27",
+      speaker: "Kevin Stefanski",
+      role: "Head Coach",
+      date: "2026-12-27",
+      venue: "Mercedes-Benz Stadium · Atlanta",
+      session: "Week 16 vs. Tampa Bay · Postgame",
+      sourceUrl: "https://sports.yahoo.com/nfl/articles/kevin-stefanski-comments-falcons-26-213903370.html",
+      summary: "After the 26-9 loss to Tampa Bay, Stefanski defended Daniel Jones' debut, put the blame on the run game, third downs and self-inflicted setbacks, and confirmed Jones will start the final two games. Quotes via Falcons Wire (Yahoo) and atlantafalcons.com.",
+      pullQuote: "I thought he performed well and operated well.",
+      bullets: [
+        "On the run game: 'We have to run the ball better - and more - and then that's friendly to a quarterback'; Atlanta ran 10 times for 33 yards (Falcons Wire)",
+        "On possession: 'Obviously, it's difficult to win if you don't possess the ball,' citing third downs on both sides",
+        "Said 'self-inflicted wounds' left Jones and the offense in hard down-and-distance situations",
+        "Confirmed Jones will start Weeks 17 and 18; he must be signed to the 53-man roster this week (atlantafalcons.com)",
+      ],
+      topics: ["buccaneers", "week-16", "postgame", "daniel-jones", "run-game", "third-down"],
+    },
+    {
+      id: "jones-2026-12-27",
+      speaker: "Daniel Jones",
+      role: "Quarterback",
+      date: "2026-12-27",
+      venue: "Mercedes-Benz Stadium · Atlanta",
+      session: "Week 16 vs. Tampa Bay · Postgame",
+      sourceUrl: "https://www.atlantafalcons.com/news/daniel-jones-to-start-final-two-games-2026-season",
+      summary: "After his first Falcons start, a 26-9 loss in which he went 20 of 31 for 196 yards and an interception, Jones was blunt about the result and pointed to the film. Quotes via atlantafalcons.com.",
+      pullQuote: "Obviously, it was not good enough.",
+      bullets: [
+        "Went 20 of 31 for 196 yards, no touchdowns and a fourth-quarter interception (atlantafalcons.com game breakdown)",
+        "Played without Bijan Robinson (knee) and Drake London (concussion)",
+        "On the week ahead: 'I am looking forward to watching the film and getting back to work this week'",
+        "Will start the last two games but must first be signed to the 53, having used all three elevations (atlantafalcons.com)",
+      ],
+      topics: ["buccaneers", "week-16", "postgame", "daniel-jones", "debut"],
+    },
     {
       id: "jones-2026-12-23",
       speaker: "Daniel Jones",
@@ -3607,42 +3645,6 @@ export const INTERVIEWS = {
         "Branch, on his first career touchdown: 'But it's definitely going to be a memorable one, for sure'",
       ],
       topics: ["commanders", "week-15", "postgame", "dalton", "branch", "game-ball"],
-    },
-    {
-      id: "stefanski-2026-12-18",
-      speaker: "Kevin Stefanski",
-      role: "Head Coach",
-      date: "2026-12-18",
-      venue: "IBM Performance Field · Flowery Branch",
-      session: "Week 15 at Washington · Friday Press Conference",
-      sourceUrl: "https://athlonsports.com/nfl/brian-robinson-jr-update-falcons-commanders-stefanski",
-      summary: "On the day of the final Week 15 injury report, Stefanski held off on a decision about activating Brian Robinson Jr. from injured reserve for the trip to Washington, his former team. Billy Bowman Jr. was ruled out and four Falcons were listed questionable. Quotes via Athlon Sports and Atlanta Falcons On SI.",
-      pullQuote: "I know he wants to go, but we will see how the weekend goes before making a final decision.",
-      bullets: [
-        "On Brian Robinson Jr.: 'So good to see him practice this week'",
-        "On how Robinson's hamstring held up: 'Like any injury, you want to see how he responds'",
-        "Did not make the activation call Friday; Robinson, listed questionable, must be activated by Saturday afternoon to play (Athlon Sports)",
-        "Praised Jalon Walker's 'unbelievable impact on our team' (Athlon Sports)",
-      ],
-      topics: ["commanders-week", "week-15", "brian-robinson", "injured-reserve", "injury-report", "jalon-walker"],
-    },
-    {
-      id: "rees-2026-12-17",
-      speaker: "Tommy Rees",
-      role: "Offensive Coordinator",
-      date: "2026-12-17",
-      venue: "IBM Performance Field · Flowery Branch",
-      session: "Week 15 at Washington · Coordinators' Availability",
-      sourceUrl: "https://wire.report/article/falcons-oc-tommy-rees-says-it-is-his-job-to-get-high-level-p-2026-12-17",
-      summary: "At the coordinators' Thursday availability, Rees took ownership of the offense's struggles and of Michael Penix Jr.'s development, saying the talent is there and drawing it out is on him. He also addressed the false starts that hurt Atlanta at Cleveland. Quotes via ESPN's Marc Raimondi on X, as compiled by Wire Report.",
-      pullQuote: "It's my job to get that out of him.",
-      bullets: [
-        "On Penix: he has 'played at a high level, so you know it's in him'",
-        "On developing Penix: 'I would just fall back on, it's our job to get that out of him'",
-        "On the offense's play: it 'starts with me and ends with me'",
-        "Called Corey Levin's three false starts at Cleveland frustrating, noting they came on 'critical downs'",
-      ],
-      topics: ["commanders-week", "week-15", "penix", "rees", "levin", "false-starts"],
     },
   ],
 };
