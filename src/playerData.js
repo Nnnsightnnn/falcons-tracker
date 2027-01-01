@@ -96,7 +96,7 @@ export const PLAYERS = [
     stats: { rushYds: 1478, rushTDs: 14, rushAttempts: 299, receptions: 64, recYds: 820, recTDs: 2, targets: 82 },
     form: 9.2,
     status: "questionable",
-    injuryNote: "Signed a three-year extension worth up to $75M (Aug 4) that ended a five-day hold-in and made him the highest-paid running back in NFL history: $51M guaranteed and $37M at signing, the most ever guaranteed to a back, running through 2030. Stefanski said there would be a ramp-up period rather than a full-speed return; Robinson logged his first full-team 11-on-11 reps of camp on Aug 7 and produced a wheel-route touchdown from Tua. Sunday (Nov 15): 16 carries for 71 yards and a 3-yard fourth-quarter touchdown, Atlanta's only TD, in the 35-13 loss to Kansas City (AP via WYFF). On the home crowd booing: 'So yeah, when they boo us, we deserve it' (ESPN). Sunday (Nov 29): 27 carries for 151 yards and a 3-yard TD, plus 2 catches for 32 yards, in the 28-14 loss at Minnesota; passed 1,000 rushing yards for the third straight season in the first half (AP, atlantafalcons.com). On Penix: 'Everybody on this team is going to back him' (AP via WJCL). Sunday (Dec 13): 8 carries for 31 yards plus 3 catches for 23 yards and a 1-yard TD reception at Cleveland; reached 1,500 scrimmage yards for a third straight season, the longest such streak in franchise history (clevelandbrowns.com; atlantafalcons.com). Sunday (Dec 20): left the 22-21 win at Washington with a knee injury (Yahoo Sports). Monday (Dec 21): Stefanski said the knee is 'stiff, swollen' with no structural damage and he is day-to-day; MRIs were clean (atlantafalcons.com; AJC). Status moved to questionable (day-to-day) for Week 16 vs. Tampa Bay. Wednesday (Dec 23), first Week 16 report: did not practice (knee) (buccaneers.com injury report; Adam Schefter via Wire Report). Thursday (Dec 24), second Week 16 report: did not practice (knee) for a second straight day (buccaneers.com injury report; Falcons Wire via Yahoo). Friday (Dec 25), final Week 16 report: did not practice (estimated; no on-field practice on Christmas) and ruled OUT vs. Tampa Bay, his first missed game of 2026; Brian Robinson Jr. is expected to carry most of the backfield load (atlantafalcons.com; Atlanta Falcons On SI). Status kept at questionable because the tracker schema has no single-game 'out' value. Monday (Dec 28): Stefanski still calls him day to day for Week 17 vs. New Orleans: 'I'll have a better update for you guys on Wednesday' (Falcons Wire via Yahoo). Per the AJC (Dec 28), Atlanta will not shut him down: if healthy, he plays the final two games regardless of the standings. Wednesday (Dec 30), first Week 17 report: FULL (knee), his first full practice since the injury (atlantafalcons.com). Asked whether he expects to play the Saints, he said 'Yes' (Atlanta Falcons On SI via Yahoo). Status kept at questionable until Friday's final report.",
+    injuryNote: "Signed a three-year extension worth up to $75M (Aug 4) that ended a five-day hold-in and made him the highest-paid running back in NFL history: $51M guaranteed and $37M at signing, the most ever guaranteed to a back, running through 2030. Stefanski said there would be a ramp-up period rather than a full-speed return; Robinson logged his first full-team 11-on-11 reps of camp on Aug 7 and produced a wheel-route touchdown from Tua. Sunday (Nov 15): 16 carries for 71 yards and a 3-yard fourth-quarter touchdown, Atlanta's only TD, in the 35-13 loss to Kansas City (AP via WYFF). On the home crowd booing: 'So yeah, when they boo us, we deserve it' (ESPN). Sunday (Nov 29): 27 carries for 151 yards and a 3-yard TD, plus 2 catches for 32 yards, in the 28-14 loss at Minnesota; passed 1,000 rushing yards for the third straight season in the first half (AP, atlantafalcons.com). On Penix: 'Everybody on this team is going to back him' (AP via WJCL). Sunday (Dec 13): 8 carries for 31 yards plus 3 catches for 23 yards and a 1-yard TD reception at Cleveland; reached 1,500 scrimmage yards for a third straight season, the longest such streak in franchise history (clevelandbrowns.com; atlantafalcons.com). Sunday (Dec 20): left the 22-21 win at Washington with a knee injury (Yahoo Sports). Monday (Dec 21): Stefanski said the knee is 'stiff, swollen' with no structural damage and he is day-to-day; MRIs were clean (atlantafalcons.com; AJC). Status moved to questionable (day-to-day) for Week 16 vs. Tampa Bay. Wednesday (Dec 23), first Week 16 report: did not practice (knee) (buccaneers.com injury report; Adam Schefter via Wire Report). Thursday (Dec 24), second Week 16 report: did not practice (knee) for a second straight day (buccaneers.com injury report; Falcons Wire via Yahoo). Friday (Dec 25), final Week 16 report: did not practice (estimated; no on-field practice on Christmas) and ruled OUT vs. Tampa Bay, his first missed game of 2026; Brian Robinson Jr. is expected to carry most of the backfield load (atlantafalcons.com; Atlanta Falcons On SI). Status kept at questionable because the tracker schema has no single-game 'out' value. Monday (Dec 28): Stefanski still calls him day to day for Week 17 vs. New Orleans: 'I'll have a better update for you guys on Wednesday' (Falcons Wire via Yahoo). Per the AJC (Dec 28), Atlanta will not shut him down: if healthy, he plays the final two games regardless of the standings. Wednesday (Dec 30), first Week 17 report: FULL (knee), his first full practice since the injury (atlantafalcons.com). Asked whether he expects to play the Saints, he said 'Yes' (Atlanta Falcons On SI via Yahoo). Thursday (Dec 31), second Week 17 report: FULL (knee) again; Falcons Wire says he is expected to play Sunday (Falcons Wire via Yahoo; neworleanssaints.com report table). Status kept at questionable until Friday's final report.",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/4430807.png",
     contract: { years: 3, total: 75000000, guaranteed: 51000000, apy: 25000000, throughYear: 2030, cap2026: 9000000 },
     career: [
@@ -143,7 +143,7 @@ export const PLAYERS = [
     stats: { receptions: 105, recYds: 1271, recTDs: 9, targets: 145 },
     form: 9.0,
     status: "questionable",
-    injuryNote: "Hip. Added to the Week 6 report on Friday (Oct 16) as a limited participant after not appearing earlier in the week, but carries no game designation for Chicago (atlantafalcons.com, Falcons Wire). Sunday (Oct 25): evaluated for a concussion in the third quarter vs. San Francisco, cleared and returned; finished with seven catches for 66 yards and a 21-yard TD, his first of the season (atlantafalcons.com, CBS Sports). Sunday (Nov 15): six catches for 109 yards vs. Kansas City (NBC Sports), then evaluated for a concussion late in the game and listed questionable to return; with the game decided he did not go back in (ClutchPoints via Yahoo, citing the team's Tori McElhaney). Monday (Nov 16): Stefanski said London was cleared after the in-game concussion check (ESPN, AP via Atlanta News First). Status moved back to active; the Week 11 bye gives him two weeks before Minnesota. Sunday (Dec 6): left in the first quarter vs. Detroit with a shoulder injury but returned (AP via News4JAX), and caught Andy Dalton's touchdown pass, Atlanta's only TD, in the 20-12 loss (ESPN); Ball Exclusives (via Yardbarker) lists him with 8 catches for 88 yards. Sunday (Dec 13): 8 catches for 126 yards and a 16-yard TD at Cleveland, passing 5,000 career receiving yards and 1,000 yards this season on the score (Athlon via Yahoo; atlantafalcons.com). Sunday (Dec 20): left the 22-21 win at Washington with a concussion (Yahoo Sports; Athlon Sports). Monday (Dec 21): remains in the concussion protocol (AJC). Status moved to questionable pending the protocol. Wednesday (Dec 23), first Week 16 report: limited (concussion), back on the practice field while still in the protocol (buccaneers.com injury report; Athlon Sports). Thursday (Dec 24), second Week 16 report: limited (concussion) again, still in the protocol (buccaneers.com injury report; Falcons Wire via Yahoo). Friday (Dec 25), final Week 16 report: limited (estimated) and ruled OUT vs. Tampa Bay after not clearing the concussion protocol; Jahan Dotson, Zachariah Branch and Chris Blair are expected to take on more (atlantafalcons.com; Atlanta Falcons On SI). Status kept at questionable because the tracker schema has no single-game 'out' value. Monday (Dec 28): Stefanski still calls him day to day for Week 17 vs. New Orleans, with a fuller update due Wednesday (Falcons Wire via Yahoo). Per the AJC (Dec 28), Atlanta will not shut him down: if healthy, he plays the final two games regardless of the standings. Wednesday (Dec 30), first Week 17 report: limited (concussion), still in the protocol; league rules require full participation before a player in protocol is cleared (atlantafalcons.com).",
+    injuryNote: "Hip. Added to the Week 6 report on Friday (Oct 16) as a limited participant after not appearing earlier in the week, but carries no game designation for Chicago (atlantafalcons.com, Falcons Wire). Sunday (Oct 25): evaluated for a concussion in the third quarter vs. San Francisco, cleared and returned; finished with seven catches for 66 yards and a 21-yard TD, his first of the season (atlantafalcons.com, CBS Sports). Sunday (Nov 15): six catches for 109 yards vs. Kansas City (NBC Sports), then evaluated for a concussion late in the game and listed questionable to return; with the game decided he did not go back in (ClutchPoints via Yahoo, citing the team's Tori McElhaney). Monday (Nov 16): Stefanski said London was cleared after the in-game concussion check (ESPN, AP via Atlanta News First). Status moved back to active; the Week 11 bye gives him two weeks before Minnesota. Sunday (Dec 6): left in the first quarter vs. Detroit with a shoulder injury but returned (AP via News4JAX), and caught Andy Dalton's touchdown pass, Atlanta's only TD, in the 20-12 loss (ESPN); Ball Exclusives (via Yardbarker) lists him with 8 catches for 88 yards. Sunday (Dec 13): 8 catches for 126 yards and a 16-yard TD at Cleveland, passing 5,000 career receiving yards and 1,000 yards this season on the score (Athlon via Yahoo; atlantafalcons.com). Sunday (Dec 20): left the 22-21 win at Washington with a concussion (Yahoo Sports; Athlon Sports). Monday (Dec 21): remains in the concussion protocol (AJC). Status moved to questionable pending the protocol. Wednesday (Dec 23), first Week 16 report: limited (concussion), back on the practice field while still in the protocol (buccaneers.com injury report; Athlon Sports). Thursday (Dec 24), second Week 16 report: limited (concussion) again, still in the protocol (buccaneers.com injury report; Falcons Wire via Yahoo). Friday (Dec 25), final Week 16 report: limited (estimated) and ruled OUT vs. Tampa Bay after not clearing the concussion protocol; Jahan Dotson, Zachariah Branch and Chris Blair are expected to take on more (atlantafalcons.com; Atlanta Falcons On SI). Status kept at questionable because the tracker schema has no single-game 'out' value. Monday (Dec 28): Stefanski still calls him day to day for Week 17 vs. New Orleans, with a fuller update due Wednesday (Falcons Wire via Yahoo). Per the AJC (Dec 28), Atlanta will not shut him down: if healthy, he plays the final two games regardless of the standings. Wednesday (Dec 30), first Week 17 report: limited (concussion), still in the protocol; league rules require full participation before a player in protocol is cleared (atlantafalcons.com). Thursday (Dec 31), second Week 17 report: upgraded to FULL (concussion) (Falcons Wire via Yahoo; neworleanssaints.com report table). No clearance from the protocol has been reported yet; status kept at questionable until Friday's final report.",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/4426502.png",
     contract: { years: 4, total: 141000000, guaranteed: 100000000, apy: 35250000, throughYear: 2030, cap2026: 16800000, note: "4yr/$141M extension agreed Jun 2, officially signed Jun 9, 2026 (up to $150M w/ incentives, $100M gtd); plays 2026 on $16.82M 5th-yr option, extension runs 2027–2030" },
     career: [
@@ -406,7 +406,7 @@ export const PLAYERS = [
     stats: {},
     form: 6.2,
     status: "active",
-    injuryNote: "Projected starting center after Ryan Neuzil was traded to Baltimore at the deadline (Tuesday, Nov 10). ESPN: the Falcons 'will likely hand off their starting center job to Corey Levin,' who has played guard and center over eight NFL seasons and worked with OL coach Bill Callahan at Tennessee. Not yet confirmed by the team; watch the Week 10 depth chart. Wednesday (Nov 11): confirmed as the starting center on the team's unofficial Week 10 depth chart (atlantafalcons.com). Stefanski: 'Comfortable and feel good about Corey Levin stepping in,' adding, 'Corey has been here with us since the spring' (atlantafalcons.com). Sunday (Nov 15): made his first start of the season at center in the 35-13 loss to Kansas City; one bad snap was recovered by Penix (Atlanta Falcons On SI). 'There is no excuse for us to go out there and have the amount of penalties we had' (AP via WYFF). Wednesday (Dec 30), first Week 17 report: did not participate (ankle) (atlantafalcons.com).",
+    injuryNote: "Projected starting center after Ryan Neuzil was traded to Baltimore at the deadline (Tuesday, Nov 10). ESPN: the Falcons 'will likely hand off their starting center job to Corey Levin,' who has played guard and center over eight NFL seasons and worked with OL coach Bill Callahan at Tennessee. Not yet confirmed by the team; watch the Week 10 depth chart. Wednesday (Nov 11): confirmed as the starting center on the team's unofficial Week 10 depth chart (atlantafalcons.com). Stefanski: 'Comfortable and feel good about Corey Levin stepping in,' adding, 'Corey has been here with us since the spring' (atlantafalcons.com). Sunday (Nov 15): made his first start of the season at center in the 35-13 loss to Kansas City; one bad snap was recovered by Penix (Atlanta Falcons On SI). 'There is no excuse for us to go out there and have the amount of penalties we had' (AP via WYFF). Wednesday (Dec 30), first Week 17 report: did not participate (ankle) (atlantafalcons.com). Thursday (Dec 31): did not participate (ankle) again; Falcons Wire says his status for Sunday 'doesn't look good' and to look for Kyle Hinton to fill in (Falcons Wire via Yahoo).",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/2973637.png",
     contract: { years: 2, total: 3100000, guaranteed: 500000, apy: 1550000, throughYear: 2026, cap2026: 1550000 },
     career: [{ years: "2023–", team: "Atlanta Falcons", type: "NFL" }],
@@ -672,25 +672,6 @@ export const PLAYERS = [
     ],
   },
   {
-    id: "pearce-jr",
-    name: "James Pearce Jr.",
-    number: 27,
-    position: "EDGE",
-    posSlot: "LEDGE",
-    positionGroup: "defense",
-    depthRank: 1,
-    height: 77, weight: 245, age: 22, experience: 2,
-    college: "Tennessee",
-    acquired: "draft-2025-R1-P26",
-    stats: { tackles: 31, sacks: 4.5 },
-    form: 7.6,
-    status: "active",
-    injuryNote: "Reinstated by the NFL on Monday, Nov 2, after serving an eight-game suspension under the Personal Conduct Policy, and added to the 53 with a one-week roster exemption (ESPN, Atlanta Falcons On SI); Jared Ivey and Drake Jackson were waived the same day. Expected to return to practice Wednesday (Nov 4) and eligible for Week 9 vs. Cincinnati in Madrid; Stefanski is not sure how much he will play in his first game back (ESPN). Led Atlanta with 10.5 sacks as a rookie in 2025 and finished third in Defensive Rookie of the Year voting. Remains in a pretrial diversion program. History: Suspended 8 games (NFL Personal Conduct Policy, announced Aug 14) · ban now in effect (began Aug 30, the cutdown deadline), eligible to return Nov 2 (week of Bengals game in Madrid) · does not count against the 53-man limit while suspended · still in Miami-Dade pretrial diversion program · Wednesday (Nov 4), estimated Week 9 report after a walkthrough on arrival in Madrid (atlantafalcons.com): full (not injury related) in his first session back. Stefanski (AP, Nov 4): 'We'll have a full-speed practice Thursday or Friday of this week and see where James is... I don't have an exact number of snaps just yet.' Moves to the top of the tracker's LEDGE ladder with Ebukam on IR; the team has not announced a starter or snap count. Thursday (Nov 5), first full practice in Madrid (atlantafalcons.com official report): full participant (not injury related) in his first full-speed practice back. Friday (Nov 6), final Week 9 report (atlantafalcons.com): limited after a back 'flare up' in practice and listed QUESTIONABLE (back). Stefanski said the team will monitor him over the weekend and expects to know more in the next 24 to 48 hours (AP). DC Jeff Ulbrich had said Thursday that Pearce would play a pure pass-rush role on a pitch count (AP). Saturday (Nov 7): officially activated from the suspended list for Sunday's game in Madrid, but still listed questionable with the back issue that flared up in Friday's practice; Stefanski said the team would monitor him through the weekend (atlantafalcons.com, NFL Trade Rumors, Atlanta Falcons On SI via Yahoo, Nov 7). Sunday (Nov 8): active in Madrid despite the questionable tag (Falcons Wire inactives list) and made his 2026 debut, but had limited play in the 34-17 loss to Cincinnati (AP via ESPN); no stats were reported. Status moved to active after he played. Wednesday (Nov 11), first Week 10 report (atlantafalcons.com): did not practice (back). He played 15 snaps in Madrid. Thursday (Nov 12, atlantafalcons.com): limited (back), back on the field. Stefanski: 'He's dealing with a back injury, so he's not feeling 100%.' Friday (Nov 13), final Week 10 report (atlantafalcons.com): limited (back) and listed QUESTIONABLE vs. Kansas City. Wednesday (Nov 25), first Week 12 report (atlantafalcons.com): limited (back). Thursday (Nov 26), second Week 12 report (atlantafalcons.com): upgraded to full (back). Friday (Nov 27), final Week 12 report (atlantafalcons.com): full (back) again with no game designation, cleared to play at Minnesota. Status moved to active. Thursday (Dec 3), second Week 13 report (Falcons Wire): added to the report, limited (back). Friday (Dec 4), final Week 13 report (Falcons Wire): upgraded to full (back), no game designation. Wednesday (Dec 30), first Week 17 report (atlantafalcons.com): did not participate, listed as not injury related (discipline). The team declined to make Stefanski available to comment and said it does not have anything more to add; his status for Sunday is to be determined (AJC).",
-    image: "https://a.espncdn.com/i/headshots/nfl/players/full/5081394.png",
-    contract: { years: 4, total: 14500000, guaranteed: 14500000, apy: 3625000, throughYear: 2028, cap2026: 3350000 },
-    career: [{ years: "2025–", team: "Atlanta Falcons", type: "NFL" }],
-  },
-  {
     id: "zadarius-smith",
     name: "Za'Darius Smith",
     number: 55,
@@ -703,8 +684,8 @@ export const PLAYERS = [
     acquired: "fa-2026-1yr",
     stats: { tackles: 24, sacks: 9, ff: 1 },
     form: 7.4,
-    status: "active",
-    injuryNote: "Signed Aug 18 to a one-year deal worth $6M and up to $8M with incentives, un-retiring after leaving the game in October 2025 following five games with the Eagles. Three-time Pro Bowler, reunited with HC Kevin Stefanski (his coach in Cleveland, 2023-24), and the REDGE starter with Jalon Walker (ACL) out for the year and James Pearce Jr. serving an eight-game ban. Entered Week 4 leading the team with 2.5 sacks (SI Falcons). Left the 45-24 win at New Orleans (Oct 5) in the first quarter with a concussion and neck injury and did not return; now in the concussion protocol ahead of Sunday night vs. Baltimore and listed as did not participate (concussion, neck) on Wednesday's estimated report (Oct 7) and again in Thursday's practice (Oct 8). Returned as a limited participant on Friday (Oct 9) and was listed questionable, then downgraded to OUT on Saturday (Oct 10) after not clearing the protocol (team reporter Tori McElhaney, NFL.com). Earliest possible return is Week 6 vs. Chicago (Oct 18), and he was a limited participant (concussion, neck) in Wednesday's first Week 6 practice (Oct 14). Cleared the concussion protocol on Thursday (Oct 15) and was limited again with the neck alone listed (atlantafalcons.com); Jared Ivey, Cam Thomas and elevated DEs Bralen Trice and Drake Jackson absorb his snaps. Status kept at questionable because the tracker schema has no single-game 'out' value. Limited again Friday (Oct 16) and listed QUESTIONABLE (neck) on the final Week 6 report (atlantafalcons.com). Wednesday (Oct 21), first Week 7 report: limited (neck) (atlantafalcons.com). Friday (Oct 23), final Week 7 report (atlantafalcons.com): upgraded to FULL (neck) and listed QUESTIONABLE. Sunday (Oct 25): played vs. San Francisco and sacked Brock Purdy on fourth down to end a drive in the 29-20 win (AP). Wednesday (Oct 28), first Week 8 report (buccaneers.com, Falcons Wire): did not practice, a veteran rest day (not injury related). Thursday (Oct 29, atlantafalcons.com): limited (not injury related, rest). Friday (Oct 30), final Week 8 report (atlantafalcons.com): full participant (not injury related, rest), no game designation. Wednesday (Nov 11), first Week 10 report (atlantafalcons.com): did not practice (not injury related, rest). Thursday (Nov 12, atlantafalcons.com): full participant. Wednesday (Nov 25), first Week 12 report (atlantafalcons.com): did not practice (not injury related, rest). Thursday (Nov 26), second Week 12 report (atlantafalcons.com): limited, now listed with a knee injury (Wednesday's DNP was a rest day). Thursday (Dec 10), second Week 14 report (Falcons Wire, Atlanta Falcons On SI): full participant after Wednesday's rest day. Friday (Dec 11), final Week 14 report (Falcons Wire via Yahoo, BVM Sports): did not practice (rest), no game designation. Wednesday (Dec 16), first Week 15 report (atlantafalcons.com): did not practice (not injury related, rest). Wednesday (Dec 30), first Week 17 report: did not participate (not injury related, rest) (atlantafalcons.com).",
+    status: "questionable",
+    injuryNote: "Signed Aug 18 to a one-year deal worth $6M and up to $8M with incentives, un-retiring after leaving the game in October 2025 following five games with the Eagles. Three-time Pro Bowler, reunited with HC Kevin Stefanski (his coach in Cleveland, 2023-24), and the REDGE starter with Jalon Walker (ACL) out for the year and James Pearce Jr. serving an eight-game ban. Entered Week 4 leading the team with 2.5 sacks (SI Falcons). Left the 45-24 win at New Orleans (Oct 5) in the first quarter with a concussion and neck injury and did not return; now in the concussion protocol ahead of Sunday night vs. Baltimore and listed as did not participate (concussion, neck) on Wednesday's estimated report (Oct 7) and again in Thursday's practice (Oct 8). Returned as a limited participant on Friday (Oct 9) and was listed questionable, then downgraded to OUT on Saturday (Oct 10) after not clearing the protocol (team reporter Tori McElhaney, NFL.com). Earliest possible return is Week 6 vs. Chicago (Oct 18), and he was a limited participant (concussion, neck) in Wednesday's first Week 6 practice (Oct 14). Cleared the concussion protocol on Thursday (Oct 15) and was limited again with the neck alone listed (atlantafalcons.com); Jared Ivey, Cam Thomas and elevated DEs Bralen Trice and Drake Jackson absorb his snaps. Status kept at questionable because the tracker schema has no single-game 'out' value. Limited again Friday (Oct 16) and listed QUESTIONABLE (neck) on the final Week 6 report (atlantafalcons.com). Wednesday (Oct 21), first Week 7 report: limited (neck) (atlantafalcons.com). Friday (Oct 23), final Week 7 report (atlantafalcons.com): upgraded to FULL (neck) and listed QUESTIONABLE. Sunday (Oct 25): played vs. San Francisco and sacked Brock Purdy on fourth down to end a drive in the 29-20 win (AP). Wednesday (Oct 28), first Week 8 report (buccaneers.com, Falcons Wire): did not practice, a veteran rest day (not injury related). Thursday (Oct 29, atlantafalcons.com): limited (not injury related, rest). Friday (Oct 30), final Week 8 report (atlantafalcons.com): full participant (not injury related, rest), no game designation. Wednesday (Nov 11), first Week 10 report (atlantafalcons.com): did not practice (not injury related, rest). Thursday (Nov 12, atlantafalcons.com): full participant. Wednesday (Nov 25), first Week 12 report (atlantafalcons.com): did not practice (not injury related, rest). Thursday (Nov 26), second Week 12 report (atlantafalcons.com): limited, now listed with a knee injury (Wednesday's DNP was a rest day). Thursday (Dec 10), second Week 14 report (Falcons Wire, Atlanta Falcons On SI): full participant after Wednesday's rest day. Friday (Dec 11), final Week 14 report (Falcons Wire via Yahoo, BVM Sports): did not practice (rest), no game designation. Wednesday (Dec 16), first Week 15 report (atlantafalcons.com): did not practice (not injury related, rest). Wednesday (Dec 30), first Week 17 report: did not participate (not injury related, rest) (atlantafalcons.com). Thursday (Dec 31): ESPN (Adam Schefter and Ian Rapoport, via Marc Raimondi) reported that James Pearce Jr. was released after two fights with Smith at the team facility, one on the field and one in the locker room; Smith sustained injuries and is questionable for Sunday vs. New Orleans, per sources. On Thursday's report he is listed with a knee injury (Falcons Wire via Yahoo: did not participate; the neworleanssaints.com table shows limited). Status moved to questionable ahead of Friday's final report.",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/3043168.png",
     contract: { years: 1, total: 6000000, guaranteed: 3500000, apy: 6000000, throughYear: 2026, cap2026: 6000000 },
     career: [
@@ -935,7 +916,7 @@ export const PLAYERS = [
     stats: { tackles: 41, pass_def: 9, ff: 1 },
     form: 6.6,
     status: "questionable",
-    injuryNote: "Groin. Hurt in the 30-23 overtime loss to Baltimore (Oct 11) and did not practice Wednesday (Oct 14), the only Falcon held out of the first Week 6 session. Stefanski said he is 'getting better' and the team is not ruling him out for Sunday vs. Chicago (atlantafalcons.com). Did not practice again on Thursday (Oct 15), his second straight DNP; DC Jeff Ulbrich, asked about the depth behind him: 'Mike Hughes is a top-end starter in this league' and 'Avieon (Terrell) is emerging.' Rookie Avieon Terrell would likely make his first career start if Henderson sits (AJC); Avieon Terrell, Billy Bowman and Sydney Brown are next in line. Started at cornerback since the Week 4 depth chart (Sep 29) in place of A.J. Terrell (IR, groin) · Reclamation · ex-#9 overall (2020 JAX) Ruled OUT for Sunday vs. Chicago on Friday's final report (Oct 16) after a third straight DNP; rookie Avieon Terrell starts outside (AJC). Status kept at questionable because the tracker schema has no single-game 'out' value. Wednesday (Oct 21), first Week 7 report: limited (groin), his first practice action since the Baltimore game (atlantafalcons.com). Friday (Oct 23), final Week 7 report (atlantafalcons.com): upgraded to FULL (groin) and listed QUESTIONABLE. Sunday (Oct 25): active and back in the lineup from the groin injury vs. San Francisco (atlantafalcons.com inactives report). Thursday (Oct 29, atlantafalcons.com): limited (groin). Friday (Oct 30), final Week 8 report (atlantafalcons.com): full participant (groin), no game designation. Wednesday (Nov 11): listed as a starting boundary cornerback on the unofficial Week 10 depth chart, the first time this season per atlantafalcons.com. Friday (Nov 13): the team announced a two-year, $20 million extension that runs through the 2028 season (AP via Atlanta News First). In his second season with Atlanta he has 41 tackles, a forced fumble, a fumble recovery and a career-high nine passes defensed in eight games, six of them starts (AP). Sunday (Dec 13): punched the ball loose from Jerry Jeudy in the fourth quarter at Cleveland for Atlanta's only takeaway; he has 15 passes defended in his last 16 games (atlantafalcons.com; Atlanta Falcons On SI via Yahoo). Wednesday (Dec 16), first Week 15 report (atlantafalcons.com): limited (knee), a new listing. Friday (Dec 18), final Week 15 report (Falcons Wire via Yahoo; BVM Sports): full participant (knee) with no game designation. Status moved to active. Thursday (Dec 24), second Week 16 report: did not practice (ankle), a new listing (buccaneers.com injury report; Falcons Wire via Yahoo). Friday (Dec 25), final Week 16 report: limited (estimated) and listed QUESTIONABLE (ankle), the only Falcon with that designation (atlantafalcons.com). Inactive vs. Tampa Bay (Dec 27); Stefanski called him day to day on Monday (Dec 28) (AJC). Wednesday (Dec 30), first Week 17 report: FULL (ankle) (atlantafalcons.com). Status kept at questionable until Friday's final report.",
+    injuryNote: "Groin. Hurt in the 30-23 overtime loss to Baltimore (Oct 11) and did not practice Wednesday (Oct 14), the only Falcon held out of the first Week 6 session. Stefanski said he is 'getting better' and the team is not ruling him out for Sunday vs. Chicago (atlantafalcons.com). Did not practice again on Thursday (Oct 15), his second straight DNP; DC Jeff Ulbrich, asked about the depth behind him: 'Mike Hughes is a top-end starter in this league' and 'Avieon (Terrell) is emerging.' Rookie Avieon Terrell would likely make his first career start if Henderson sits (AJC); Avieon Terrell, Billy Bowman and Sydney Brown are next in line. Started at cornerback since the Week 4 depth chart (Sep 29) in place of A.J. Terrell (IR, groin) · Reclamation · ex-#9 overall (2020 JAX) Ruled OUT for Sunday vs. Chicago on Friday's final report (Oct 16) after a third straight DNP; rookie Avieon Terrell starts outside (AJC). Status kept at questionable because the tracker schema has no single-game 'out' value. Wednesday (Oct 21), first Week 7 report: limited (groin), his first practice action since the Baltimore game (atlantafalcons.com). Friday (Oct 23), final Week 7 report (atlantafalcons.com): upgraded to FULL (groin) and listed QUESTIONABLE. Sunday (Oct 25): active and back in the lineup from the groin injury vs. San Francisco (atlantafalcons.com inactives report). Thursday (Oct 29, atlantafalcons.com): limited (groin). Friday (Oct 30), final Week 8 report (atlantafalcons.com): full participant (groin), no game designation. Wednesday (Nov 11): listed as a starting boundary cornerback on the unofficial Week 10 depth chart, the first time this season per atlantafalcons.com. Friday (Nov 13): the team announced a two-year, $20 million extension that runs through the 2028 season (AP via Atlanta News First). In his second season with Atlanta he has 41 tackles, a forced fumble, a fumble recovery and a career-high nine passes defensed in eight games, six of them starts (AP). Sunday (Dec 13): punched the ball loose from Jerry Jeudy in the fourth quarter at Cleveland for Atlanta's only takeaway; he has 15 passes defended in his last 16 games (atlantafalcons.com; Atlanta Falcons On SI via Yahoo). Wednesday (Dec 16), first Week 15 report (atlantafalcons.com): limited (knee), a new listing. Friday (Dec 18), final Week 15 report (Falcons Wire via Yahoo; BVM Sports): full participant (knee) with no game designation. Status moved to active. Thursday (Dec 24), second Week 16 report: did not practice (ankle), a new listing (buccaneers.com injury report; Falcons Wire via Yahoo). Friday (Dec 25), final Week 16 report: limited (estimated) and listed QUESTIONABLE (ankle), the only Falcon with that designation (atlantafalcons.com). Inactive vs. Tampa Bay (Dec 27); Stefanski called him day to day on Monday (Dec 28) (AJC). Wednesday (Dec 30), first Week 17 report: FULL (ankle) (atlantafalcons.com). Thursday (Dec 31): FULL (ankle) again (Falcons Wire via Yahoo). Status kept at questionable until Friday's final report.",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/4240596.png",
     contract: { years: 2, total: 20000000, guaranteed: null, apy: 10000000, throughYear: 2028, cap2026: 2200000 }, // 2-yr/$20M extension announced 2026-11-13 (AP); guarantees unreported; cap2026 is the original 1-yr figure until OTC/Spotrac publish the revised number
     career: [
@@ -1145,7 +1126,7 @@ export const PLAYERS = [
     stats: {},
     form: 0,
     status: "active",
-    injuryNote: "Neck. Carted off on a stretcher in the third quarter of the 31-23 loss to Chicago (Oct 18) after his facemask hit TE Colston Loveland's knee on a tackle, and taken to Grady Memorial Hospital. The team said he was alert with movement in all extremities; The Athletic's Josh Kendall reported he was walking under his own power in the locker room. Stefanski: 'All reports so far are good.' Monday (Oct 19): was at the facility, and Stefanski said it was too early to project his status for 49ers week: 'I feel very, very fortunate that he got the treatment he got' and 'we feel really good about where he is' (AP). Earlier: limited (Achilles) on the Week 4 and Week 6 practice reports. Wednesday (Oct 21), first Week 7 report: a FULL participant (neck), and Stefanski confirmed he is not in the concussion protocol: 'Doing a lot better. He will practice today. He'll move around. But we'll see how it goes this week' (atlantafalcons.com). Thursday (Oct 22): moved from full to limited (neck) on the official report (49ers Webzone); Falcons Wire wrote he 'appears to be good to go for Week 7.' DC Jeff Ulbrich, on Daniels filling in for Divine Deablo: 'He takes a lot of pride in getting everybody on the same page' (ESPN's Marc Raimondi, via Falcons Wire). Friday (Oct 23), final Week 7 report (atlantafalcons.com): back to FULL (neck) and listed QUESTIONABLE; Daniels said he 'feels good' and could wear the green dot with Deablo out (Atlanta Falcons On SI). Sunday (Oct 25): active and started vs. San Francisco, wearing the green dot with Deablo out; led the team with 11 tackles, intercepted Brock Purdy with 2:34 left and recovered a George Kittle fumble in the final minute of the 29-20 win, earning a game ball (atlantafalcons.com, NFL.com). Thursday (Oct 29, atlantafalcons.com): limited (Achilles), a summer injury the team called a typical occurrence this year; The Falcoholic noted he was full Wednesday. Friday (Oct 30), final Week 8 report (atlantafalcons.com): full participant (Achilles), no game designation. Thursday (Nov 12, atlantafalcons.com): added to the Week 10 report, limited (Achilles). Friday (Nov 13), final Week 10 report (atlantafalcons.com): full participant (Achilles), no game designation. Thursday (Nov 26), second Week 12 report (atlantafalcons.com): added to the Week 12 report, limited (Achilles). Thursday (Dec 3), second Week 13 report (Falcons Wire): added to the report, limited (Achilles). Friday (Dec 4), final Week 13 report (Falcons Wire): upgraded to full (Achilles), no game designation. Thursday (Dec 10), second Week 14 report (Falcons Wire, Atlanta Falcons On SI): added to the Week 14 report, limited (Achilles). Friday (Dec 11), final Week 14 report (Falcons Wire via Yahoo, BVM Sports): FULL (Achilles), no game designation. Wednesday (Dec 23), first Week 16 report vs. Tampa Bay: limited (Achilles) (buccaneers.com injury report). Thursday (Dec 24), second Week 16 report: limited (Achilles) again (buccaneers.com injury report; Falcons Wire via Yahoo).",
+    injuryNote: "Neck. Carted off on a stretcher in the third quarter of the 31-23 loss to Chicago (Oct 18) after his facemask hit TE Colston Loveland's knee on a tackle, and taken to Grady Memorial Hospital. The team said he was alert with movement in all extremities; The Athletic's Josh Kendall reported he was walking under his own power in the locker room. Stefanski: 'All reports so far are good.' Monday (Oct 19): was at the facility, and Stefanski said it was too early to project his status for 49ers week: 'I feel very, very fortunate that he got the treatment he got' and 'we feel really good about where he is' (AP). Earlier: limited (Achilles) on the Week 4 and Week 6 practice reports. Wednesday (Oct 21), first Week 7 report: a FULL participant (neck), and Stefanski confirmed he is not in the concussion protocol: 'Doing a lot better. He will practice today. He'll move around. But we'll see how it goes this week' (atlantafalcons.com). Thursday (Oct 22): moved from full to limited (neck) on the official report (49ers Webzone); Falcons Wire wrote he 'appears to be good to go for Week 7.' DC Jeff Ulbrich, on Daniels filling in for Divine Deablo: 'He takes a lot of pride in getting everybody on the same page' (ESPN's Marc Raimondi, via Falcons Wire). Friday (Oct 23), final Week 7 report (atlantafalcons.com): back to FULL (neck) and listed QUESTIONABLE; Daniels said he 'feels good' and could wear the green dot with Deablo out (Atlanta Falcons On SI). Sunday (Oct 25): active and started vs. San Francisco, wearing the green dot with Deablo out; led the team with 11 tackles, intercepted Brock Purdy with 2:34 left and recovered a George Kittle fumble in the final minute of the 29-20 win, earning a game ball (atlantafalcons.com, NFL.com). Thursday (Oct 29, atlantafalcons.com): limited (Achilles), a summer injury the team called a typical occurrence this year; The Falcoholic noted he was full Wednesday. Friday (Oct 30), final Week 8 report (atlantafalcons.com): full participant (Achilles), no game designation. Thursday (Nov 12, atlantafalcons.com): added to the Week 10 report, limited (Achilles). Friday (Nov 13), final Week 10 report (atlantafalcons.com): full participant (Achilles), no game designation. Thursday (Nov 26), second Week 12 report (atlantafalcons.com): added to the Week 12 report, limited (Achilles). Thursday (Dec 3), second Week 13 report (Falcons Wire): added to the report, limited (Achilles). Friday (Dec 4), final Week 13 report (Falcons Wire): upgraded to full (Achilles), no game designation. Thursday (Dec 10), second Week 14 report (Falcons Wire, Atlanta Falcons On SI): added to the Week 14 report, limited (Achilles). Friday (Dec 11), final Week 14 report (Falcons Wire via Yahoo, BVM Sports): FULL (Achilles), no game designation. Wednesday (Dec 23), first Week 16 report vs. Tampa Bay: limited (Achilles) (buccaneers.com injury report). Thursday (Dec 24), second Week 16 report: limited (Achilles) again (buccaneers.com injury report; Falcons Wire via Yahoo). Thursday (Dec 31), second Week 17 report: added as limited (Achilles) (neworleanssaints.com report table).",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/4595343.png",
     contract: { years: 4, total: 4750000, guaranteed: 700000, apy: 1187500, throughYear: 2029, cap2026: 900000 },
     career: [
@@ -1330,7 +1311,7 @@ export const PLAYERS = [
     stats: {},
     form: 0,
     status: "active",
-    injuryNote: "A 2023 Falcons draft pick, released at the Aug 30 cutdown, cleared waivers and landed on the practice squad. Signed back to the 53 on Monday, Sept 22, when A.J. Terrell went to injured reserve (atlantafalcons.com). Wednesday (Dec 30), first Week 17 report: limited (knee) (atlantafalcons.com).",
+    injuryNote: "A 2023 Falcons draft pick, released at the Aug 30 cutdown, cleared waivers and landed on the practice squad. Signed back to the 53 on Monday, Sept 22, when A.J. Terrell went to injured reserve (atlantafalcons.com). Wednesday (Dec 30), first Week 17 report: limited (knee) (atlantafalcons.com). Thursday (Dec 31): downgraded to did not participate (knee) (Falcons Wire via Yahoo; neworleanssaints.com report table).",
     image: "https://a.espncdn.com/i/headshots/nfl/players/full/4426412.png",
     career: [
       { years: "2023–", team: "Atlanta Falcons", type: "NFL · 2023 R3" },
@@ -2122,7 +2103,7 @@ export const NEXT_GAME = {
   date: "2027-01-03",
   kickoff: "1:00 PM ET",
   tv: "FOX",
-  note: "Week 17 home game vs. New Orleans, Sunday, Jan 3 at 1 PM ET, Atlanta's final home game of 2026 (atlantafalcons.com). QUARTERBACK: Daniel Jones was signed to the 53-man roster from the practice squad on Wednesday (Dec 30) and is expected to start (NBC Sports / PFT; atlantafalcons.com); CB Billy Bowman Jr. (hamstring) went to injured reserve Tuesday to open the spot. Asked Monday about Week 18, Stefanski said 'I'll focus on this week' (Falcons Wire via Yahoo). Michael Penix Jr. (IR, shoulder) is first eligible to return in Week 18. FIRST REPORT (Wed, Dec 30, atlantafalcons.com): Bijan Robinson (knee) and C.J. Henderson (ankle) were full; Drake London (concussion, still in protocol), Kyle Pitts (foot), DeMarcco Hellams (foot) and Zach Harrison (knee) were limited; Gervon Dexter (knee/quad), Corey Levin (ankle) and Za'Darius Smith (rest) did not practice, and EDGE James Pearce Jr. was held out for discipline, with his status for Sunday to be determined (AJC). Asked if he expects to play, Robinson said 'Yes' (Atlanta Falcons On SI via Yahoo). SAINTS: Tyler Shough (right shoulder) did not practice Wednesday and was already ruled out, so Spencer Rattler starts again; Alvin Kamara (rest) and RB Audric Estime (illness) also sat out the walkthrough (neworleanssaints.com; The Sporting News via Yahoo). LAST WEEK: Atlanta (4-11) lost 26-9 to Tampa Bay; New Orleans (5-10) beat Arizona 41-16 (neworleanssaints.com), so the Falcons sit last in the NFC South. LINE: Saints -2.5 with a 44.5 total, bet365 moneyline NO -160 / ATL +135 (Dimers, updated Dec 27, 9:38 PM ET). Atlanta won the first meeting 45-24 in New Orleans on Oct 5.",
+  note: "Week 17 home game vs. New Orleans, Sunday, Jan 3 at 1 PM ET, Atlanta's final home game of 2026 (atlantafalcons.com). PEARCE RELEASED (Thu, Dec 31): the Falcons released EDGE James Pearce Jr. (atlantafalcons.com) after two fights with teammate Za'Darius Smith at the facility, one on the field and one in the locker room, per ESPN's Adam Schefter and NFL Network's Ian Rapoport; Smith sustained injuries and is questionable for Sunday, per sources (ESPN). Stefanski on 92.9 The Game before the release: 'There's a standard that we have. When the standard is not met, there are consequences. No, he will not play' (ESPN). QUARTERBACK: Daniel Jones, signed to the 53 on Wednesday, is expected to start (NBC Sports / PFT; atlantafalcons.com). SECOND REPORT (Thu, Dec 31; Falcons Wire via Yahoo and the neworleanssaints.com report table): Bijan Robinson (knee), Drake London (concussion, upgraded) and C.J. Henderson (ankle) were full; Kyle Pitts (foot) and DeMarcco Hellams (foot) were limited, and LB Kendal Daniels (Achilles) was added as limited; Gervon Dexter (knee/quad), Corey Levin (ankle) and Zach Harrison (knee, downgraded) did not practice, and T Jawaan Taylor had a rest day. Smith is listed with a knee injury (the two sources differ on DNP vs. limited). Falcons Wire: Levin's status 'doesn't look good,' so look for Kyle Hinton at center. Final report with game designations due Friday. SAINTS: Tyler Shough (right shoulder) is on injured reserve and Spencer Rattler starts the final two games (Falcons Wire via Yahoo); Thursday the Saints had RB Audric Estime (illness) out of practice again and WR Barion Brown (knee) and G David Edwards (elbow) limited, with EDGE Anfernee Jennings (hamstring) full (neworleanssaints.com). LAST WEEK: Atlanta (4-11) lost 26-9 to Tampa Bay; New Orleans (5-10) beat Arizona 41-16. LINE: Saints -2.5 with a 44.5 total, bet365 moneyline NO -160 / ATL +135 (Dimers, updated Dec 27). Atlanta won the first meeting 45-24 in New Orleans on Oct 5.",
 };
 
 // =========================================
@@ -2516,17 +2497,17 @@ export const NFC_SOUTH_STANDINGS_2026 = [
 // NEWS DIGEST — refreshed daily by scheduled task
 // =========================================
 export const NEWS_DIGEST = {
-  generatedAt: "2026-12-31T09:40:00Z",
+  generatedAt: "2027-01-01T09:40:00Z",
   cover: {
-    kicker: "Saints week, Thursday: Bijan back at full practice, Daniel Jones signed to the 53, and James Pearce Jr. held out for discipline",
-    headLine1: "Bijan is back.",
-    headEm: "Full practice, and a one-word answer: 'Yes.'",
-    headLine3: "Jones signed to the 53. Pearce held out.",
-    deck: "Bijan Robinson (knee) was a full participant in Wednesday's first Week 17 practice, his first full session since getting hurt at Washington, and when reporters asked whether he expects to play the Saints he answered 'Yes' (atlantafalcons.com; Atlanta Falcons On SI via Yahoo). C.J. Henderson (ankle) was full too; Drake London stayed limited and is still in the concussion protocol. The quarterback paperwork is done: Atlanta signed Daniel Jones to the 53-man roster from the practice squad on Wednesday, using the spot opened when Billy Bowman Jr. (hamstring) went to injured reserve Tuesday (NBC Sports / PFT). The surprise of the day was EDGE James Pearce Jr., listed as not practicing for discipline; the team declined to make Stefanski available and said it has nothing more to add, and his status for Sunday is to be determined (AJC). New Orleans held Tyler Shough out again, so Spencer Rattler starts (neworleanssaints.com). Kickoff is Sunday at 1 PM ET on FOX, Saints -2.5 (Dimers).",
+    kicker: "Saints week, Friday: the Falcons release James Pearce Jr. after two fights with Za'Darius Smith; Bijan and London full on Thursday",
+    headLine1: "Pearce is gone.",
+    headEm: "Two fights with a teammate, then the release.",
+    headLine3: "Bijan and London full. Smith questionable.",
+    deck: "The Falcons released James Pearce Jr. on Thursday, a day after holding the 2025 first-round pick out of practice for discipline (atlantafalcons.com). ESPN's Adam Schefter and NFL Network's Ian Rapoport reported that Pearce fought teammate Za'Darius Smith twice at the facility, once on the field and again in the locker room, and that Smith was injured and is questionable for Sunday (ESPN). Before the release, Kevin Stefanski told 92.9 The Game: 'There's a standard that we have. When the standard is not met, there are consequences.' On the field the news was better: Bijan Robinson (knee) was full for a second straight day and Drake London (concussion) was upgraded to full (Falcons Wire via Yahoo). Corey Levin (ankle) and Zach Harrison (knee) did not practice. New Orleans has Tyler Shough on injured reserve, so Spencer Rattler starts. Kickoff is Sunday at 1 PM ET on FOX, Saints -2.5 (Dimers).",
     byline: "The Tracker Desk",
     filedFrom: "Mercedes-Benz Stadium",
-    photoId: "bijan",
-    stampLabel: "Thu Dec 31 · Saints week · Bijan full, says 'Yes' to playing · London limited, in protocol · Henderson full · Jones signed to the 53 · Bowman to IR · Pearce held out (discipline) · Saints: Shough DNP, Rattler starts · ATL 4-11 · Sun Jan 3, 1 PM, FOX, NO -2.5",
+    photoId: "zadarius-smith",
+    stampLabel: "Fri Jan 1 · Saints week · Pearce released after two fights with Za'Darius Smith (ESPN) · Smith questionable, per sources · Stefanski: 'There's a standard' · Bijan full again · London upgraded to full · Levin, Harrison DNP · Saints: Shough on IR, Rattler starts · ATL 4-11 · Sun Jan 3, 1 PM, FOX, NO -2.5",
     // Custom cover photo. If the file at coverImageUrl 404s, the MagazineView
     // CoverImage component gracefully falls back to the photoId headshot.
     // STATUS (2026-07-20 scheduled run): cover request QUEUED, ending the two-cycle skip streak.
@@ -3319,9 +3300,12 @@ export const NEWS_DIGEST = {
     // Bijan and London, the DBs day to day, and Shough out for New Orleans (Rattler starts). Fallback photoId moved to bijan. Pointer unchanged.
     // STATUS (2026-12-31 cloud run, Thu early ET): image request SKIPPED (cloud run). Kicker and deck rotated onto Wednesday's first report (Bijan full,
     // 'Yes' to playing), the Jones signing to the 53 with Bowman to IR, and Pearce's discipline DNP. Fallback photoId kept at bijan. Pointer unchanged.
+    // STATUS (2027-01-01 cloud run, Fri early ET): image request SKIPPED (cloud run). Kicker and deck rotated onto the Pearce release after two fights
+    // with Za'Darius Smith, plus Thursday's report (Bijan full, London upgraded to full). Fallback photoId moved to zadarius-smith. Pointer unchanged.
     coverImageUrl: "/falcons-tracker/assets/cover/2026-09-25-penix-lambeau-return.jpg",
   },
   sources: [
+    "ESPN (Dec 31)", "atlantafalcons.com (Dec 31)", "Falcons Wire (Yahoo, Dec 31)", "neworleanssaints.com injury report (Dec 31)", "Atlanta Falcons On SI (Yahoo, Dec 31)", "ESPN roster API (Jan 1)",
     "atlantafalcons.com injury report (Dec 30)", "NBC Sports / PFT (Dec 30)", "AJC (Dec 30)", "Atlanta Falcons On SI (Yahoo, Dec 30)", "neworleanssaints.com injury report (Dec 30)", "ESPN roster API (Dec 31)",
     "AJC (Dec 28)", "The Sporting News (Yahoo, Dec 28)", "NFLTradeRumors (Dec 28)", "atlantafalcons.com roster (Dec 29)", "ESPN (Dec 27)", "ESPN roster API (Dec 30)",
     "Falcons Wire (Yahoo, Dec 28)", "Atlanta Falcons On SI (Dec 28)", "ESPN roster API (Dec 29)",
@@ -3466,103 +3450,114 @@ export const NEWS_DIGEST = {
   ],
   topics: [
     {
-      title: "Bijan back at full practice: 'Yes'",
-      detail: "Wednesday (Dec 30): Bijan Robinson (knee) was a full participant in the first Week 17 practice, his first full session since the injury at Washington (atlantafalcons.com). Asked whether he expects to play the Saints, he answered 'Yes' (Atlanta Falcons On SI via Yahoo). The team has said it will not shut him down if he is healthy (AJC, Dec 28).",
+      title: "Falcons release James Pearce Jr.",
+      detail: "Thursday (Dec 31): Atlanta released the 2025 first-round pick a day after holding him out of practice for discipline (atlantafalcons.com). Per ESPN's Adam Schefter and NFL Network's Ian Rapoport, Pearce got into two fights with teammate Za'Darius Smith at the facility, first on the field and then in the locker room (ESPN).",
+      category: "general",
+      sourceUrl: "https://www.espn.com/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate",
+      sourceLabel: "ESPN",
+    },
+    {
+      title: "Stefanski: 'There's a standard'",
+      detail: "Thursday (Dec 31), on 92.9 The Game before the release was reported: 'There's a standard that we have. When the standard is not met, there are consequences. No, he will not play' (ESPN).",
+      category: "coaching",
+      sourceUrl: "https://www.espn.com/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate",
+      sourceLabel: "ESPN",
+    },
+    {
+      title: "Za'Darius Smith questionable after the fight",
+      detail: "Thursday (Dec 31): Smith sustained injuries in the altercation and is questionable for Sunday vs. New Orleans, per sources (ESPN). He is listed with a knee injury on Thursday's practice report (Falcons Wire via Yahoo).",
       category: "injuries",
-      sourceUrl: "https://www.atlantafalcons.com/news/falcons-injury-report-rb-bijan-robinson-cb-c-j-henderson-returns-to-full-practice-participation",
-      sourceLabel: "atlantafalcons.com",
+      sourceUrl: "https://www.espn.com/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate",
+      sourceLabel: "ESPN",
+    },
+    {
+      title: "Bijan full again; London upgraded to full",
+      detail: "Thursday (Dec 31): Bijan Robinson (knee) was a full participant for the second straight day and is expected to play Sunday, and Drake London (concussion) moved from limited to full; C.J. Henderson (ankle) was full again (Falcons Wire via Yahoo). Game designations come with Friday's final report.",
+      category: "injuries",
+      sourceUrl: "https://sports.yahoo.com/nfl/articles/falcons-saints-injury-report-latest-211948123.html",
+      sourceLabel: "Falcons Wire (Yahoo)",
+    },
+    {
+      title: "Levin and Harrison sit; Hinton at center?",
+      detail: "Thursday (Dec 31): C Corey Levin (ankle) missed a second day and Falcons Wire says his status 'doesn't look good,' with Kyle Hinton likely to fill in. DL Zach Harrison (knee) was downgraded to did not practice, Gervon Dexter (knee/quad) sat again, and Kyle Pitts and DeMarcco Hellams (foot) stayed limited (Falcons Wire via Yahoo).",
+      category: "injuries",
+      sourceUrl: "https://sports.yahoo.com/nfl/articles/falcons-saints-injury-report-latest-211948123.html",
+      sourceLabel: "Falcons Wire (Yahoo)",
+    },
+    {
+      title: "What the release costs",
+      detail: "Thursday (Dec 31): Spotrac's Michael Ginnitti said Pearce has a little over $5.5M left on his rookie deal through 2028, and that his suspension plus additional violations should remove the Falcons' financial obligations; Atlanta may also try to recoup $4.5M of signing bonus (Atlanta Falcons On SI via Yahoo). No dead-money figure has been published.",
+      category: "contracts",
+      sourceUrl: "https://sports.yahoo.com/nfl/articles/falcons-could-catch-financial-break-234543223.html",
+      sourceLabel: "Atlanta Falcons On SI (Yahoo)",
+    },
+    {
+      title: "Saints put Shough on IR; Rattler finishes the year",
+      detail: "New Orleans placed QB Tyler Shough (right shoulder) on injured reserve, and Spencer Rattler will start the final two games after back-to-back wins (Falcons Wire via Yahoo, Dec 30). On Thursday the Saints held out RB Audric Estime (illness) again (neworleanssaints.com).",
+      category: "games",
+      sourceUrl: "https://sports.yahoo.com/nfl/articles/saints-place-quarterback-ir-ahead-001951608.html",
+      sourceLabel: "Falcons Wire (Yahoo)",
     },
     {
       title: "Jones signed to the 53; Bowman to IR",
-      detail: "Wednesday (Dec 30): Atlanta signed Daniel Jones to the 53-man roster from the practice squad, a move it had to make after he used all three elevations (NBC Sports / PFT). He is expected to start Sunday vs. New Orleans (atlantafalcons.com). The spot came from placing CB Billy Bowman Jr. (hamstring) on injured reserve Tuesday, ending his season.",
+      detail: "Wednesday (Dec 30): Atlanta signed Daniel Jones to the 53-man roster from the practice squad after he used all three elevations (NBC Sports / PFT). He is expected to start Sunday vs. New Orleans (atlantafalcons.com). CB Billy Bowman Jr. (hamstring) went to injured reserve Tuesday to open the spot.",
       category: "contracts",
       sourceUrl: "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-sign-daniel-jones-to-53-man-roster",
       sourceLabel: "NBC Sports / PFT",
     },
     {
-      title: "Pearce held out for 'discipline'",
-      detail: "Wednesday (Dec 30): EDGE James Pearce Jr. did not practice, listed on the injury report as not injury related (discipline). The Falcons declined to make Stefanski available to comment and said they 'don't have anything more to add'; his status for Sunday is to be determined (AJC).",
-      category: "general",
-      sourceUrl: "https://www.ajc.com/sports/2026/12/falcons-james-pearce-withheld-from-practice/",
-      sourceLabel: "AJC",
-    },
-    {
-      title: "London limited, still in protocol; Henderson full",
-      detail: "Wednesday (Dec 30): Drake London (concussion) was limited and is still working through the protocol, which requires a full practice before clearance (atlantafalcons.com). CB C.J. Henderson (ankle) returned to full participation, and S Jammie Robinson (wrist) was not on the report.",
+      title: "Bijan on playing Sunday: 'Yes'",
+      detail: "Wednesday (Dec 30): after his first full practice since the injury at Washington, Bijan Robinson was asked whether he expects to play the Saints and answered 'Yes' (Atlanta Falcons On SI via Yahoo). The team has said it will not shut him down if he is healthy (AJC, Dec 28).",
       category: "injuries",
       sourceUrl: "https://www.atlantafalcons.com/news/falcons-injury-report-rb-bijan-robinson-cb-c-j-henderson-returns-to-full-practice-participation",
       sourceLabel: "atlantafalcons.com",
-    },
-    {
-      title: "Rest of the first report",
-      detail: "Wednesday (Dec 30): TE Kyle Pitts (foot), S DeMarcco Hellams (foot) and DL Zach Harrison (knee) were limited; DL Gervon Dexter (knee/quad) and C Corey Levin (ankle) did not practice, and DE Za'Darius Smith had a rest day (atlantafalcons.com).",
-      category: "injuries",
-      sourceUrl: "https://www.atlantafalcons.com/news/falcons-injury-report-rb-bijan-robinson-cb-c-j-henderson-returns-to-full-practice-participation",
-      sourceLabel: "atlantafalcons.com",
-    },
-    {
-      title: "Saints: Shough sits, Rattler starts",
-      detail: "Wednesday (Dec 30): Tyler Shough (right shoulder) did not practice in New Orleans' walkthrough, after coach Kellen Moore had already ruled him out (neworleanssaints.com; The Sporting News via Yahoo). Spencer Rattler starts again after 293 yards and three touchdowns against Arizona. Alvin Kamara (rest) and RB Audric Estime (illness) also sat out.",
-      category: "games",
-      sourceUrl: "https://www.neworleanssaints.com/news/injury-report-atlanta-falcons-vs-new-orleans-saints-2026-nfl-week-17-wednesday",
-      sourceLabel: "neworleanssaints.com",
     },
     {
       title: "Stefanski on Jones' tape: 'Plenty to clean up'",
-      detail: "Monday (Dec 28): reviewing Daniel Jones' first start, Stefanski said 'I think there's some really good stuff on there,' citing 'some high-level throws,' and added that the staff can help clean up his footwork in his first game with this group. Asked whether Jones will start both remaining games: 'I'll focus on this week' (Falcons Wire via Yahoo).",
+      detail: "Monday (Dec 28): reviewing Daniel Jones' first start, Stefanski said 'I think there's some really good stuff on there,' citing 'some high-level throws.' Asked whether Jones will start both remaining games: 'I'll focus on this week' (Falcons Wire via Yahoo).",
       category: "coaching",
       sourceUrl: "https://sports.yahoo.com/nfl/articles/falcons-head-coach-daniel-jones-185025955.html",
       sourceLabel: "Falcons Wire (Yahoo)",
     },
     {
       title: "Buccaneers 26, Falcons 9",
-      detail: "Sunday (Dec 27): Tampa Bay scored on each of its first five full possessions and beat Atlanta 26-9 at Mercedes-Benz Stadium (atlantafalcons.com). Sean Tucker ran for 125 yards and a touchdown in place of Bucky Irving, and the Falcons were held to 33 rushing yards on 10 carries (Falcons Wire via Yahoo). Atlanta falls to 4-11.",
+      detail: "Sunday (Dec 27): Tampa Bay scored on each of its first five full possessions and beat Atlanta 26-9 at Mercedes-Benz Stadium (atlantafalcons.com). Jones went 20 of 31 for 196 yards and an interception in his debut, and Jake Moody hit a franchise-record 64-yard field goal. Atlanta falls to 4-11, last in the NFC South.",
       category: "games",
       sourceUrl: "https://www.atlantafalcons.com/news/game-breakdown-what-happened-falcons-buccaneers-score-takeaways",
       sourceLabel: "atlantafalcons.com",
-    },
-    {
-      title: "Jones' debut: 20 of 31, 196 yards, one pick",
-      detail: "In his first Falcons start, Jones completed 20 of 31 passes for 196 yards with no touchdowns and a fourth-quarter interception, a back-shoulder throw to Zachariah Branch that CB Ayden Garnes broke on (atlantafalcons.com). Jones: 'Obviously, it was not good enough.'",
-      category: "games",
-      sourceUrl: "https://www.atlantafalcons.com/news/game-breakdown-what-happened-falcons-buccaneers-score-takeaways",
-      sourceLabel: "atlantafalcons.com",
-    },
-    {
-      title: "Moody hits a franchise-record 64-yarder",
-      detail: "Sunday (Dec 27): Jake Moody made a 64-yard field goal at the end of the first half, the longest in Falcons history (the old record, 59, was shared by Matt Bryant and Morten Andersen) and tied for the NFL's longest this season (atlantafalcons.com).",
-      category: "games",
-      sourceUrl: "https://www.atlantafalcons.com/news/game-breakdown-what-happened-falcons-buccaneers-score-takeaways",
-      sourceLabel: "atlantafalcons.com",
-    },
-    {
-      title: "Falcons drop to last in the NFC South",
-      detail: "Week 16: Carolina (9-6) won 16-6 at Pittsburgh for its first winning record since 2017 (QC News), Tampa Bay moved to 6-9, and New Orleans (5-10) beat Arizona 41-16 (neworleanssaints.com). At 4-11, Atlanta is now fourth in the division.",
-      category: "games",
-      sourceUrl: "https://www.neworleanssaints.com/game-day/2026/reg-week16/cardinals-at-saints/box-score",
-      sourceLabel: "neworleanssaints.com",
     },
     {
       title: "Week 17: Saints at home, Saints -2.5",
-      detail: "New Orleans visits Mercedes-Benz Stadium on Sunday, Jan 3 at 1 PM ET, Atlanta's final home game of the season (atlantafalcons.com). Early line: Saints -2.5 with a 44.5 total; bet365 moneyline NO -160 / ATL +135 (Dimers, Dec 27). Atlanta won the first meeting 45-24 on Oct 5.",
+      detail: "New Orleans visits Mercedes-Benz Stadium on Sunday, Jan 3 at 1 PM ET, Atlanta's final home game of the season (atlantafalcons.com). Line: Saints -2.5 with a 44.5 total; bet365 moneyline NO -160 / ATL +135 (Dimers, Dec 27). Atlanta won the first meeting 45-24 on Oct 5.",
       category: "games",
       sourceUrl: "https://www.dimers.com/nfl/predictions/2026_17_atl_no",
       sourceLabel: "Dimers",
-    },
-    {
-      title: "DT Jonathan Ford joins the practice squad",
-      detail: "Monday (Dec 28): Atlanta signed DT Jonathan Ford to the practice squad, per the NFL transaction wire (NFLTradeRumors). Ford, a 2022 Packers seventh-rounder who also spent time in Chicago, played seven games for Green Bay this season with six tackles and a half sack. He wears No. 91 on the team roster page.",
-      category: "free-agency",
-      sourceUrl: "https://nfltraderumors.co/falcons-signed-dt-jonathan-ford-to-practice-squad/",
-      sourceLabel: "NFLTradeRumors",
     },
   ],
 };
 
 export const INTERVIEWS = {
-  generatedAt: "2026-12-29T09:40:00Z",
+  generatedAt: "2027-01-01T09:40:00Z",
   windowLabel: "Saints Week · Dec 28 → Jan 3",
   sessions: [
+    {
+      id: "stefanski-2026-12-31",
+      speaker: "Kevin Stefanski",
+      role: "Head Coach",
+      date: "2026-12-31",
+      venue: "92.9 The Game · Radio Interview",
+      session: "Week 17 vs. New Orleans · Thursday Radio Appearance",
+      sourceUrl: "https://www.espn.com/nfl/story/_/id/50930690/sources-falcons-release-pearce-fights-teammate",
+      summary: "A day after the team declined to make him available on James Pearce Jr.'s discipline, Stefanski addressed it on Atlanta sports radio, saying Pearce would not play Sunday. Pearce was released the same day after two fights with Za'Darius Smith, per ESPN. Quotes via ESPN.",
+      pullQuote: "There's a standard that we have.",
+      bullets: [
+        "On the discipline: 'When the standard is not met, there are consequences'",
+        "On Pearce and Sunday's game vs. New Orleans: 'No, he will not play'",
+        "ESPN (Schefter) reported two fights with Smith at the facility, one on the field and one in the locker room; Smith is questionable for Sunday, per sources",
+        "The Falcons released Pearce later Thursday (atlantafalcons.com)",
+      ],
+      topics: ["saints-week", "week-17", "pearce", "zadarius-smith", "discipline"],
+    },
     {
       id: "stefanski-2026-12-28",
       speaker: "Kevin Stefanski",
@@ -3653,24 +3648,6 @@ export const INTERVIEWS = {
         "On Dalton: 'I have a huge amount of respect for Andy Dalton,' adding he was 'very, very proud of his performance on Sunday'",
       ],
       topics: ["buccaneers-week", "week-16", "daniel-jones", "dalton", "qb-change"],
-    },
-    {
-      id: "stefanski-2026-12-21",
-      speaker: "Kevin Stefanski",
-      role: "Head Coach",
-      date: "2026-12-21",
-      venue: "IBM Performance Field · Flowery Branch",
-      session: "Week 16 vs. Tampa Bay · Monday Press Conference",
-      sourceUrl: "https://www.atlantafalcons.com/news/kevin-stefanski-bijan-robinson-knee-stiff-swollen-no-structural-damage",
-      summary: "The day after the 22-21 win at Washington, Stefanski delivered the injury news: Bijan Robinson's knee is stiff and swollen but structurally sound, and Drake London is in the concussion protocol. Quotes via atlantafalcons.com.",
-      pullQuote: "If you know him, he'll do anything in his power to get back as soon as possible.",
-      bullets: [
-        "Robinson's knee knocked with another player's on one of his final carries Sunday",
-        "Monday's testing 'didn't reveal any structural damage' and no ligament tears were found; Stefanski described the knee as stiff and swollen, and Robinson is day-to-day",
-        "Robinson 'felt well enough to go back in' Sunday, but Stefanski held him out 'out of an abundance of caution'",
-        "Drake London 'is in concussion protocol' after also leaving the game at Washington",
-      ],
-      topics: ["buccaneers-week", "week-16", "bijan", "drake-london", "concussion", "injury-update"],
     },
   ],
 };
